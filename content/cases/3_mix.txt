@@ -1,0 +1,295 @@
+== coke | mixed | 14 | Coca-Cola
+title: Coca-Cola: Share a Coke
+from: Ví dụ trong textbook (Chapter 7 và phần consumer-generated content)
+src: Textbook Chapter 7 và phần consumer engagement, ví dụ "Share a Coke"
+text:
+Young people were drinking less Coca-Cola. Many of them chose healthier drinks, and some schools no longer sold soft drinks. Coca-Cola wanted to make a personal connection with teenagers.
+
+The company started a campaign called "Share a Coke" in Australia in 2011. Later it used the campaign in the United States and in about 70 countries. On the bottle, Coca-Cola took away its famous logo and printed a popular first name instead. In the United States there were more than 1,000 names. The message was simple: find a bottle with the name of a friend or a family member, and share it with them.
+
+People could also share photos and stories online with the hashtag #ShareaCoke. The company put some of these posts on its website and on big outdoor billboards. Fans shared more than 500,000 photos and made 6 million virtual bottles online. The brand got almost 25 million new Facebook followers, and young consumers drank 7% more Coke.
+
+Coca-Cola says that it wants "expressions", not only "impressions". An impression means that a person sees a message. An expression means that a person does something with it, for example shares a photo or writes a comment. However, some health experts did not like the campaign, because it pushed sugary drinks to young people.
+
+? 1 | 8 | 12
+q: Coca-Cola did not change the drink. Which product decisions did it change, and why did customers see a new product?
+need: Individual product decisions (packaging, labeling and logos); actual product and core customer value
+hint: "Did not change the drink" nghĩa là quality và features giữ nguyên. Thay đổi nằm ở packaging và labeling.
+m: The drink inside the bottle is the same => Product quality stays the same => Không đổi attribute chính.
+m: A first name is printed in place of the logo => Labeling and logo => Nhãn từ chỗ nhận diện brand thành lời nhắn riêng.
+m: The bottle becomes a small gift for a friend => Packaging creates value => Bao bì tạo thêm lý do mua.
+m: "This Coke is for my friend" => New core customer value: connection => Giá trị từ giải khát sang kết nối.
+x: Line stretching; Target costing
+c: The taste of Coke is the same as before.
+c: The company changes only the label: a name takes the place of the logo.
+c: A bottle with a friend's name feels personal.
+c: So people buy it to share or to give, not only because they are thirsty.
+c: The customer value changes from refreshment to connection.
+c: The same drink feels like a new product.
+D: A product is more than the thing inside the pack. The actual product also includes packaging, labels and the brand name, and the core customer value is what the buyer really gets.
+M: In this campaign the drink, its quality and its taste stayed the same. Coca-Cola changed the label. It took away its famous logo and printed more than 1,000 popular first names on the bottles.
+E: This small change gave customers a new reason to buy. Before, a person bought a Coke because they were thirsty. Now they could look for a friend's name and give the bottle as a small gift. So the core value moved from refreshment to connection. The label also worked as a medium, because people took photos of it and posted them. Coca-Cola could take away its logo only because the brand is very strong. People can recognise the red colour and the shape of the bottle without the name. A weak brand would lose sales if it did the same thing.
+C: So the company changed packaging and labeling, not the drink. The case shows that a good label can change what a product means to customers.
+v: Điểm sâu: chỉ brand có equity rất cao mới dám bỏ logo. Nối được packaging với core customer value là bài có mapping tốt.
+r: Chỉ ra quyết định thay đổi: labeling/packaging
+r: Nói rõ phần không đổi
+r: Giải thích giá trị mới: connection
+r: Nhắc brand equity khi bỏ logo
+r: Kết luận trả lời "why new"
+w: Gọi đây là line extension. Không có vị, size hay công thức mới, chỉ đổi nhãn trong thời gian chiến dịch.
+
+? 2 | 14 | 14
+q: How did Coca-Cola integrate its promotion tools in this campaign? Use paid, owned, earned and shared media.
+need: Integrated marketing communications; POES; promotion mix
+hint: Từ "integrate" gọi IMC, còn danh sách media gọi POES. Hãy bắt đầu từ cái chai vì đó là trung tâm của chiến dịch.
+m: Names on the bottle => Owned media (the pack) => Chai là kênh công ty tự làm chủ.
+m: Big outdoor billboards => Paid media => Trả tiền cho vị trí quảng cáo.
+m: #ShareaCoke photos and stories => Shared media => Người dùng đăng và chia sẻ.
+m: News and people talking about the names => Earned media => Sự chú ý không mua.
+m: "Share a Coke" appears in all of them => Integrated marketing communications => Một thông điệp, mọi kênh.
+x: Cost-plus pricing; Sales contest
+c: The campaign starts with the bottle, because every buyer touches it.
+c: The name on the bottle makes people want to take a photo.
+c: They post the photo with #ShareaCoke.
+c: Coca-Cola shows some of these posts on its website and on billboards.
+c: Other people see them and look for their own names in shops.
+c: Every channel sends people back to the same idea: share a Coke.
+D: Integrated marketing communications means that all channels give one clear and consistent message. These channels can be paid, owned, earned or shared media.
+M: In this campaign, the bottle and the website were owned media. The billboards were paid media. Photos with #ShareaCoke were shared media. News and everyday conversations about the names were earned media. All of them used the same words: "Share a Coke".
+E: The channels were not separate. They worked like a circle. A person found a name on a bottle, took a photo and posted it. Coca-Cola put some posts on its website and on billboards, so customers felt important. Other people saw these posts and went to the shop to find their own names. In this way the product created the promotion, and the promotion sold more of the product. The fans made a lot of the content, so the company did not need to create everything.
+C: So the campaign was well integrated, because every channel pushed people to do one simple thing: share. The bottle was the centre, and social media made the idea much bigger.
+v: Hình ảnh "circle" giúp bài có tính liên kết. Hãy chỉ ra kênh này đưa người dùng sang kênh kia như thế nào.
+r: Định nghĩa IMC
+r: Đủ 4 loại media, đúng dữ kiện
+r: Chỉ ra các kênh nối với nhau
+r: Nêu vai trò của consumer-generated content
+r: Kết luận về thông điệp chung
+w: Liệt kê bốn loại media như bốn mục rời và không nói chúng dẫn khách đi đâu.
+
+? 3 | 15 | 14
+q: Coca-Cola prefers "expressions" to "impressions". Explain this idea, and evaluate the results of the campaign.
+need: Media engagement vs reach and frequency; communication and sales effects; socially responsible marketing
+hint: Impressions gần với reach và frequency; expressions gần với media engagement. Chữ "evaluate" gọi communication effects, sales effects và mặt hạn chế.
+m: A person sees a billboard => Impression (reach) => Mới chỉ tiếp xúc.
+m: A person posts a photo with the hashtag => Expression (engagement) => Khách hành động và nói thay brand.
+m: 500,000 photos and almost 25 million new followers => Communication effects => Cho thấy chú ý và yêu thích.
+m: Young consumers drank 7% more Coke => Sales effect => Kết quả kinh doanh đúng nhóm mục tiêu.
+m: Health experts did not like selling sugary drinks to teenagers => Social responsibility issue => Rủi ro hình ảnh và đạo đức.
+x: Intensive distribution; Advertising agency
+c: An impression only means that someone saw the message.
+c: People see many messages every day and forget most of them.
+c: An expression means that the person spends time and feels something.
+c: Their friends also see it and trust it more than an ad.
+c: So expressions can spread the message and create a stronger feeling for the brand.
+c: In this case, more expressions came together with higher consumption among young people.
+D: Reach tells how many people see a message, and frequency tells how many times they see it. Engagement tells how much people care about it and take part in it. Impressions belong to the first group, and expressions belong to the second.
+M: A billboard gives impressions. A photo with #ShareaCoke is an expression. The campaign received more than 500,000 photos and almost 25 million new followers, which are communication effects. Young consumers also drank 7% more Coke, which is a sales effect.
+E: Expressions are more valuable because the person does something. They choose a name, think of a friend and tell a story, so they remember the brand better. Their friends also see the post, and people trust a friend more than an ad. But impressions are still necessary, because people must see the campaign before they can join it. There is also a problem. The campaign spoke to teenagers, and health experts said that it pushed sugary drinks.
+C: I think the campaign was successful, because it improved both feelings and sales in its target group. In the future, Coca-Cola could use the same idea for its low-sugar or sugar-free drinks, so the campaign is also more responsible.
+v: Bài tốt có ba lớp: giải nghĩa, kết quả, mặt trái kèm đề xuất. Phần đề xuất nên cụ thể và sinh ra từ vấn đề vừa nêu.
+r: Phân biệt impressions với expressions
+r: Nối với reach/frequency và engagement
+r: Có communication effects và sales effects
+r: Nêu vấn đề trách nhiệm xã hội
+r: Kết luận có đề xuất
+w: Nói impressions vô ích. Không có reach thì không ai biết để tham gia.
+more: What is the target audience and the message appeal? | Teens; emotional appeal (tình bạn, sự riêng tư).
+
+== bitis | mixed | 14 | Biti's Hunter
+title: Biti's Hunter: to go or to come back home?
+from: Brand Việt Nam, soạn từ bài phân tích chiến dịch công khai
+src: Vietcetera: chiến dịch ngân sách nhỏ của Biti's Hunter | https://vietcetera.com/en/bitis-hunter-how-a-small-budget-campaign-rebirthed-a-brand
+src: Brands Vietnam: chiến dịch "Đi để trở về" | https://www.brandsvietnam.com/campaign/209-biti-s-di-de-tro-ve
+src: Nhà Đầu Tư: doanh số sau MV "Lạc trôi" | https://nhadautu.vn/son-tung-giup-bitis-ban-sach-giay-trong-mot-tuan-d2434.html
+text:
+Biti's is a Vietnamese shoe company. It started in 1982 and was very strong in the sandal market in the 1980s and 1990s. In 2016 it launched sneakers for young people under a new name, "Biti's Hunter". At that time, the sneaker market in Vietnam had expensive international brands at the top and cheap or fake shoes at the bottom. There were only a few choices in the middle. Biti's saw a chance for local sneakers with a good design, good quality and a fair price.
+
+But very few young people knew Hunter. The team decided to speak to them before Tết 2017. This was difficult, because many big brands advertise at Tết, and Hunter had only about 3 billion VND. The team found a feeling that many young people have at Tết: some want to travel, and others want to go home. So the message became "Đi để trở về" (Go, so that you can come back).
+
+First, famous people online started a debate for four days: #teamđi or #teamtrởvề? Then, on 1 January 2017, two music videos appeared. About one third of the budget was used to show the shoes in Sơn Tùng M-TP's video "Lạc trôi". Most of the other money was used for Soobin Hoàng Sơn's song "Đi để trở về". After that, online newspapers wrote about the story.
+
+Both videos stayed on YouTube's trending list for 21 days. There were 1.7 million likes, comments and shares. In seven days, sales reached 300% of the target, and the shoe model in "Lạc trôi" was sold out. Later, Hunter also made special shoes with Marvel and Pepsi.
+
+? 1 | 8 | 14
+q: Why did Biti's use the name "Biti's Hunter" for its sneakers, and not only "Biti's"? Explain with brand development and brand positioning.
+need: Brand development (brand extension, new brand); brand positioning; brand equity
+hint: Đề hỏi về tên brand, category mới và nhóm khách mới. Trước khi gọi tên chiến lược, hãy nói rõ category: sandal hay sneakers.
+m: Biti's is known for sandals since the 1980s => Existing brand equity => Tên cũ mang sự tin cậy về quality.
+m: Sneakers for young people are a different category from sandals => New product category => Cơ sở để gọi là brand extension.
+m: "Hunter" is added next to "Biti's" => Sub-brand => Giữ niềm tin cũ, tạo tính cách mới.
+m: Good design, good quality, fair price, between expensive and fake shoes => Brand positioning => Vị trí ở khoảng trống giữa thị trường.
+x: Private brand; Unsought product
+c: Biti's is trusted, but people think of sandals when they hear this name.
+c: Young people want sneakers with their own style.
+c: If the company uses only "Biti's", the new shoes may look old.
+c: If it uses a totally new name, nobody will know who makes them.
+c: So it puts the two together: "Biti's" gives trust, and "Hunter" gives a young spirit.
+c: The new name can enter the gap between expensive brands and fake shoes.
+D: Brand development depends on the brand name (existing or new) and the product category (existing or new). When a company takes its existing name to a new category, this is a brand extension. It can also add a second name to create a sub-brand.
+M: Biti's was famous for sandals, so sneakers for young people were a new category for the brand. The company kept the name "Biti's" and added "Hunter".
+E: Each part of the name has a job. "Biti's" gives trust, because Vietnamese people already know that its shoes are strong. "Hunter" gives a new, young personality. If the company used only "Biti's", young people might think of old sandals. If it used only "Hunter", they would not know who makes the shoes, and the company would need more money to build the name. The sub-brand also supports the position. Hunter stands between expensive international brands and cheap or fake shoes: a local sneaker with a good design and a fair price.
+C: So "Biti's Hunter" is a brand extension with a sub-brand. It uses the old brand equity but speaks to a new segment. If someone defines the category simply as "shoes", it can also be called a line extension, so it is important to say which category we use.
+v: Đề kiểu này chấm lập luận. Ghi rõ "category = sneakers" rồi mới kết luận brand extension. Câu cuối cho thấy bạn hiểu ranh giới giữa line và brand extension.
+r: Xác định category trước khi gọi tên
+r: Nêu vai trò của "Biti's"
+r: Nêu vai trò của "Hunter"
+r: Có positioning so với đối thủ hai đầu
+r: So sánh với phương án chỉ dùng một tên
+w: Chỉ ghi "new brand" vì thấy chữ Hunter mới. Tên Biti's vẫn nằm trên giày nên không phải brand hoàn toàn mới.
+
+? 2 | 14 | 14
+q: Explain "Đi để trở về" with the steps in developing effective communication.
+need: Steps in developing effective communication; emotional appeal; message source
+hint: Giống case Volvo: đi theo đúng thứ tự audience, objective, message, channels, source, feedback.
+m: Young people who travel or go home at Tết => Target audience => Nhóm khách rõ ràng, cùng một cảm xúc.
+m: Very few people know Hunter => Communication objective: awareness => Vấn đề lớn nhất lúc đó.
+m: "Go, so that you can come back" => Emotional appeal => Chạm vào gia đình và ước mơ đi xa.
+m: Music videos, hashtags and online newspapers => Communication channels => Đúng nơi người trẻ có mặt.
+m: Sơn Tùng M-TP and Soobin Hoàng Sơn => Message source => Người nổi tiếng được người trẻ tin và thích.
+m: 21 days on the trending list and 1.7 million interactions => Feedback => Số đo phản hồi.
+x: Two-part pricing; Vertical marketing system
+c: Hunter is good, but few young people know it.
+c: So the first objective is awareness among young people.
+c: At Tết, young people think about travelling and going home.
+c: The brand turns this feeling into one message: go, so that you can come back.
+c: Famous singers and a hashtag debate carry the message to YouTube and social media.
+c: People talk, search for the shoes and buy them.
+D: To develop effective communication, a company identifies the target audience, sets the objective, designs the message, chooses the channels, selects the source and collects feedback.
+M: The audience was young people who travel or go home at Tết. The objective was awareness, because very few people knew Hunter. The message "Go, so that you can come back" used an emotional appeal about family and freedom. The channels were a hashtag debate, two music videos and online newspapers. The sources were famous singers, especially Sơn Tùng M-TP and Soobin Hoàng Sơn. Feedback came from 1.7 million interactions and 21 days on the trending list.
+E: The steps are connected. The message worked because it came from a real feeling of this audience at this time of the year. Sneakers are also shoes for walking and travelling, so the idea fits the product. The order of the channels was smart too. The debate created curiosity, the videos gave the emotion, and the newspapers made the story bigger.
+C: Therefore, the campaign was effective because each step answered one question: who, what, where and from whom. A weak point is that people may remember the songs more than the shoes, so the product must be easy to see.
+v: Ý "the idea fits the product" (giày để đi) là mắt xích nhiều bạn quên: emotional appeal phải nối với sản phẩm.
+r: Đủ các bước theo thứ tự
+r: Objective là awareness, có lý do
+r: Gọi đúng emotional appeal
+r: Nối thông điệp với sản phẩm giày
+r: Giải thích thứ tự các kênh hoặc nêu hạn chế
+w: Khen "Sơn Tùng nổi tiếng nên thành công". Cần nói anh ấy là message source và vì sao hợp với audience này.
+
+? 3 | 15 | 14
+q: Hunter had only about 3 billion VND and competed with big brands at Tết. Was the campaign effective? What should the brand do next?
+need: Evaluating advertising (communication and sales effects); media decisions (reach, impact, engagement, timing); objective-and-task budget
+hint: "Was it effective?" nghĩa là so kết quả với mục tiêu và chi phí. "What next?" cần đề xuất sinh ra từ hạn chế bạn vừa nêu.
+m: 1.7 million interactions and 21 days trending => Communication effects => Nhiều người biết và tham gia.
+m: Sales reached 300% of the target in seven days => Sales effect => Kết quả kinh doanh so với mục tiêu.
+m: The campaign started just before Tết => Media timing => Đúng lúc người trẻ nghĩ về đi và về.
+m: One third of the money for one music video => Media impact => Dồn tiền vào nơi có tác động mạnh.
+m: Special shoes with Marvel and Pepsi later => Co-branding => Giữ brand mới mẻ sau chiến dịch.
+x: Horizontal conflict; Experience curve
+c: The brand has a small budget, so it cannot buy many TV ads at Tết.
+c: It puts most of the money into two music videos that young people will watch again and share.
+c: The result is high engagement and wide awareness at a low cost.
+c: Sales go up to 300% of the target, so the message also brings buyers.
+c: But the effect of a song ends after some weeks.
+c: So the brand needs new products and regular communication to keep customers.
+D: To judge a campaign, we compare its communication effects and its sales effects with its objectives and its cost.
+M: The communication effects were strong: both videos were on the trending list for 21 days, with 1.7 million interactions. The sales effect was also strong: in seven days, sales reached 300% of the target, and one shoe model was sold out. The cost was only about 3 billion VND.
+E: The budget was small, so the team could not win with frequency. Instead, it used impact and engagement. It put the money into two music videos at the right time, just before Tết, when young people think about travelling and going home. People watched the videos because they liked the music, not because they had to. However, the success depended a lot on two famous singers. Also, some sales came from the fact that people always buy new shoes before Tết.
+C: Overall, the campaign was effective, because it reached its objective at a low cost. Next, the brand should keep the new customers. It can launch new designs often, work with partners such as Marvel or Pepsi, and set each budget from clear objectives and tasks, for example how many buyers should come back for a second pair.
+v: Khuôn trả lời cho "Was it effective?": mục tiêu, kết quả, chi phí, điều cần cẩn trọng, phán quyết. Sau đó đề xuất phải gắn với điểm yếu vừa nêu.
+r: Có communication effects và sales effects
+r: So kết quả với mục tiêu và chi phí
+r: Giải thích lựa chọn impact/engagement thay vì frequency
+r: Nêu điểm cần cẩn trọng
+r: Đề xuất bước tiếp theo có lý do
+w: Đề xuất chung chung "chạy thêm quảng cáo". Hãy nói mục tiêu, nhóm khách và cách đo.
+more: Is the Marvel shoe an example of licensing or co-branding? | Dùng nhân vật, tên của Marvel trên giày là licensing; khi hai brand cùng xuất hiện để bán một sản phẩm thì có thể lập luận là co-branding. Nói rõ cách hiểu của bạn.
+
+== suong | mixed | 14 | Sương Tea
+title: Sương Tea: a new drink with a small budget
+from: Brand giả định, soạn riêng để luyện cách lập kế hoạch
+src: Brand và số liệu trong case này là giả định, không có thật
+text:
+Sương Tea is an invented brand for practice. It sells bottled oolong tea from Đà Lạt with very little sugar. Its customers are students and young office workers, 18 to 28 years old, in Ho Chi Minh City. One bottle costs 15,000 VND. Big brands sell their bottled tea for about 10,000 VND.
+
+After three months, the company asked 500 target customers. Only 12% knew the name Sương. Among people who knew it, 50% had tried it. Among people who had tried it, 60% wanted to buy it again. Many people who did not buy it said: "I have never heard of it" or "I cannot find it near my school."
+
+Convenience stores are careful. They do not want to give shelf space to a brand that customers do not ask for. The company has two salespeople who visit the stores.
+
+The director says: "We have 300 million VND left after we pay all other costs. Let's use it for promotion." The marketing manager does not agree. She has three objectives for the next six months and a list of tasks:
+Raise awareness from 12% to 40%: videos with student influencers (150 million) and social media ads (180 million).
+Get 60,000 people to try the tea: free samples at 10 universities (18 million for each university) and a coupon for the second bottle (90 million).
+Get the tea into 200 convenience stores: support for each store (0.5 million for each store).
+
+? 1 | 8 | 12
+q: What type of consumer product is Sương Tea? What does this mean for its price, distribution and promotion?
+need: Classification of consumer products (convenience, shopping, specialty, unsought) and marketing considerations
+hint: "What type of consumer product" là 4 loại consumer products. Nhớ luôn 4 tiêu chí: buying behavior, price, distribution, promotion.
+m: People buy bottled tea often, quickly and without much comparison => Convenience product => Hành vi mua quyết định loại sản phẩm.
+m: "I cannot find it near my school" => Needs widespread (intensive) distribution => Convenience product phải có ở khắp nơi.
+m: 15,000 VND compared with 10,000 VND => Price is high for a convenience product => Cần lý do rõ để khách trả thêm.
+m: Only 12% know the name => Needs mass promotion => Mua nhanh nên người ta chọn tên quen.
+x: Specialty product; Exclusive distribution
+c: Bottled tea is cheap, and people buy it often with little thought.
+c: So it is a convenience product.
+c: For this type, people buy what is near them and what they know.
+c: Sương is not near them and not well known, so they choose another brand.
+c: Its price is also higher, so customers need a reason to pay more.
+c: The company must open more stores, promote the name and explain the benefit.
+D: Consumer products have four types: convenience, shopping, specialty and unsought products. They are different in how people buy them, so they need different marketing.
+M: Sương Tea is a convenience product. Students and office workers buy bottled tea often, quickly and with little comparison. But the case shows three problems: many people cannot find it near their school, only 12% know the name, and the price is 15,000 VND while big brands cost about 10,000 VND.
+E: For a convenience product, place and a known name are very important. When people are thirsty, they buy what is in front of them. If Sương is not in the nearest store, the customer will not look for it. Therefore it needs widespread distribution in convenience stores and school canteens. It also needs mass promotion, because people choose a familiar name when they buy quickly. The higher price is possible only if customers see a clear benefit, such as real oolong tea from Đà Lạt with very little sugar.
+C: So the product type gives the direction for the plan: be easy to find, be easy to remember and explain why the tea is worth 5,000 VND more.
+v: Loại sản phẩm do hành vi mua quyết định, không phải do giá. Sau khi gọi tên, hãy suy ra từng quyết định marketing từ hành vi đó.
+r: Gọi đúng convenience product kèm lý do về hành vi
+r: Nêu hệ quả cho distribution
+r: Nêu hệ quả cho promotion
+r: Giải quyết vấn đề giá cao hơn
+r: Dùng số liệu trong case
+w: Gọi là specialty vì "trà Đà Lạt đặc biệt". Khách không tìm mua nó bằng mọi giá, họ còn chưa biết tên.
+
+? 2 | 14 | 16
+q: Find the main communication problem of Sương Tea and suggest a promotion mix. Should the company use push, pull or both?
+need: Buyer-readiness stages; promotion mix tools; push and pull strategy
+hint: Dùng số liệu như một cái phễu: biết, thử, mua lại. Tìm chỗ hẹp nhất rồi mới chọn tools.
+m: Only 12% know the name => Problem at the awareness stage => Chỗ hẹp nhất của phễu.
+m: 60% of people who tried it want to buy again => The product itself is good => Không cần sửa sản phẩm trước.
+m: Influencer videos, social ads and free samples => Pull strategy => Nói với người dùng cuối để họ hỏi mua.
+m: Support for convenience stores and visits by salespeople => Push strategy => Thuyết phục kênh bán nhận hàng.
+m: Coupon for the second bottle => Sales promotion => Thúc khách thử và mua lại.
+x: Reminder advertising; Institutional advertising
+c: Of 100 target customers, 12 know the brand, 6 have tried it, and about 4 want to buy again.
+c: The biggest loss is at the first step: 88 people do not know the brand.
+c: People who try the tea like it, so the product is not the main problem.
+c: So the first job is awareness, and the second job is trial.
+c: Ads and samples make people ask for the tea (pull).
+c: Store support puts the tea on the shelf, so these people can buy it (push).
+D: Customers move through buyer-readiness stages: awareness, knowledge, liking, preference, conviction and purchase. A company should find the weakest stage and then choose its promotion tools.
+M: Of 100 target customers, only 12 know Sương, 6 have tried it and about 4 want to buy it again. The biggest problem is awareness, because 88 people have never heard of the name. The product is good, since 60% of people who tried it want to buy again.
+E: So the first objective is awareness, and the second is trial. I suggest three tools. Digital marketing, with student influencers and social media ads, can build awareness at a reasonable cost. Sales promotion, with free samples and a coupon for the second bottle, can turn awareness into trial. Personal selling and store support can convince convenience stores to sell the tea. The first two are a pull strategy, because they make customers ask for the product. The last one is a push strategy.
+C: The company should use both. If it uses only pull, people will look for the tea and not find it. If it uses only push, the bottles will stand on the shelf and nobody will know them. The two should run at the same time.
+v: Tính nhanh kiểu phễu: 12% × 50% = 6%, 6% × 60% = 3.6%. Con số giúp bạn chứng minh vấn đề nằm ở awareness thay vì chỉ nói cảm tính.
+r: Tìm đúng vấn đề awareness và có số liệu
+r: Nói rõ sản phẩm không phải vấn đề chính
+r: Chọn tools có lý do cho từng mục tiêu
+r: Giải thích push và pull đúng
+r: Kết luận dùng cả hai và vì sao
+w: Đề xuất mọi công cụ cùng lúc. Chọn ít, nhưng mỗi công cụ phải sửa một vấn đề trong case.
+
+? 3 | 14 | 14
+q: Compare the director's budget with the manager's plan. Which budget method does each person use? Which one is better?
+need: Budget methods (affordable, percentage-of-sales, competitive-parity, objective-and-task)
+hint: "300 million left after all other costs" là affordable method. "Objectives and a list of tasks" là objective-and-task method. Nhớ cộng chi phí.
+m: "We have 300 million VND left after we pay all other costs" => Affordable method => Có bao nhiêu chi bấy nhiêu.
+m: Three objectives with tasks and costs => Objective-and-task method => Đi từ mục tiêu tới việc cần làm tới chi phí.
+m: 150 + 180 + 180 + 90 + 100 = 700 million => Total cost of the tasks => Tổng chi phí của kế hoạch.
+m: 700 compared with 300 => A gap of 400 million => Chỗ phải đưa ra quyết định.
+x: Percentage-of-sales method; Competitive-parity method
+c: The director looks at the money that is left: 300 million (affordable method).
+c: This number does not say what the promotion must achieve.
+c: The manager starts with three objectives and lists the tasks for each one.
+c: She adds the cost of the tasks: 700 million (objective-and-task method).
+c: Now the company can see what it gets for the money.
+c: If it has only 300 million, it must choose the most important tasks first.
+D: With the affordable method, a company spends what it thinks it can afford. With the objective-and-task method, it sets objectives, finds the tasks that are needed and adds their costs.
+M: The director uses the affordable method: 300 million VND is the money left after other costs. The manager uses the objective-and-task method. Her tasks cost 150 + 180 = 330 million for awareness, 10 × 18 + 90 = 270 million for trial, and 200 × 0.5 = 100 million for stores. The total is 700 million VND.
+E: The manager's method is better, because it connects money with results. We can check after six months if awareness is 40%. The affordable method is easy and safe, but it ignores the effect of promotion on sales. It may also give too little money to a new brand that needs to be known. The weak point of the manager's method is that it is hard to know exactly which tasks will reach each objective.
+C: However, the company has a real limit of 300 million. So I suggest the manager's method in two steps. First, start with fewer universities, a smaller video budget and 100 stores. Then measure awareness and trial, and add money if the results are good. In this way the objectives lead the budget, but the company still controls its risk.
+v: Hãy tính rõ ràng từng nhóm việc. Bài điểm cao không dừng ở "objective-and-task is the best" mà xử lý khoảng thiếu 400 triệu.
+r: Gọi đúng tên 2 phương pháp
+r: Tính đúng tổng 700 triệu
+r: Nêu ưu và nhược của từng phương pháp
+r: Chọn phương pháp và giải thích
+r: Có đề xuất thực tế với ngân sách 300 triệu
+w: Cộng thiếu: 10 trường × 18 triệu = 180 triệu và 200 cửa hàng × 0.5 triệu = 100 triệu.
+more: Calculate the break-even volume if fixed cost is 700 million and the contribution per bottle is 5,000 VND. | 700,000,000 ÷ 5,000 = 140,000 chai.

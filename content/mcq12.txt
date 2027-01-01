@@ -1,0 +1,959 @@
+#12A|1
+Q: Firms that supply the raw materials, components, parts, information, finances and expertise needed to create a product are a company's ____.
+= upstream partners
+- downstream partners
+- channel intermediaries
+- franchise partners
+> Upstream = phía trước nhà sản xuất (nguồn cung đầu vào). Downstream = phía sau, hướng về khách hàng (wholesalers, retailers).
+
+#12A|1
+Q: Which pair of firms are downstream partners of a shampoo producer?
+= Wholesalers and retailers
+- Bottle makers and banks
+- Chemical and perfume suppliers
+- Research firms and machine makers
+> Downstream partners là marketing channels (distribution channels) nhìn về phía khách hàng: wholesalers và retailers.
+
+#12A|1
+Q: The term "supply chain" reflects a ____ view of the business.
+= make-and-sell
+- sense-and-respond
+- test-and-launch
+- listen-and-share
+> Slide: supply chain = "make and sell", bắt đầu từ raw materials, productive inputs, factory capacity. Demand chain = "sense and respond".
+
+#12A|1
+Q: Which term suggests that planning starts by identifying the needs of target customers, and the company then organizes its resources around them?
+= Demand chain
+- Supply chain
+- Conventional channel
+- Reverse logistics
+> Demand chain là "sense-and-respond" view: nhu cầu của target customer đi trước, chuỗi nguồn lực theo sau.
+
+#12A|1
+Q: A value delivery network is made up of ____ who partner with each other to improve the performance of the entire system.
+= the company, suppliers, distributors and customers
+- the company, its competitors and government offices
+- the sales, finance and production departments only
+- the retailers that carry one brand in one territory
+> Định nghĩa trên slide: company, suppliers, distributors, and, ultimately, customers. Chú ý customers cũng nằm trong network.
+
+#12A|2
+Q: Toyota manages thousands of suppliers, dealers and marketing service firms to deliver its "Let's Go Places" promise. This group is best described as Toyota's ____.
+= value delivery network
+- corporate vertical marketing system
+- direct marketing channel
+- horizontal marketing system
+> Ví dụ trên slide. Toyota không sở hữu tất cả các công ty đó nên không phải corporate VMS. Họ là đối tác cùng tạo giá trị: value delivery network.
+
+#12A|2
+Q: Why can even a "demand chain" view be too limited?
+= It sees purchase, production and consumption as a simple line
+- It starts with the needs of the target customer, not the factory
+- It includes too many partners outside the company's own walls
+- It gives wholesalers and retailers more power than producers
+> Sách: demand chain vẫn là step-by-step, linear view. Thực tế là một value delivery network phức tạp, luôn thay đổi.
+
+#12A|2
+Q: According to the chapter, who really competes with whom in today's markets?
+= Value delivery networks compete with other networks
+- Single brands compete without help from any partners
+- Producers mainly compete with their own retailers
+- Suppliers compete with the final consumers on price
+> "Individual companies and brands don't compete; their entire value delivery networks do." Network mạnh hơn thì thắng.
+
+#12A|3
+Q: A tea company first studies how office workers want to drink tea in the morning. It then chooses suppliers, packs and sales outlets to fit that need. Which view is it using?
+= Demand chain, sense-and-respond
+- Supply chain, make-and-sell
+- Conventional distribution
+- Reverse logistics planning
+> Bắt đầu từ nhu cầu khách rồi mới tổ chức nguồn lực là sense-and-respond. Nếu bắt đầu từ công suất nhà máy thì là make-and-sell.
+
+#12A|3
+Q: A roaster buys beans from farms in Dak Lak and sells its coffee through supermarkets. For the roaster, the farms are ____ partners and the supermarkets are ____ partners.
+= upstream; downstream
+- downstream; upstream
+- horizontal; vertical
+- inbound; reverse
+> Farms cung cấp đầu vào: upstream. Supermarkets đưa hàng tới người tiêu dùng: downstream.
+
+#12B|1
+Q: A set of interdependent organizations that help make a product or service available for use or consumption is called a ____.
+= marketing channel
+- product line
+- promotion mix
+- distribution center
+> Marketing channel còn gọi là distribution channel. Từ khóa: "interdependent organizations" và "available for use or consumption".
+
+#12B|2
+Q: Compared with changing an ad or a price, channel decisions are harder to reverse because they often ____.
+= involve long-term commitments to other firms
+- have no effect on other marketing decisions
+- are made by competitors and not by the company
+- concern only the design of stores and websites
+> Ad, price, promotion có thể đổi nhanh. Hợp đồng với franchisees, dealers, retailers là cam kết dài hạn, nên phải tính cho cả môi trường bán hàng ngày mai.
+
+#12B|1
+Q: Intermediaries can usually do more for a producer than it can do on its own because of their ____.
+= contacts, experience, specialization and scale
+- patents, factories, raw materials and labor
+- lower prices, larger ads and stronger brands
+- control over the law, taxes and the economy
+> Producers dùng intermediaries vì họ tạo greater efficiency: contacts, experience, specialization, scale of operation.
+
+#12B|2
+Q: Three manufacturers each sell directly to the same three customers. Adding one distributor changes the number of contacts from ____.
+= nine to six
+- nine to three
+- six to three
+- twelve to nine
+> Figure 12.1: 3 × 3 = 9 contacts. Có distributor: 3 + 3 = 6 contacts. Intermediaries giảm khối lượng công việc cho cả producers và customers.
+
+#12B|3
+Q: Four producers each sell directly to five customers. If they all use one distributor instead, how many contacts are saved?
+= 11
+- 9
+- 20
+- 1
+> Trực tiếp: 4 × 5 = 20. Qua một distributor: 4 + 5 = 9. Tiết kiệm 20 − 9 = 11. Bẫy: 9 là số contacts còn lại, không phải số tiết kiệm.
+
+#12B|2
+Q: Producers make ____ assortments in large quantities, while consumers want ____ assortments in small quantities.
+= narrow; broad
+- broad; narrow
+- cheap; costly
+- direct; indirect
+> Channel members mua số lượng lớn từ nhiều producers rồi chia thành số lượng nhỏ, nhiều loại. Đó là "transform the assortment".
+
+#12B|1
+Q: Channel members bridge the major gaps that separate goods and services from users. These gaps are ____.
+= time, place and possession
+- price, quality and design
+- goals, roles and rewards
+- reach, frequency and impact
+> Time, place, possession gaps. "Goals, roles, rewards" là ba thứ gây channel conflict, dễ nhầm.
+
+#12B|3
+Q: A small shop near your house sells one pack of noodles at 10 p.m., made in a factory 500 km away. Which gaps does the shop mainly bridge?
+= Time and place gaps
+- Price and quality gaps
+- Design and brand gaps
+- Goal and role gaps
+> Hàng ở xa và được sản xuất từ trước, nhưng bạn mua được ngay lúc cần, gần nhà: shop lấp time gap và place gap (và possession gap khi bạn trả tiền, nhận hàng).
+
+#12B|1
+Q: Which channel function means finding and engaging customers and prospective buyers?
+= Contact
+- Matching
+- Negotiation
+- Financing
+> Contact = tìm và tiếp cận người mua tiềm năng. Matching = làm offer khớp với nhu cầu. Negotiation = chốt giá và điều khoản.
+
+#12B|1
+Q: Shaping offers to meet the buyer's needs, including grading, assembling and packaging, is the channel function of ____.
+= matching
+- contact
+- risk taking
+- promotion
+> Matching: điều chỉnh offer cho khớp nhu cầu (phân loại, lắp ráp, đóng gói).
+
+#12B|1
+Q: Reaching an agreement on price and other terms so that ownership can be transferred is the channel function of ____.
+= negotiation
+- information
+- physical distribution
+- contact
+> Negotiation: thỏa thuận giá và điều kiện để chuyển ownership.
+
+#12B|1
+Q: Acquiring and using funds to cover the costs of the channel work is called ____.
+= financing
+- risk taking
+- negotiation
+- matching
+> Financing = lo nguồn vốn cho công việc của channel. Risk taking = gánh rủi ro khi làm công việc đó.
+
+#12B|3
+Q: A wholesaler buys 2,000 umbrellas before the rainy season. If it does not rain, the wholesaler loses the money, not the factory. Which function is the wholesaler performing?
+= Risk taking
+- Matching
+- Information
+- Contact
+> Wholesaler gánh rủi ro không bán được hàng thay cho producer: risk taking.
+
+#12B|2
+Q: Which group of functions helps to fulfill completed transactions?
+= Physical distribution, financing and risk taking
+- Information, promotion and contact
+- Matching, negotiation and promotion
+- Contact, matching and information
+> 5 functions giúp complete transactions: information, promotion, contact, matching, negotiation. 3 functions giúp fulfill: physical distribution, financing, risk taking.
+
+#12B|2
+Q: A producer stops using its wholesaler to "save money". What happens to the functions that the wholesaler performed?
+= They must be done by the producer or another member
+- They disappear, so the total cost falls to zero
+- They become part of the product's core customer value
+- They are no longer needed in an indirect channel
+> Câu hỏi không phải là có cần các functions hay không mà là ai làm. Bỏ wholesaler thì producer hoặc retailer hoặc khách phải làm thay, và chi phí cũng chuyển theo.
+
+#12B|1
+Q: A layer of intermediaries that performs some work in bringing the product and its ownership closer to the final buyer is a ____.
+= channel level
+- channel conflict
+- product line
+- distribution center
+> Channel level = một tầng trung gian. Số tầng trung gian cho biết độ dài (length) của channel.
+
+#12B|1
+Q: What is a direct marketing channel?
+= A channel that has no intermediary levels
+- A channel that has only one wholesaler
+- A channel that uses only physical stores
+- A channel that is run by a franchisor
+> Direct = producer bán thẳng cho consumer, không có tầng trung gian nào. Có từ một tầng trở lên là indirect.
+
+#12B|3
+Q: A shoe brand sells only through its own website and its own app. Which type of channel is this?
+= Direct marketing channel
+- Indirect marketing channel
+- Contractual marketing system
+- Horizontal marketing system
+> Website và app thuộc về brand nên không có intermediary: direct marketing channel. Nếu bán qua một retailer độc lập thì thành indirect.
+
+#12B|3
+Q: Fish sauce moves from the producer to a wholesaler, then to a grocery store, then to consumers. How many intermediary levels does this channel have?
+= Two
+- One
+- Three
+- Four
+> Chỉ đếm intermediaries: wholesaler (1), grocery store (2). Producer và consumer không tính là intermediary level.
+
+#12B|2
+Q: From the producer's point of view, what does a greater number of channel levels usually mean?
+= Less control and greater channel complexity
+- More control and a much simpler channel
+- Fewer functions for the channel to perform
+- Faster movement of information to the factory
+> Channel càng dài thì producer càng khó kiểm soát và channel càng phức tạp.
+
+#12B|1
+Q: Which of these is one of the flows that connect the members of a channel?
+= Flow of ownership
+- Flow of brand equity
+- Flow of positioning
+- Flow of creativity
+> 5 flows trên slide: physical flow, flow of ownership, payment flow, information flow, promotion flow.
+
+#12B|3
+Q: Every night a supermarket sends its sales and stock figures to a milk producer. Which channel flow is this?
+= Information flow
+- Payment flow
+- Physical flow
+- Promotion flow
+> Dữ liệu bán hàng đi ngược từ retailer về producer: information flow.
+
+#12C|1
+Q: Disagreement among channel members over goals, roles and rewards is called ____.
+= channel conflict
+- channel leadership
+- disintermediation
+- exclusive dealing
+> Định nghĩa trên slide. Nhớ bộ ba: goals, roles, rewards (ai làm gì và được gì).
+
+#12C|1
+Q: Conflict among firms at the same level of the channel is called ____ conflict.
+= horizontal
+- vertical
+- corporate
+- contractual
+> Same level = horizontal (ngang). Different levels = vertical (dọc).
+
+#12C|1
+Q: Conflict between different levels of the same channel is called ____ conflict.
+= vertical
+- horizontal
+- conventional
+- administered
+> Ví dụ producer với retailer, franchisor với franchisee: khác tầng nên là vertical conflict.
+
+#12C|3
+Q: Ford dealers in Chicago complain that other Ford dealers in the city take their sales by pricing too low or advertising outside their territories. What type of conflict is this?
+= Horizontal conflict
+- Vertical conflict
+- Corporate conflict
+- Administered conflict
+> Dealer với dealer: cùng tầng trong channel, nên là horizontal conflict.
+
+#12C|3
+Q: McDonald's and its franchisees disagree about new menu items that slow down service and about low-price offers. What type of conflict is this?
+= Vertical conflict
+- Horizontal conflict
+- Conflict among competitors
+- Conflict among consumers
+> Franchisor và franchisees ở hai tầng khác nhau: vertical conflict.
+
+#12C|3
+Q: Several owners of Holiday Inn hotels complain that other Holiday Inn owners give poor service and hurt the brand's image. This is an example of ____ conflict.
+= horizontal
+- vertical
+- multichannel
+- contractual
+> Franchisee với franchisee cùng thương hiệu, cùng tầng: horizontal conflict. Bẫy: có từ "franchise" không có nghĩa là luôn vertical.
+
+#12C|3
+Q: A drinks producer opens an online store with lower prices than its supermarkets. The supermarkets threaten to remove its products from the shelves. What type of conflict is this?
+= Vertical conflict
+- Horizontal conflict
+- Exclusive dealing
+- Reverse conflict
+> Producer với retailers: khác tầng, nên là vertical conflict. Đây cũng là rủi ro của multichannel distribution.
+
+#12C|2
+Q: Which statement about channel conflict is correct?
+= Some conflict is healthy, but long conflict can harm the channel
+- All conflict is harmful, so every channel must avoid it fully
+- Conflict happens only between two firms at the same level
+- Conflict does not appear when firms belong to one channel
+> Một chút conflict là cạnh tranh lành mạnh, giúp channel không thụ động. Conflict nặng hoặc kéo dài làm hại quan hệ và hiệu quả.
+
+#12C|2
+Q: A channel is most effective when each member ____.
+= does the tasks it can do best
+- tries to do all tasks by itself
+- works for its own short-run profit
+- has the same size and the same power
+> Mỗi member có một specialized role. Vấn đề là nhiều member chỉ nghĩ cho lợi ích ngắn hạn của riêng mình.
+
+#12C|2
+Q: Why do channel members often disagree, even when they depend on each other?
+= They often act alone in their own short-run interest
+- They are not allowed by law to share any information
+- They always belong to the same parent company
+- They sell products that satisfy no customer needs
+> Vì mỗi firm là một business riêng, họ bất đồng về việc ai làm gì và nhận phần thưởng nào.
+
+#12D|1
+Q: A conventional distribution channel consists of ____.
+= independent firms that each seek their own maximum profit
+- firms at all levels that act together as a unified system
+- two firms at one level that join for a new opportunity
+- one firm that owns the factories, warehouses and stores
+> Conventional channel: producers, wholesalers, retailers độc lập, mỗi bên tối đa lợi nhuận của mình, kể cả khi hại cả hệ thống.
+
+#12D|2
+Q: What is the main weakness of a conventional distribution channel?
+= It lacks leadership to assign roles and manage conflict
+- It gives one member full control over all the others
+- It allows a company to reach only one customer segment
+- It makes every channel member sign a long contract
+> Không ai có đủ quyền kiểm soát và không có cơ chế chính thức để phân vai hay giải quyết conflict. VMS ra đời để bù điểm này.
+
+#12D|1
+Q: Producers, wholesalers and retailers that act as a unified system, with channel leadership, form a ____.
+= vertical marketing system
+- horizontal marketing system
+- conventional channel
+- multichannel system
+> VMS = unified system. Một member sở hữu các member khác, có hợp đồng với họ, hoặc có đủ sức mạnh để họ hợp tác.
+
+#12D|1
+Q: Which list names the three main types of vertical marketing systems?
+= Corporate, contractual and administered
+- Corporate, conventional and exclusive
+- Intensive, selective and exclusive
+- Direct, indirect and multichannel
+> Corporate (ownership), contractual (contracts), administered (size and power). "Intensive, selective, exclusive" là số lượng intermediaries.
+
+#12D|1
+Q: A corporate VMS combines successive stages of production and distribution under ____.
+= single ownership
+- long-term contracts
+- the power of one member
+- a government license
+> Mỗi loại VMS có một "chất keo" riêng: corporate = ownership, contractual = contracts, administered = size and power.
+
+#12D|1
+Q: Independent firms at different levels of production and distribution join together through contracts. This is a(n) ____ VMS.
+= contractual
+- corporate
+- administered
+- conventional
+> Từ khóa: independent firms + contracts. Franchise organization là dạng phổ biến nhất.
+
+#12D|1
+Q: In an administered VMS, leadership comes from ____.
+= the size and power of one or a few members
+- common ownership of all channel stages
+- a formal contract among equal members
+- a court that settles all channel disputes
+> Administered VMS không dựa vào ownership hay contract mà dựa vào size and power, như Walmart hay P&G.
+
+#12D|3
+Q: Zara's parent company controls design, much of its production, its distribution center and its own stores. Which system is this?
+= Corporate VMS
+- Administered VMS
+- Franchise organization
+- Horizontal marketing system
+> Cùng một chủ sở hữu kiểm soát nhiều giai đoạn liên tiếp: corporate VMS. Nhờ vậy Zara đưa mẫu mới ra cửa hàng rất nhanh.
+
+#12D|3
+Q: Kroger, a large grocery chain, owns plants that make many of the store-brand items on its shelves. This is an example of a(n) ____.
+= corporate VMS
+- contractual VMS
+- administered VMS
+- horizontal system
+> Retailer sở hữu luôn khâu sản xuất: single ownership, nên là corporate VMS.
+
+#12D|3
+Q: Walmart does not own P&G or Kraft and has no franchise with them, but its huge volume lets it influence their prices, packaging and delivery. This is a(n) ____.
+= administered VMS
+- corporate VMS
+- contractual VMS
+- conventional channel
+> Không ownership, không franchise contract, chỉ có size and power: administered VMS.
+
+#12D|1
+Q: In a franchise organization, the channel member that links several stages in the production-distribution process is called the ____.
+= franchisor
+- franchisee
+- wholesaler
+- third-party provider
+> Franchisor = bên nhượng quyền (sở hữu brand, hệ thống). Franchisee = bên nhận quyền, vận hành cửa hàng.
+
+#12D|2
+Q: Sport Clips has grown to more than 1,700 locations through franchising. Franchising is a form of ____.
+= contractual VMS
+- corporate VMS
+- administered VMS
+- horizontal marketing system
+> Ví dụ trên slide. Franchise gắn kết bằng contract giữa franchisor và franchisee độc lập, nên thuộc contractual VMS.
+
+#12D|2
+Q: Ford and its network of independent franchised dealers are an example of a ____ franchise system.
+= manufacturer-sponsored retailer
+- manufacturer-sponsored wholesaler
+- service-firm-sponsored retailer
+- retailer-sponsored manufacturer
+> Manufacturer (Ford) bảo trợ cho retailers (dealers). Coca-Cola với bottlers là manufacturer-sponsored wholesaler. Burger King là service-firm-sponsored retailer.
+
+#12D|2
+Q: Coca-Cola licenses bottlers that buy its syrup, then bottle and sell the finished drinks to local retailers. Which franchise type is this?
+= Manufacturer-sponsored wholesaler
+- Manufacturer-sponsored retailer
+- Service-firm-sponsored retailer
+- Consumer-sponsored wholesaler
+> Bottlers đóng vai wholesalers, bán lại cho retailers. Vì thế là manufacturer-sponsored wholesaler franchise system.
+
+#12D|2
+Q: Burger King and its franchisee-operated restaurants around the world are an example of a ____ franchise system.
+= service-firm-sponsored retailer
+- manufacturer-sponsored retailer
+- manufacturer-sponsored wholesaler
+- supplier-sponsored distributor
+> Burger King là service firm cấp quyền cho các nhà hàng bán lẻ dịch vụ ăn uống: service-firm-sponsored retailer franchise.
+
+#12D|1
+Q: Two or more companies at one level join together to follow a new marketing opportunity. This arrangement is a ____.
+= horizontal marketing system
+- vertical marketing system
+- multichannel distribution system
+- contractual marketing system
+> Từ khóa: "at one level". Các firm có thể kết hợp vốn, năng lực sản xuất hoặc marketing resources.
+
+#12D|2
+Q: CVS Health runs pharmacies inside Target stores. Both companies and their customers benefit. This is an example of a ____.
+= horizontal marketing system
+- corporate vertical marketing system
+- conventional distribution channel
+- case of disintermediation
+> Ví dụ trên slide: hai retailers cùng tầng hợp tác (store-within-a-store). Cùng tầng thì là horizontal.
+
+#12D|3
+Q: Two competing airlines share flights, lounges and ticket systems so they can offer more destinations. Which channel arrangement is this?
+= Horizontal marketing system
+- Administered vertical system
+- Franchise organization
+- Exclusive distribution
+> Các firm cùng tầng, kể cả đối thủ, hợp tác để khai thác cơ hội chung: horizontal marketing system, giống Star Alliance trong sách.
+
+#12D|1
+Q: A single firm sets up two or more marketing channels to reach one or more customer segments. This is called ____.
+= multichannel distribution
+- horizontal marketing
+- disintermediation
+- intensive distribution
+> Multichannel = một firm, nhiều channels. Intensive = một sản phẩm có mặt ở càng nhiều outlets càng tốt. Hai khái niệm khác nhau.
+
+#12D|3
+Q: John Deere sells to homeowners and farmers through its own dealers, large retailers like Lowe's and its website. Which system does it use?
+= Multichannel distribution system
+- Conventional distribution channel
+- Horizontal marketing system
+- Corporate vertical system
+> Một firm dùng nhiều channels song song cho nhiều segments: multichannel distribution system.
+
+#12D|2
+Q: What is a key benefit of a multichannel distribution system?
+= Wider coverage and offers that fit different segments
+- Full control, with no risk of conflict between channels
+- Lower costs, because channel functions are no longer needed
+- A legal right to stop all dealers from selling other brands
+> Lợi ích: mở rộng sales, market coverage và điều chỉnh offer cho từng segment.
+
+#12D|2
+Q: What is the main danger of a multichannel distribution system?
+= Channels compete for the same buyers, so conflict grows
+- The company can reach only one segment at a time
+- The company must buy all the retailers it works with
+- Consumers have fewer places where they can buy
+> Nhiều channels cùng tranh một khách thì khó kiểm soát và dễ sinh conflict.
+
+#12D|1
+Q: Disintermediation happens when ____.
+= producers cut out resellers, or new types displace old ones
+- a firm adds more layers of wholesalers to its channel
+- two firms at the same level share their stores and staff
+- a dealer agrees to carry the full line of one producer
+> Disintermediation có 2 dạng: producer bỏ qua intermediaries để bán thẳng, hoặc intermediaries kiểu mới thay thế reseller truyền thống.
+
+#12D|2
+Q: Toys"R"Us was once the go-to place for toys, but discounters and online sellers took its customers and it closed its stores. This shows ____.
+= disintermediation
+- franchising
+- exclusive dealing
+- vertical integration
+> Ví dụ trên slide: reseller truyền thống bị các loại reseller mới (Walmart, Amazon) thay thế.
+
+#12D|3
+Q: An airline stops paying travel agents and sells tickets only through its own app. For the travel agents, this is a case of ____.
+= disintermediation
+- selective distribution
+- horizontal marketing
+- a tying agreement
+> Producer cắt bỏ intermediary và bán thẳng cho khách: disintermediation dạng thứ nhất.
+
+#12D|2
+Q: Netflix moved from DVDs by mail to streaming and then to original content. What is the main channel lesson of this story?
+= A firm must keep innovating in distribution or be displaced
+- A firm should never change a channel that works well today
+- A firm should add more wholesalers when technology changes
+- A firm must own physical stores to control its customers
+> Netflix từng đánh bại Blockbuster, rồi tự "abandon the past" để không bị chính streaming thay thế. Muốn không bị disintermediated thì phải tự đổi mới.
+
+#12D|3
+Q: A producer wants to sell online without angering its dealers. Which action best reduces channel conflict?
+= Take orders online but let local dealers deliver and earn
+- Sell online at a price far below the dealers' own prices
+- Ask dealers to stop selling the products on the website
+- Hide the online store so that dealers do not find out
+> Cách John Deere và Volvo làm: đơn online vẫn đi qua dealers, dealers vẫn có phần. Biến channel mới thành lợi ích chung thay vì đối đầu.
+
+#12E|1
+Q: What is the correct order of the four steps in marketing channel design?
+= Analyze consumer needs, set objectives, identify, evaluate
+- Set objectives, evaluate, identify, analyze consumer needs
+- Identify, evaluate, set objectives, analyze consumer needs
+- Evaluate, analyze consumer needs, identify, set objectives
+> Analyzing consumer needs → setting channel objectives → identifying major alternatives → evaluating alternatives. Luôn bắt đầu từ khách hàng.
+
+#12E|2
+Q: A channel gives faster delivery, a greater assortment and more add-on services. What does this mean?
+= Its service level is higher, and so are its costs
+- Its service level is lower, and so are its prices
+- It has become a direct channel with no members
+- It has moved from exclusive to selective distribution
+> Delivery nhanh, assortment rộng, add-on services nhiều = service level cao. Đổi lại channel tốn hơn và giá cho khách cao hơn.
+
+#12E|2
+Q: Many shoppers accept a lower service level at a discount store. What does this tell a channel designer?
+= Service must be balanced against costs and price preferences
+- Every channel should offer the highest service at any cost
+- Consumers never think about service when they choose stores
+- Price preferences should be ignored in channel planning
+> "Balance consumer needs against costs and customer price preferences": nhiều khách chấp nhận ít service để có giá thấp, như ở Walmart.
+
+#12E|2
+Q: Companies should state their channel objectives in terms of ____.
+= targeted levels of customer service
+- the number of dealers in each city
+- the total size of the sales force
+- the awards that its stores can win
+> Setting channel objectives = xác định targeted levels of customer service cho từng segment, rồi giảm tối đa chi phí channel để đạt mức đó.
+
+#12E|3
+Q: A farm sells fresh flowers that lose quality after two days. What channel does the chapter suggest for such perishable products?
+= A more direct channel, to avoid delay and handling
+- A longer channel, to add more storage and handling
+- An exclusive channel, to keep the supply very small
+- A franchise channel, to share the cost of the farm
+> Perishable products cần channel ngắn và trực tiếp hơn để tránh chậm trễ và qua tay quá nhiều người.
+
+#12E|2
+Q: In a depressed economy, producers often use shorter channels and drop unneeded services. Why?
+= To distribute goods in the most economical way
+- To raise the final price of their products
+- To give their wholesalers a larger share
+- To reach a higher level of customer service
+> Economic conditions ảnh hưởng tới channel objectives: kinh tế xấu thì cần cách phân phối rẻ nhất để giữ giá cuối thấp.
+
+#12E|1
+Q: When identifying major channel alternatives, a company looks at the types of intermediaries, the number of intermediaries and the ____.
+= responsibilities of each channel member
+- personal hobbies of each store manager
+- advertising budget of each competitor
+- number of product lines of each supplier
+> Ba mặt của channel alternatives: types, number, responsibilities.
+
+#12E|1
+Q: Stocking a product in as many outlets as possible is called ____ distribution.
+= intensive
+- selective
+- exclusive
+- direct
+> Intensive = càng nhiều điểm bán càng tốt, hợp với convenience products.
+
+#12E|1
+Q: Giving only a limited number of dealers the sole right to sell a product in their territories is called ____ distribution.
+= exclusive
+- intensive
+- selective
+- multichannel
+> Exclusive distribution: rất ít dealers, mỗi dealer có quyền riêng trong territory. Hay gặp ở luxury brands.
+
+#12E|1
+Q: Using more than one, but fewer than all, of the intermediaries who are willing to carry a product is ____ distribution.
+= selective
+- intensive
+- exclusive
+- horizontal
+> Selective nằm giữa intensive và exclusive. Hợp với shopping products như TV, furniture, home appliances.
+
+#12E|3
+Q: Which type of distribution fits toothpaste, candy and bottled water best?
+= Intensive distribution
+- Exclusive distribution
+- Selective distribution
+- Franchise distribution
+> Convenience products phải có mặt ở mọi nơi, mọi lúc khách muốn. Khách không tìm thấy thì mua brand khác ngay.
+
+#12E|3
+Q: Breitling watches sell for $5,000 to more than $100,000 through only a few authorized dealers in each market area. Which type of distribution is this?
+= Exclusive distribution
+- Intensive distribution
+- Selective distribution
+- Multichannel distribution
+> Rất ít authorized dealers ở mỗi khu vực: exclusive. Cách này củng cố distinctive positioning và nhận được dealer support mạnh hơn.
+
+#12E|3
+Q: STIHL sells its chain saws through chosen independent hardware dealers, not through Home Depot or Lowe's. Which type of distribution is this?
+= Selective distribution
+- Intensive distribution
+- Exclusive distribution
+- Direct distribution
+> Nhiều hơn một dealer nhưng không phải tất cả ai muốn bán: selective. Lợi ích: quan hệ tốt, selling effort tốt hơn, image tốt hơn.
+
+#12E|3
+Q: 200 electronics shops want to carry a new air purifier. The producer chooses the 40 shops with the best service and locations. This is ____ distribution.
+= selective
+- exclusive
+- intensive
+- conventional
+> 40 trên 200: "more than one but fewer than all" = selective.
+
+#12E|2
+Q: Why would a luxury brand choose exclusive distribution?
+= To protect its image and gain stronger dealer support
+- To make the product available in every store nearby
+- To reduce the price so that more people can buy it
+- To avoid giving dealers any rights in their area
+> Exclusive distribution tăng image, cho phép markup cao hơn và khiến dealer hỗ trợ bán hàng mạnh hơn.
+
+#12E|1
+Q: A producer and its intermediaries need to agree on price policies, conditions of sale, territory rights and ____.
+= specific services to be performed
+- the personal income of each buyer
+- the core customer value of rivals
+- the number of competitors allowed
+> Bốn nội dung trong "Responsibilities of Channel Members" trên slide.
+
+#12E|1
+Q: A company compares the likely sales, costs and profitability of different channel alternatives. Which criteria is it using?
+= Economic criteria
+- Control criteria
+- Adaptability criteria
+- Cultural criteria
+> Economic = tiền (sales, costs, profit). Control = mức quyền kiểm soát giữ lại. Adaptability = độ linh hoạt khi môi trường đổi.
+
+#12E|2
+Q: A brand fears that a ten-year contract with one distributor will stop it from moving online later. Which criteria is it thinking about?
+= Adaptability criteria
+- Economic criteria
+- Control criteria
+- Segmentation criteria
+> Lo ngại về cam kết dài hạn và khả năng đổi theo môi trường là adaptability criteria.
+
+#12E|2
+Q: A company does not want a powerful retailer to decide how its product is displayed and promoted. Which criteria is most relevant here?
+= Control criteria
+- Economic criteria
+- Adaptability criteria
+- Warehousing criteria
+> Dùng intermediaries nghĩa là trao cho họ một phần quyền control. Các điều kiện khác như nhau thì công ty muốn giữ càng nhiều control càng tốt.
+
+#12E|3
+Q: In low-income areas of Brazil, Nestlé uses thousands of self-employed sellers with refrigerated carts who go door to door. What does this show?
+= Channels must be adapted to local market structures
+- One global channel system works well in every country
+- Developing countries do not need distribution systems
+- Direct selling is always cheaper than supermarkets
+> International channel design: mỗi nước có hệ thống phân phối riêng nên global marketers phải adapt channel strategy.
+
+#12F|1
+Q: Selecting, managing, motivating and evaluating individual channel members over time is called ____.
+= marketing channel management
+- marketing channel design
+- marketing logistics
+- disintermediation
+> Design = thiết kế channel (4 bước). Management = vận hành channel đã chọn: select, manage, motivate, evaluate.
+
+#12F|2
+Q: Which factors should a company check when it selects intermediaries?
+= Years in business, other lines carried and reputation
+- Age, income and lifestyle of the store's customers' parents
+- Number of ads that the intermediary has seen on television
+- Unit cost, markup rate and break-even point of the producer
+> Ngoài ra còn location, growth and profit record, cooperativeness.
+
+#12F|2
+Q: "The company must sell not only through its intermediaries but also to and with them." What does this mean?
+= Treat intermediaries as first-line customers and partners
+- Sell products to intermediaries at the full retail price
+- Replace intermediaries with the company's own sales force
+- Give intermediaries full control of the company's strategy
+> Đây là partner relationship management: coi channel members là khách hàng tuyến đầu và là đối tác dài hạn.
+
+#12F|2
+Q: What do partner relationship management (PRM) systems help a company do?
+= Recruit, train, motivate and evaluate channel partners
+- Design new logos, slogans and packages for its brands
+- Measure the reach and frequency of a media plan
+- Calculate the break-even volume of a new product
+> PRM dành cho channel partners, giống như CRM dành cho customers.
+
+#12F|3
+Q: Caterpillar calls its 189 independent dealers inside partners and works with them on design, delivery and support. Which idea does this show best?
+= Managing and motivating channel members as partners
+- Cutting out dealers through direct online selling
+- Using a corporate VMS to own every dealer
+- Using intensive distribution for heavy machines
+> Dealers độc lập (không sở hữu) nhưng được đối xử như đối tác bên trong: strong partner relationship management.
+
+#12F|2
+Q: A dealer performs poorly for two quarters. According to the chapter, what should the company do first?
+= Help the dealer improve, and replace it only as a last resort
+- End the contract at once and sue the dealer for lost sales
+- Ignore the results because dealers are independent firms
+- Move all of its products into the dealer's main competitor
+> Evaluating channel members: thưởng cho bên làm tốt, hỗ trợ bên làm kém, thay thế là lựa chọn cuối cùng.
+
+#12F|2
+Q: Which set of standards is used to evaluate channel members?
+= Sales quotas, inventory levels and delivery time
+- Reach, frequency and impact of the media used
+- Awareness, liking and preference of the target audience
+- Brand name selection, sponsorship and development
+> Ngoài ra: treatment of damaged and lost goods, cooperation in promotion and training, services to customers.
+
+#12F|1
+Q: A seller requires its dealers not to handle competitors' products. This is called ____.
+= exclusive dealing
+- exclusive distribution
+- selective distribution
+- a tying agreement
+> Exclusive distribution = chỉ cho một số outlets bán hàng của mình. Exclusive dealing = cấm outlets đó bán hàng của đối thủ. Rất dễ nhầm.
+
+#12F|1
+Q: An agreement in which a dealer must take most or all of a producer's line in order to get the strong brand is a(n) ____.
+= tying agreement
+- exclusive dealing contract
+- territorial agreement
+- price-fixing agreement
+> Tying agreement, còn gọi là full-line forcing: muốn bán món mạnh thì phải lấy cả dòng.
+
+#12F|1
+Q: A producer agrees not to sell to other dealers in a given area, or a dealer agrees to sell only in its own area. These are ____.
+= exclusive territorial agreements
+- full-line forcing agreements
+- multimodal transport agreements
+- vendor-managed inventory plans
+> Từ khóa: area, territory. Loại này thường đi kèm exclusive dealing.
+
+#12F|3
+Q: A famous cola company tells a store, "You can sell our cola only if you also take our water, juice and tea." This is a ____.
+= tying agreement
+- territorial agreement
+- horizontal marketing system
+- reverse logistics plan
+> Ép lấy cả line để được bán brand mạnh: tying agreement (full-line forcing).
+
+#12F|3
+Q: A fridge brand allows a shop to sell its products only if the shop does not sell any other fridge brand. This is ____.
+= exclusive dealing
+- intensive distribution
+- a tying agreement
+- horizontal conflict
+> Cấm bán đối thủ = exclusive dealing. Nếu ép lấy thêm các sản phẩm khác của mình thì mới là tying agreement.
+
+#12F|2
+Q: In the United States, exclusive dealing contracts are legal as long as they are voluntary and ____.
+= do not substantially lessen competition
+- give the producer a monopoly in the area
+- cover the full line of the producer's goods
+- are signed by all of the producer's rivals
+> Clayton Act: hợp pháp nếu không làm giảm đáng kể cạnh tranh, không tạo monopoly và hai bên tự nguyện.
+
+#12F|2
+Q: CVS Health stopped selling cigarettes because they did not fit its health mission. What does this show about channels?
+= Even established brands can lose the channels they want
+- Producers can always force retailers to carry a brand
+- Retailers have no power to choose what they will sell
+- Exclusive dealing is the best choice for drugstores
+> Cả brand lâu đời cũng có thể khó giữ distribution, nhất là khi làm việc với powerful resellers.
+
+#12G|1
+Q: Planning, implementing and controlling the physical flow of goods, services and information from points of origin to points of consumption at a profit is ____.
+= marketing logistics
+- channel conflict
+- sales promotion
+- partner selection
+> Marketing logistics còn gọi là physical distribution: right product, right customer, right place, right time, có lời.
+
+#12G|1
+Q: What should be the goal of marketing logistics?
+= A targeted level of customer service at the least cost
+- The maximum level of customer service at the least cost
+- The lowest possible cost, without thinking about service
+- The fastest delivery possible, whatever it costs to offer
+> Bẫy kinh điển: "maximum service at least cost" nghe hay nhưng không thể. Mục tiêu đúng là TARGETED level of service at the least cost.
+
+#12G|2
+Q: Why can no logistics system both maximize service and minimize cost?
+= Fast delivery and large stocks raise distribution costs
+- Customers never notice changes in the service level
+- Service and cost are decided by different competitors
+- Large stocks always reduce the cost of distribution
+> Maximum service = giao nhanh, tồn kho lớn, assortment linh hoạt, cho trả hàng dễ. Tất cả đều làm tăng chi phí: trade-off.
+
+#12G|1
+Q: Which list names the four major logistics functions on the slides?
+= Warehousing, inventory, transportation, information management
+- Advertising, personal selling, public relations, direct marketing
+- Selecting, managing, motivating and evaluating channel members
+- Information, promotion, contact and matching with the buyers
+> Warehousing, inventory management, transportation, logistics information management. Đừng nhầm với channel functions hay channel management.
+
+#12G|1
+Q: Managing upstream and downstream value-added flows among suppliers, the company, resellers and final consumers is ____.
+= supply chain management
+- brand management
+- reverse logistics
+- channel leadership
+> Supply chain management bao trùm cả inbound, outbound và reverse logistics.
+
+#12G|3
+Q: Customers send back shoes that do not fit. The company checks, repacks or recycles them. Which part of logistics is this?
+= Reverse logistics
+- Inbound logistics
+- Outbound logistics
+- Piggyback logistics
+> Inbound = supplier → factory. Outbound = factory → resellers → customers. Reverse = hàng lỗi, thừa, trả lại đi ngược về.
+
+#12G|2
+Q: Moving materials and parts from suppliers to the factory is called ____ logistics.
+= inbound
+- outbound
+- reverse
+- contract
+> Inbound = đi vào nhà máy. Outbound = đi ra tới resellers và customers.
+
+#12G|2
+Q: How does a distribution center differ from a storage warehouse?
+= It is designed to move goods, not just to store them
+- It keeps goods for a much longer time than a warehouse
+- It is owned by the government and not by companies
+- It handles information only and never touches products
+> Storage warehouse giữ hàng trung và dài hạn. Distribution center lớn, tự động hóa cao, nhận đơn và giao hàng nhanh, như fulfillment center của Amazon.
+
+#12G|2
+Q: New stock arrives exactly when it is needed, so the company holds only a few days of inventory. This is a ____ system.
+= just-in-time logistics
+- vertical marketing
+- multichannel distribution
+- exclusive territory
+> Just-in-time giảm mạnh inventory-carrying costs nhưng đòi hỏi forecast chính xác và giao hàng nhanh, thường xuyên, linh hoạt.
+
+#12G|2
+Q: Small transmitter chips placed in products or packages tell a company exactly where each item is. This technology is ____.
+= RFID
+- GRPs
+- PRM
+- VMS
+> RFID = "smart tag". GRPs là gross rating points trong media, PRM là partner relationship management, VMS là vertical marketing system.
+
+#12G|3
+Q: A company must send a small, high-value shipment of fresh orchids from Da Lat to Tokyo by tomorrow. Which transportation mode fits best?
+= Air
+- Water
+- Rail
+- Pipeline
+> Air đắt nhưng nhanh, hợp với perishables và hàng high-value, low-bulk. Water rẻ nhưng chậm nhất.
+
+#12G|2
+Q: Which transportation mode is low in cost for bulky, low-value, nonperishable goods, but is also the slowest?
+= Water
+- Air
+- Truck
+- Pipeline
+> Water carriers: rẻ cho than, cát, ngũ cốc, dầu, nhưng chậm nhất và phụ thuộc thời tiết. Truck thì linh hoạt về tuyến đường và lịch.
+
+#12G|2
+Q: Combining two or more modes of transportation, such as rail and trucks, is called ____ transportation.
+= multimodal
+- multichannel
+- horizontal
+- integrated
+> Multimodal transportation. Ví dụ piggyback = rail + truck, fishyback = water + truck. Đừng nhầm với multichannel distribution.
+
+#12G|3
+Q: A supermarket shares live sales and stock data with its milk supplier. The supplier then decides when and how much to deliver. This is ____.
+= vendor-managed inventory
+- third-party logistics
+- exclusive dealing
+- storage warehousing
+> VMI: khách chia sẻ real-time data, supplier chịu trách nhiệm quản lý inventory và deliveries.
+
+#12G|1
+Q: The logistics concept that emphasizes teamwork, both inside the company and among all channel organizations, is ____.
+= integrated logistics management
+- conventional distribution
+- reverse logistics
+- economic evaluation
+> Slide: providing customer service and trimming distribution costs requires teamwork internally and externally.
+
+#12G|3
+Q: A fashion start-up pays DHL to store, pack and ship all its orders so that it can focus on design. DHL is acting as a ____.
+= third-party logistics provider
+- manufacturer-sponsored retailer
+- horizontal marketing partner
+- franchise organization
+> 3PL làm một phần hoặc toàn bộ logistics cho client. Lý do dùng: làm tốt hơn và rẻ hơn, công ty tập trung vào core business, và 3PL hiểu môi trường logistics phức tạp.
+
+#12G|2
+Q: GM's yearly logistics bill is about $8 billion. Why does the chapter mention this number?
+= Even a small percentage saving is worth a lot of money
+- Car companies should stop using independent dealers
+- Logistics has no effect on customer satisfaction
+- GM sells more cars than any other firm in the world
+> Logistics chiếm phần chi phí rất lớn, nên cải thiện một chút cũng tiết kiệm được nhiều tiền và tạo competitive advantage.

@@ -1,0 +1,482 @@
+== starbucks | product | 8 | Starbucks
+title: Starbucks: selling more than coffee
+from: Brand mở đầu slide Chapter 8
+src: Starbucks: lịch sử thiết kế cửa hàng | https://about.starbucks.com/history/the-purple-chair/
+src: Starbucks: sứ mệnh và phúc lợi cho nhân viên | https://about.starbucks.com
+src: Textbook Chapter 8 và 9 (logo, VIA instant coffee, Seattle's Best)
+text:
+Starbucks opened its first store in Seattle in 1971. At that time people came in, bought coffee and left, because the store had no seats. From 1987 the company added seats, and later it gave its stores a warm, "lived-in" look. Starbucks wanted to be a "third place", a comfortable place between home and work.
+
+Today a Starbucks latte costs much more than coffee made at home, but customers come back again and again. The cup carries the green mermaid logo. The barista writes the customer's name on the cup and can change the drink for each person. People can sit down, study, work or meet friends, and they can order ahead with the mobile app. The company says that it does not just sell coffee. It sells the "Starbucks Experience", and its message is "Life happens over coffee".
+
+Starbucks calls its employees "partners". Most partners work enough hours to receive benefits such as health care, company stock and full college tuition. The company also plans to fill 90% of its store leadership jobs with people from inside. In return, it asks partners to give every customer "a moment of connection".
+
+The business has also grown outside the coffee shop. Starbucks VIA is an instant coffee that people can make at home or at the office. The company tested it in Chicago and Seattle before it was sold across the country. For many years Starbucks also owned Seattle's Best Coffee, a cheaper brand that competed with Dunkin' Donuts and McDonald's.
+
+? 1 | 8 | 12
+q: Using the three levels of product, explain what a customer really buys at Starbucks.
+need: Three levels of product (core customer value, actual product, augmented product)
+hint: Cụm "really buys" gần như trùng với câu hỏi của core customer value: "What is the buyer really buying?". Khi đề hỏi khách mua gì ngoài sản phẩm, hãy nghĩ tới three levels of product và đi từ trong ra ngoài.
+m: People come to rest, study or meet friends in a "third place" => Core customer value => Đây là điều khách thật sự muốn: sự thoải mái và kết nối, không phải ly cà phê.
+m: The latte itself, made for each person => Actual product => Phần khách nếm và cầm được: quality và features.
+m: The cup with the green mermaid logo and the warm store design => Actual product => Brand name, packaging và design đều thuộc actual product.
+m: Customers can order ahead with the mobile app => Augmented product => Dịch vụ cộng thêm quanh sản phẩm chính.
+x: Unsought product; Product line
+c: Starbucks asks what customers really want, not only what they want to drink.
+c: The answer is a comfortable place and a human moment (core customer value).
+c: It turns this value into something real: good coffee, the logo and the store design (actual product).
+c: It adds extra service, such as the mobile app (augmented product).
+c: Together they create an experience that coffee at home cannot give.
+c: So customers accept a higher price and come back.
+D: Product planners look at a product on three levels: core customer value, the actual product and the augmented product. The core level answers the question "What is the buyer really buying?"
+M: At Starbucks, the core customer value is not coffee. It is a comfortable "third place" between home and work, where people can relax and connect with others. The actual product is what people can see and taste: the latte, the green mermaid logo, the cup and the store design. The augmented product is the extra service around it, such as ordering ahead with the mobile app.
+E: These levels support each other. Because the core value is an experience, good coffee alone is not enough. The store must feel warm and the service must be easy, so that customers really feel the "Starbucks Experience". Coffee made at home can copy the drink, but it cannot copy the place and the service.
+C: Therefore, customers buy a moment of comfort and connection, and coffee is only one part of it. This is why they accept a higher price and come back.
+v: Trình tự an toàn là core, rồi actual, rồi augmented, mỗi tầng ít nhất một dữ kiện lấy từ case. Phần ăn điểm về logical thinking nằm ở đoạn "Giải thích vì sao": nói được vì sao ba tầng phải đi cùng nhau thì khách mới chịu trả giá cao.
+r: Nêu đủ 3 tầng và giải thích ngắn từng tầng
+r: Mỗi tầng có ít nhất 1 dữ kiện lấy từ case
+r: Nói rõ core là trải nghiệm, không phải cà phê
+r: Có câu because/so nối 3 tầng với nhau
+r: Kết luận trả lời đúng chữ "really buys"
+w: Ghi core customer value là "coffee". Cà phê là actual product. Core phải trả lời khách muốn điều gì khi bước vào quán.
+
+? 2 | 8 | 12
+q: Starbucks spends a lot of money on its partners (employees). Use the service profit chain to explain how this can bring more profit.
+need: Service profit chain (5 links); internal marketing
+hint: Đề nối "employees" với "profit". Đó chính là hai đầu của service profit chain. Hễ thấy công ty dịch vụ chăm nhân viên rồi lợi nhuận tăng thì nhớ chuỗi 5 mắt xích này.
+m: Health care, company stock, college tuition and promotion from inside => Internal service quality => Công ty đối xử tốt với nhân viên trước.
+m: Partners feel respected and stay longer => Satisfied and productive service employees => Kết quả của mắt xích đầu tiên.
+m: Baristas write the name and give "a moment of connection" => Greater service value => Khách nhận dịch vụ tốt hơn nhờ nhân viên vui.
+m: Customers come back again and again => Satisfied and loyal customers => Khách hài lòng thành khách trung thành.
+m: More visits at a higher price => Healthy service profits and growth => Mắt xích cuối: lợi nhuận và tăng trưởng.
+x: Service perishability; Brand sponsorship
+c: Starbucks gives partners good benefits and chances to grow.
+c: Partners feel respected, so they work better and stay longer.
+c: Happy partners give customers warm, personal service.
+c: Customers enjoy the visit, so they are satisfied and come back.
+c: Loyal customers buy more often, so sales and profit grow.
+c: Starbucks can use part of the profit to invest in partners again.
+D: The service profit chain links a service company's profit with employee and customer satisfaction. It has five links: internal service quality, satisfied and productive service employees, greater service value, satisfied and loyal customers, and healthy service profits and growth.
+M: Starbucks starts with internal service quality. It gives partners health care, company stock and college tuition, and it fills most leadership jobs from inside. As a result, partners feel respected and want to do a good job.
+E: In a coffee shop, the barista is part of the service, so the mood of the barista changes the customer's experience. Happy partners write the customer's name, change the drink and create "a moment of connection". Because customers receive more value, they are more satisfied and come back again and again. Loyal customers buy more often and accept a higher price, so sales and profit grow.
+C: Therefore, spending on partners is not only a cost. It is the first link of a chain that ends with profit. This is also called internal marketing: a company must take care of its employees before it can take care of its customers.
+v: Đây là dạng đề linear thinking rõ nhất của Chapter 8. Viết đủ 5 mắt xích theo đúng thứ tự, mỗi mắt xích một câu, và dùng so / because / as a result để nối. Nêu thêm internal marketing ở cuối để ghi điểm mở rộng.
+r: Kể đúng 5 mắt xích theo thứ tự
+r: Gắn benefits của partners vào internal service quality
+r: Giải thích vì sao nhân viên vui làm dịch vụ tốt hơn
+r: Nối khách trung thành với doanh thu và lợi nhuận
+r: Kết luận: chi cho nhân viên là đầu tư
+w: Nhảy thẳng từ "nhân viên được phúc lợi tốt" sang "lợi nhuận tăng" và bỏ hai mắt xích ở giữa (service value, customer loyalty).
+
+? 3 | 8 | 12
+q: Starbucks put its own name on VIA instant coffee, but it kept Seattle's Best Coffee as a separate brand. Use brand development strategies to explain these two choices.
+need: Brand development (line extension, brand extension, multibrands, new brands)
+hint: Đề nhắc tới việc dùng lại tên cũ hay giữ tên khác. Hãy vẽ ngay bảng 2x2: brand name (existing/new) và product category (existing/new).
+m: VIA uses the Starbucks name on instant coffee, a new category for the company => Brand extension => Tên cũ, category mới.
+m: Seattle's Best is another brand name, but it also sells coffee => Multibrands => Tên khác, cùng category.
+m: People already trust the Starbucks name, so they try VIA more easily => Benefit of brand equity => Tên mạnh giúp sản phẩm mới được nhận ra và chấp nhận nhanh.
+m: Cheap coffee under the Starbucks name could hurt the premium image => Risk of brand dilution => Lý do phải giữ brand rẻ tách riêng.
+x: Line extension; Private brand
+c: Starbucks wants to grow outside its coffee shops.
+c: For people who make coffee at home, it uses the trusted Starbucks name on VIA (brand extension).
+c: The known name makes buyers feel safe to try the new product.
+c: For price-sensitive buyers, a cheap product under the same name could hurt the premium image.
+c: So it uses a separate name, Seattle's Best, in the same category (multibrands).
+c: The company reaches two segments and protects its main brand.
+D: A company can develop its brands in four ways: line extension, brand extension, multibrands and new brands. The choice depends on two questions. Is the brand name existing or new? Is the product category existing or new?
+M: VIA is a brand extension. Starbucks used its existing name in a new category, instant coffee. Seattle's Best is an example of multibrands, because it is a different brand name in the same coffee category.
+E: The reasons are different. Customers already trust Starbucks, so the name helps people notice VIA and try it quickly. However, this strategy has a risk. If VIA tasted bad, it could hurt the main brand, so the company tested it in two cities first. For cheap coffee, the Starbucks name is not a good choice because a low price can damage its premium image. A separate brand can fight with Dunkin' Donuts and McDonald's without this danger.
+C: In short, Starbucks uses its own name when the name adds value, and uses another name when a low price could weaken it. In this way, it serves two segments and protects its brand equity.
+v: Luôn xác định hai trục trước rồi mới gọi tên chiến lược. Sau đó nói lợi ích và rủi ro của từng lựa chọn, vì đề hỏi "explain these choices" chứ không chỉ hỏi tên.
+r: Nêu 2 trục: brand name và product category
+r: VIA = brand extension, có lý do
+r: Seattle's Best = multibrands, có lý do
+r: Nêu được rủi ro cho thương hiệu chính
+r: Kết luận nối với segment và brand equity
+w: Gọi VIA là line extension chỉ vì "cũng là cà phê". Nếu bạn chọn cách hiểu này, phải nói rõ category bạn đang dùng là "coffee"; không nói rõ thì lập luận bị hở.
+more: How does Starbucks manage the four service characteristics? | Variability là điểm chính: training và quy trình chung cho mọi cửa hàng; perishability: app giúp đặt trước để giảm giờ cao điểm.
+more: Why could Starbucks remove its name from the logo? | Brand knowledge và brand equity đã rất cao, nên chỉ cần hình mermaid màu xanh là nhận ra.
+
+== airbnb | product | 8 | Airbnb
+title: Airbnb: a stay that feels local
+from: Company Case của textbook, Chapter 8
+src: Textbook Chapter 8, Company Case "Airbnb" (số liệu năm 2016)
+text:
+Big hotel chains give guests a standard experience. Rooms in different cities look almost the same, so guests know what to expect. Airbnb promises the opposite: an authentic local experience. It is an online marketplace that connects people who rent out space in their homes (hosts) with people who need a place to stay (guests). Airbnb does not own any property.
+
+The idea started when the two founders rented out three air mattresses in their San Francisco apartment for $40 a night. By 2016 the site had more than 2 million listings and 60 million guests in 191 countries. Every place is different: a guest can book a sofa, a whole house or even a castle. Hosts choose their own price and can rent by the day, the week or the month.
+
+At first, many people were afraid to stay with strangers. Airbnb answered with a rating system in which hosts and guests review each other, a "superhost" status for the best hosts, photos and details for each place, a verification process, a 24-hour safety hotline and insurance that covers up to $1 million of damage for hosts.
+
+Airbnb sees hosts as its most important customers. It invited 5,000 hosts from 110 countries to a big event in Paris, and it encourages them to offer extra help, such as airport pickup and walking tours. The company also changed its logo to a symbol of belonging, called the "bélo", and introduced a new slogan: "Belong Anywhere".
+
+? 1 | 8 | 14
+q: How do the four characteristics of services apply to Airbnb? How does Airbnb deal with each one?
+need: Four service characteristics (intangibility, inseparability, variability, perishability)
+hint: Đề nói thẳng "four characteristics of services", nên việc khó không phải là nhớ tên mà là ghép đúng dữ kiện và nêu cách xử lý cho từng đặc điểm.
+m: Guests cannot see or try the room before they book, so the site shows photos and reviews => Intangibility => Dịch vụ không thấy, không thử trước được; cần tạo bằng chứng về quality.
+m: The host greets the guest and is part of the stay => Inseparability => Người cung cấp và khách cùng tạo ra dịch vụ, không tách nhau được.
+m: Every home and every host is different => Variability => Quality thay đổi theo người làm, nơi chốn và thời điểm.
+m: A room that is empty tonight cannot be sold tomorrow; hosts change the price and the length of stay => Perishability => Dịch vụ không cất kho được; cần cân đối cung và cầu.
+x: Brand sponsorship; Product mix depth
+c: A stay is a service, so guests cannot check it before they pay.
+c: A stranger's home makes this risk feel bigger, because every host is different.
+c: Airbnb gives proof of quality: photos, reviews, verification and superhost status.
+c: Guests can compare places and feel safer.
+c: Hosts want good reviews, so they give better service.
+c: More good stays bring more guests and more hosts to the site.
+D: Services have four characteristics: intangibility, inseparability, variability and perishability. A service company must find a way to deal with each of them.
+M: First, a stay is intangible, because guests cannot see or try it before they book. Airbnb makes it more "visible" with photos, details and reviews. Second, the service is inseparable from the host, who greets and helps the guest. So Airbnb supports hosts and encourages them to offer airport pickup or walking tours. Third, quality is variable, because every home is different. Airbnb controls this with two-way ratings, a verification process and the superhost status. Fourth, the service is perishable, because an empty room tonight cannot be sold tomorrow. Hosts can change their price and rent by the day, week or month to fill empty nights.
+E: These answers work because they lower the risk for guests. When people trust the information, they are ready to stay with a stranger. Airbnb even turns variability into an advantage, because each unique place becomes an authentic experience.
+C: In conclusion, Airbnb does not remove the four characteristics. It manages them with information, trust and flexible hosts.
+v: Cách chắc điểm là dùng đúng một khuôn cho cả 4 đặc điểm: tên, dữ kiện trong case, cách Airbnb xử lý. Ý ghi điểm cao là nhận ra Airbnb biến variability thành điểm mạnh, ngược với khách sạn.
+r: Đủ 4 đặc điểm, đúng tên
+r: Mỗi đặc điểm gắn 1 dữ kiện đúng
+r: Mỗi đặc điểm có cách Airbnb xử lý
+r: Giải thích vì sao cách xử lý đó có tác dụng
+r: Có câu kết luận chung
+w: Nhầm inseparability với intangibility. Intangibility là khách không thấy, không thử trước được; inseparability là dịch vụ gắn liền với người cung cấp và khách cũng có mặt.
+
+? 2 | 8 | 12
+q: How does Airbnb differentiate its offer, its delivery and its image from hotel chains?
+need: Managing service differentiation (offer, delivery, image)
+hint: Ba chữ offer, delivery, image là ba cách làm khác biệt dịch vụ để không phải cạnh tranh bằng giá.
+m: More than 2 million unique places, from a sofa to a castle, with a local feeling => Differentiated offer => Cái khách nhận được khác hẳn phòng khách sạn tiêu chuẩn.
+m: Verified hosts and superhosts greet guests and can offer airport pickup or walking tours => Differentiated delivery => Khác ở cách phục vụ và con người phục vụ.
+m: The "bélo" symbol and "Belong Anywhere" => Differentiated image => Khác ở biểu tượng và thương hiệu.
+m: Hotels look almost the same in every city => The competitor's standard offer => Mốc so sánh để chứng minh sự khác biệt.
+x: Service productivity; Product line filling
+c: Hotel chains sell the same safe and standard room everywhere.
+c: If Airbnb sold the same thing, customers would only compare price.
+c: So it offers something different: unique homes and local life (offer).
+c: Local hosts deliver this experience in person (delivery).
+c: The bélo symbol and "Belong Anywhere" make this idea easy to remember (image).
+c: Customers choose Airbnb for the experience, not only for a low price.
+D: When services look the same, customers mainly care about price. A company can avoid this by differentiating its offer, its delivery and its image.
+M: Airbnb differentiates its offer with more than 2 million unique places, from a sofa to a castle, while hotel rooms look almost the same in every city. It differentiates its delivery through people. Verified hosts and superhosts welcome guests and can offer airport pickup or walking tours. It differentiates its image with the "bélo" symbol and the slogan "Belong Anywhere".
+E: The three parts say the same thing. The offer is local, the delivery is done by local people, and the image promises that guests will belong to the place. Because the parts fit together, the difference is clear and hard for hotels to copy. A hotel can lower its price or add new furniture, but it cannot easily give guests a local friend.
+C: Therefore, Airbnb does not compete only on price. It competes on an authentic experience, and the brand image helps people remember it.
+v: Điểm dễ mất là lẫn offer với delivery. Offer là khách nhận được gì; delivery là ai phục vụ và phục vụ bằng cách nào; image là khách nhớ biểu tượng gì.
+r: Nêu vì sao phải khác biệt (tránh cạnh tranh giá)
+r: Offer đúng dữ kiện
+r: Delivery đúng dữ kiện (con người, quy trình)
+r: Image đúng dữ kiện (symbol, slogan)
+r: Nối ba phần thành một thông điệp chung
+w: Chỉ mô tả Airbnb mà không so với hotel chains. "Differentiate" luôn cần đối thủ để so sánh.
+
+? 3 | 8 | 12
+q: Airbnb hosts are not employees. Can we still use internal and interactive marketing to explain how Airbnb works?
+need: Three types of service marketing (external, internal, interactive)
+hint: Tam giác company, employees, customers. Đề cài bẫy "hosts are not employees" để xem bạn có lập luận được không, không phải chỉ thuộc định nghĩa.
+m: The slogan "Belong Anywhere" speaks to travellers => External marketing => Công ty nói với khách.
+m: The event in Paris for 5,000 hosts and the superhost status => Internal marketing => Công ty động viên và định hướng người phục vụ.
+m: The host welcomes the guest and shows the neighbourhood => Interactive marketing => Người phục vụ và khách gặp nhau; quality được tạo ra tại đây.
+m: Hosts are outside the company but they deliver the service => Service employees' role => Lý do vẫn dùng được khung này dù họ không phải nhân viên.
+x: Trade promotion; Horizontal marketing system
+c: Guests meet the host, not the Airbnb company.
+c: So the host plays the role of the service employee.
+c: Airbnb must first win and guide the hosts (internal marketing).
+c: Good hosts then create good moments with guests (interactive marketing).
+c: These moments keep the promise of "Belong Anywhere" (external marketing).
+c: So the model still works, even though hosts are not employees.
+D: Service marketing has three parts. External marketing is between the company and customers, internal marketing is between the company and its service employees, and interactive marketing is between employees and customers.
+M: Hosts do not work for Airbnb, but guests meet the host, not the company. So hosts play the role of service employees. Airbnb uses external marketing when it speaks to travellers with "Belong Anywhere". It uses internal marketing when it invites 5,000 hosts to Paris, gives them guidelines and rewards the best ones with superhost status. Interactive marketing happens when a host welcomes guests and shows them the neighbourhood.
+E: This is important because Airbnb cannot order hosts to be friendly. It can only motivate them. If hosts feel valued, they offer better service, so guests receive the experience that the slogan promises. If hosts are careless, external marketing will create a promise that nobody keeps.
+C: Yes, we can still use the three types of marketing, because they describe who delivers the service, not who signs a work contract. For Airbnb, internal marketing to hosts is the key step.
+v: Trả lời thẳng câu hỏi Yes/No rồi mới giải thích. Đề dạng "can we still…" chấm lập luận: bạn phải nói vì sao khung lý thuyết vẫn dùng được khi điều kiện khác đi.
+r: Nêu 3 loại marketing và ai với ai
+r: Trả lời rõ Yes hoặc No
+r: Giải thích hosts đóng vai service employees
+r: Mỗi loại có dữ kiện trong case
+r: Nêu hệ quả nếu internal marketing kém
+w: Chỉ viết định nghĩa của ba loại marketing và bỏ qua chi tiết "hosts are not employees".
+more: Apply the service profit chain to Airbnb. | Internal service quality dành cho hosts, rồi tới host hài lòng, service value, khách trung thành, lợi nhuận.
+more: How much of a threat are hotel chains to Airbnb? | Hotel dễ bắt chước vị trí và giá, khó bắt chước quan hệ host và guest; thêm rủi ro luật thuê nhà ở một số thành phố.
+
+== gopro | product | 8 | GoPro
+title: GoPro: not just a camera
+from: Brand mở đầu Chapter 8 trong textbook
+src: Textbook Chapter 8, câu chuyện mở đầu về GoPro (số liệu năm 2015)
+text:
+GoPro makes small HD video cameras that people can wear. Users fix the camera to a helmet, a wrist, a skateboard or a snow ski and film while they move. The entry model costs less than $200 and works up to 130 feet under water. In only four years the company's sales grew five times to more than $1.4 billion, and GoPro held 47.5% of the action-camera market.
+
+However, GoPro says that it is not just building hardware. Its goal is to help people capture and share their most meaningful experiences. The company thinks about four steps in a customer's story: capture (film it), creation (edit it), broadcast (share it) and recognition (get likes and views).
+
+It gives customers something for each step. There are many mounts and accessories for filming, a free editing program called GoPro Studio, an app that controls the camera and helps people share, and the GoPro Channel, where people watch the best videos. Some TV ads are made from videos that customers filmed. Professional film makers also use the camera, and Felix Baumgartner wore five GoPros when he jumped from the edge of space.
+
+Fans talk about the brand every day. They uploaded almost half a million videos in one year and used the GoPro hashtag more than 45,000 times a day. The brand had 9.2 million Facebook fans, while Canon USA had only 1.1 million. GoPro's line is "Be a HERO".
+
+? 1 | 8 | 12
+q: GoPro says that it is not just building hardware. Explain this idea with the three levels of product.
+need: Three levels of product
+hint: "Not just hardware" nghĩa là giá trị nằm ngoài vật thể. Đó là tín hiệu của core customer value và augmented product.
+m: Capture and share the most meaningful moments; feel like a hero => Core customer value => Khách mua khả năng kể câu chuyện của mình, không mua ống kính.
+m: A small, wearable, waterproof HD camera with the GoPro HERO name => Actual product => Features, design, quality và brand name.
+m: Free GoPro Studio software and the app => Augmented product => Dịch vụ giúp khách dùng camera tốt hơn.
+m: The GoPro Channel, where good videos get views => Augmented product => Phần thêm vào giúp khách được công nhận.
+x: Industrial product; Shopping product
+c: Many companies can build a small camera.
+c: GoPro asks why people film: they want to keep and share great moments.
+c: So the camera must be small, strong and easy to wear (actual product).
+c: But a video in the camera has no value until it is edited and shared.
+c: So GoPro adds free software, an app and a channel (augmented product).
+c: Customers can finish the whole story, and the brand becomes hard to replace.
+D: A product has three levels. The core customer value is the benefit that the buyer really wants. The actual product is the real item with its features, design, quality and brand name. The augmented product is the extra service and benefits around it.
+M: For GoPro, the core value is to capture and share meaningful moments and to feel like a hero. The actual product is a small, wearable and waterproof HD camera. The augmented product includes the free GoPro Studio software, the app and the GoPro Channel.
+E: GoPro's four steps show why hardware is not enough. The camera only helps with the first step, capture. After that, people still need to edit, share and get recognition. If GoPro sold only a camera, customers would have many videos that nobody sees. Because the company supports all four steps, customers get the full value, and it becomes difficult for them to change to another brand.
+C: So the sentence "not just hardware" means that GoPro builds its product from the core value outward. The camera is only the tool that delivers the experience.
+v: Hãy dùng 4 bước capture, creation, broadcast, recognition làm cầu nối: bước đầu thuộc actual product, ba bước sau cần augmented product. Đây chính là chỗ mapping mà đề muốn thấy.
+r: Định nghĩa gọn 3 tầng
+r: Core = ghi lại và chia sẻ khoảnh khắc
+r: Actual và augmented có dữ kiện đúng
+r: Dùng 4 bước để giải thích vì sao hardware chưa đủ
+r: Kết luận bám chữ "not just hardware"
+w: Xếp app và phần mềm vào actual product mà không giải thích. Chúng là hỗ trợ thêm quanh chiếc camera, nên thuộc augmented product.
+
+? 2 | 8 | 12
+q: Which individual product decisions help GoPro stand out from big camera companies?
+need: Individual product decisions (product attributes, branding, packaging, labeling and logos, support services)
+hint: "Individual product decisions" gồm 5 quyết định. Không cần viết đủ cả 5, hãy chọn những quyết định có dữ kiện mạnh trong case và nói rõ vì sao chọn.
+m: HD picture that professional film makers also use => Product quality => Performance quality đủ tốt cho cả dân chuyên nghiệp.
+m: Works up to 130 feet under water and fits many mounts => Product features => Tính năng giúp khác đối thủ.
+m: Small enough to wear on a helmet or a wrist => Product design => Design giải quyết cách dùng, không chỉ là vẻ ngoài.
+m: The HERO name and "Be a HERO" => Branding => Tên gợi lợi ích mà khách muốn.
+m: Free software and app => Product support services => Hỗ trợ sau khi mua.
+x: Co-branding; Product mix width
+c: Big camera brands are strong in normal photos and video.
+c: GoPro chooses a different job: filming while people move.
+c: This job needs a camera that is small, strong and waterproof (design and features).
+c: The name HERO tells users what they will feel (branding).
+c: Free software makes the videos easy to edit and share (support services).
+c: All decisions support one idea, so GoPro leads the action-camera market.
+D: For each product, a company makes decisions about product attributes (quality, features, style and design), branding, packaging, labeling and logos, and product support services.
+M: GoPro is strongest in three of them. The first is product attributes. The camera gives HD quality, works up to 130 feet under water and is small enough to wear. The second is branding. The HERO name and the line "Be a HERO" describe the feeling that users want. The third is support services, with free editing software and an app.
+E: These decisions fit one clear use: filming while you move. Big camera companies have good cameras, but people cannot easily wear them on a helmet or take them under the sea. Because GoPro's design solves this problem, customers see a real difference. The name and the software then make the product easier to remember and easier to use.
+C: As a result, GoPro does not fight big brands on every feature. It chooses the decisions that matter for active people, and this helped it reach 47.5% of the action-camera market.
+v: Đề hỏi "which", nên cần chọn và giải thích lý do chọn. Phân biệt style (vẻ ngoài) với design (cả cách hoạt động và độ tiện dụng).
+r: Kể đúng nhóm individual product decisions
+r: Chọn ít nhất 3 quyết định có dữ kiện
+r: Có so sánh với công ty camera lớn
+r: Giải thích các quyết định cùng phục vụ một nhu cầu
+r: Kết luận có số liệu từ case
+w: Liệt kê cả 5 quyết định nhưng không có dữ kiện cho packaging hay labeling. Case không nói thì đừng tự thêm.
+
+? 3 | 14 | 12
+q: GoPro fans create a lot of the brand's content. Use paid, owned, earned and shared media to explain why this promotion works.
+need: Content marketing: paid, owned, earned, shared (POES); consumer-generated content
+hint: Đề nói về content do khách tạo và nhiều kênh khác nhau. Nghĩ tới khung POES của content marketing.
+m: TV ads made from customer videos => Paid media => Công ty trả tiền mua chỗ phát.
+m: The GoPro Channel and the app => Owned media => Kênh do công ty sở hữu và điều khiển.
+m: Fans use the hashtag 45,000 times a day and upload videos => Shared media => Người dùng chia sẻ với nhau trên mạng xã hội.
+m: People watch and talk about the videos without being paid by GoPro => Earned media => Sự chú ý có được nhờ nội dung hay, không mua được.
+x: Personal selling; Trade promotion
+c: Customers film exciting moments with the camera.
+c: They want recognition, so they share the videos with the hashtag (shared media).
+c: Other people watch and talk about them (earned media).
+c: GoPro chooses the best videos for its channel and TV ads (owned and paid media).
+c: Each video shows what the camera can do and looks real.
+c: New viewers want the same experience, buy a camera and make more videos.
+D: Content marketing means creating and sharing brand messages and conversations across paid, owned, earned and shared media. Consumer-generated content is content that customers make themselves.
+M: GoPro uses all four types. TV ads made from customer videos are paid media. The GoPro Channel and the app are owned media. When fans upload videos and use the hashtag 45,000 times a day, this is shared media. When other people talk about the videos without payment, the brand gets earned media.
+E: This works for two reasons. First, the content is believable, because real users made it, so viewers trust it more than a normal ad. Second, the content is also a product demonstration. Every skating or skiing video shows what the camera can do. Since fans want recognition, they keep making new videos, and GoPro gets fresh content at a low cost.
+C: Therefore, GoPro's customers are also its media. The company's job is to choose the best videos and spread the same idea, "Be a HERO", in every channel.
+v: Bốn loại media dễ lẫn nhất là earned và shared. Shared là người dùng đăng, chia sẻ trên mạng xã hội; earned là báo chí hay công chúng nói về brand mà công ty không trả tiền. Có thể nói một video hay tạo ra cả hai.
+r: Giải thích được POES
+r: Mỗi loại media có dữ kiện riêng
+r: Nêu được lý do believable / demonstration
+r: Có chuỗi: khách quay, chia sẻ, người khác muốn mua
+r: Kết luận về vai trò của công ty (chọn lọc, giữ một thông điệp)
+w: Viết "GoPro không cần quảng cáo vì khách làm hết". Case nói rõ họ vẫn có TV ads và kênh riêng.
+more: Is a GoPro camera a convenience, shopping, specialty or unsought product? | Shopping product với đa số khách (so sánh giá, tính năng); có thể là specialty với dân thể thao mạo hiểm trung thành.
+
+== vinamilk | product | 8 | Vinamilk
+title: Vinamilk: many products and a new look
+from: Brand Việt Nam, soạn từ báo cáo và tin công khai
+src: Vinamilk Annual Report 2024 | https://www.vinamilk.com.vn/bao-cao-thuong-nien/bao-cao/2024/en/general-information.html
+src: Vinamilk Annual Report 2023 | https://www.vinamilk.com.vn/bao-cao-thuong-nien/bao-cao/2023/en/chap2.html
+src: Trang Vinamilk yogurt | https://www.vinamilk.com.vn/sua-chua-vinamilk/en/
+src: Tin về nhận diện mới năm 2023 | https://van.nongnghiepmoitruong.vn/vinamilk-announces-a-new-brand-identity-d356116.html
+text:
+Vinamilk started in 1976 and is a leading dairy company in Vietnam. It sells more than 200 products in several groups: liquid milk, yogurt, condensed milk, formula milk, plant-based milk, beverages and ice cream.
+
+Some products use the Vinamilk name. For example, Vinamilk fresh milk has normal, low-sugar and sugar-free versions, and there are also Vinamilk Green Farm, Vinamilk Organic and Vinamilk yogurt. Other products have their own names: Ông Thọ and Southern Star (both are condensed milk), Susu and Probi (yogurt), Dielac (formula milk) and Vfresh (fruit juice).
+
+In July 2023 Vinamilk introduced a new brand identity. The old round symbol was replaced by the name "Vinamilk" in letters that look like handwriting, together with the words "Est 1976". The new look uses bright green and a cream colour, and its spirit is "bold, determined, always being yourself". The company used the new design on packs, in stores and on its website. It also made an online tool that wrote people's own names in the new logo style, and many users shared these pictures on social networks.
+
+In 2024 the company launched or relaunched 125 products, most of them in new packaging. Its products are sold at nearly 200,000 points of sale in Vietnam and in 60 export markets.
+
+? 1 | 8 | 12
+q: Describe Vinamilk's product mix with the four product mix dimensions. What are the advantages of this mix?
+need: Product mix (width, length, depth, consistency)
+hint: Đề có chữ "product mix". Bốn chiều: width là số dòng, length là tổng số sản phẩm, depth là số phiên bản của một sản phẩm, consistency là các dòng gần nhau tới đâu.
+m: Liquid milk, yogurt, condensed milk, formula milk, plant-based milk, beverages, ice cream => Product mix width => Số product lines khác nhau.
+m: More than 200 products in total => Product mix length => Tổng số items.
+m: Fresh milk in normal, low-sugar and sugar-free versions => Product mix depth => Số phiên bản của mỗi sản phẩm trong một dòng.
+m: Most lines are dairy products and drinks that use the same shops => Product mix consistency => Các dòng gần nhau về cách dùng và kênh bán.
+x: Line stretching; Brand relevance
+c: Vinamilk has many product lines, from milk to ice cream (width).
+c: Different members of a family can find a product that fits them.
+c: Inside each line there are many versions, for example sugar-free milk (depth).
+c: So the company can serve smaller groups with different needs.
+c: The lines are close to each other, so they share production and nearly 200,000 points of sale (consistency).
+c: This lowers cost and makes the company strong in one field: nutrition.
+D: A product mix is all the product lines and items that a company sells. It has four dimensions: width, length, depth and consistency.
+M: Vinamilk's mix is wide, because it has at least seven lines, such as liquid milk, yogurt, condensed milk and ice cream. It is long, with more than 200 products. It is also deep. For example, fresh milk has normal, low-sugar and sugar-free versions. The mix is quite consistent, because most products are dairy products or drinks and are sold in the same shops.
+E: Each dimension gives an advantage. Because the mix is wide, one family can buy different Vinamilk products for children, adults and older people. Because it is deep, the company can serve small groups, such as people who avoid sugar. Consistency also helps. The same factories, delivery system and nearly 200,000 points of sale can be used for many lines, so the cost of each product goes down.
+C: In short, width and depth help Vinamilk reach more customers, and consistency helps it do this at a lower cost and build a strong name in nutrition.
+v: Nhớ cặp dễ nhầm: length là tổng số items của cả công ty, depth là số phiên bản (size, vị, công thức) của từng sản phẩm. Sau khi map xong, bắt buộc trả lời vế hai: advantages.
+r: Định nghĩa đúng 4 chiều
+r: Mỗi chiều có dữ kiện của Vinamilk
+r: Không lẫn length với depth
+r: Nêu ít nhất 2 lợi ích có giải thích
+r: Kết luận ngắn
+w: Ghi "more than 200 products" là depth. Con số tổng là length.
+
+? 2 | 8 | 14
+q: Vinamilk uses its own name on some products and different names on others. Explain with brand development strategies.
+need: Brand development (line extension, brand extension, multibrands, new brands)
+hint: Nhiều tên brand trong một công ty là tín hiệu của bảng 2x2 brand development.
+m: Vinamilk fresh milk: sugar-free, Green Farm, Organic => Line extension => Tên cũ, cùng category sữa tươi, thêm phiên bản.
+m: The Vinamilk name on yogurt after it was known for milk => Brand extension => Tên cũ, category khác.
+m: Ông Thọ and Southern Star are both condensed milk => Multibrands => Nhiều tên trong cùng một category.
+m: Vfresh is a new name for fruit juice => New brand => Tên mới, category mới so với sữa.
+x: Licensing; Co-branding
+c: A company first asks: is the brand name old or new, and is the category old or new?
+c: For new types of fresh milk, Vinamilk keeps its name, because people already trust it (line extension).
+c: It can also take this name to a close category such as yogurt (brand extension).
+c: In condensed milk, two names can reach different users and take more shelf space (multibrands).
+c: For juice, a milk name may feel strange, so a new name fits better (new brand).
+c: Each choice has a different balance between trust, cost and risk.
+D: There are four brand development strategies. They depend on two questions: is the brand name existing or new, and is the product category existing or new?
+M: Vinamilk uses all four. Sugar-free, Green Farm and Organic fresh milk are line extensions, because they keep the same name in the same category. Vinamilk yogurt is a brand extension, because the name moves to another category. Ông Thọ and Southern Star are multibrands in condensed milk. Vfresh is a new brand for fruit juice.
+E: The company uses its own name when the trust in "Vinamilk" helps the product. This saves promotion money, because buyers already know the name. It uses different names when one name cannot fit everyone. Two condensed milk brands can attract different users and take more space on the shelf. For juice, a name with "milk" could confuse buyers, so Vfresh is clearer.
+C: However, too many names can divide the budget, and too many extensions can confuse customers. So Vinamilk should keep its strongest name for dairy and use other names only when they bring new customers.
+v: Khi category có thể hiểu rộng hoặc hẹp, hãy viết rõ mốc bạn dùng (ví dụ "fresh milk" là category gốc). Người chấm chấm lập luận nên chỉ cần nhất quán.
+r: Nêu 2 trục của bảng 2x2
+r: Gọi đúng tên 4 chiến lược
+r: Mỗi chiến lược có ví dụ của Vinamilk
+r: Giải thích vì sao lúc dùng tên cũ, lúc dùng tên mới
+r: Nêu ít nhất 1 rủi ro
+w: Nhầm line extension với brand extension. Hãy hỏi: category có đổi không? Không đổi là line, đổi là brand.
+
+? 3 | 8 | 12
+q: In 2023 Vinamilk changed its logo and its packaging. Explain the possible benefits and risks of this decision.
+need: Branding, packaging, labeling and logos; brand equity
+hint: Đề hỏi logo và pack nên lý thuyết chính là packaging, labeling and logos. Chữ "risks" gợi brand equity: brand đang nổi tiếng thì đổi sẽ dễ mất gì?
+m: The new logo looks like handwriting and has "Est 1976" => Labeling and logo => Logo giúp nhận ra và thể hiện tính cách của brand.
+m: New bright green and cream packs on most products => Packaging => Pack là điểm chạm mà mọi người mua đều thấy.
+m: "Bold, determined, always being yourself" => Positioning on beliefs and values => Tinh thần của brand, sâu hơn attributes.
+m: People used the online tool and shared their own names => Brand engagement => Người dùng tham gia và lan truyền.
+m: Older buyers may not recognise the new pack => Risk to brand knowledge => Mất sự quen thuộc đã xây nhiều năm.
+x: Exclusive distribution; Product line filling
+c: The old look was well known, but it could feel old to young buyers.
+c: The new logo and packs show a more modern and confident brand.
+c: Packs are seen by every buyer in nearly 200,000 points of sale.
+c: So the new message reaches people at the moment they choose a product.
+c: But some loyal buyers may not recognise the pack at first.
+c: The company must keep familiar signs, such as the name and "Est 1976", and explain the change.
+D: Logos, labels and packaging help customers identify a product, describe it and support the brand's positioning. They are also part of brand equity, because people remember the look they know.
+M: In 2023 Vinamilk replaced its old symbol with a handwritten-style name, bright green and cream packs, and a spirit of being "bold, determined, always being yourself".
+E: There are three benefits. First, the brand looks more modern, so it can connect better with young buyers. Second, the packs are like small ads, because every buyer sees them at the point of sale. Third, the name tool made people play with the logo and share it, so the brand got more attention without buying all of it. There are also risks. Some loyal buyers may not recognise the new pack and may think it is another brand. Changing packs, stores and the website also costs a lot.
+C: I think the benefits are bigger if Vinamilk protects what people already know. Keeping the name "Vinamilk" and adding "Est 1976" are good choices, because they connect the new look with the company's history.
+v: Với dạng "benefits and risks", chia thành hai khối rõ ràng rồi nêu ý kiến ở cuối. Mỗi benefit phải có dữ kiện và lý do, không viết chung chung "giúp thu hút khách hàng".
+r: Nêu vai trò của logo và packaging
+r: Ít nhất 2 benefits có dữ kiện và lý do
+r: Ít nhất 1 risk gắn với brand equity
+r: Có ý kiến cuối cùng rõ ràng
+r: Dùng đúng chi tiết trong case
+w: Chỉ khen logo đẹp. Đề muốn lý thuyết về vai trò của logo, pack và giá trị của sự quen thuộc.
+more: Classify Vinamilk fresh milk as a consumer product. | Convenience product: mua thường xuyên, ít so sánh, giá thấp, cần phân phối rộng (nearly 200,000 points of sale).
+
+== cocoon | product | 8 | Cocoon
+title: Cocoon: vegan beauty from Vietnam
+from: Brand Việt Nam, soạn từ bài nghiên cứu tình huống công khai của RMIT
+src: RMIT Vietnam: case study về Cocoon | https://www.rmit.edu.vn/about-us/who-we-are/our-commitments/vietnam-country-commitment/strategic-innovation-challenge/sustainability-hub-for-educators/case-studies/cocoon
+text:
+Cocoon is a Vietnamese vegan cosmetics brand. It entered the market in 2013 and has worked hard on its brand since 2019. Its products for skin, hair, body and lips use local plants, for example coffee from Đắk Lắk, rose from Cao Bằng, turmeric from Hưng Yên and lotus from Hậu Giang. Each new product needs 12 to 24 months of research. In 2023 the company sold more than 1 million bottles of its micellar water.
+
+The brand does not use animal ingredients and does not test on animals. Its products carry the marks of international groups such as Leaping Bunny, PETA and The Vegan Society. The packs can be recycled and have no plastic shrink wrap. Customers can return empty bottles, and in Ho Chi Minh City they can refill some products at 20 stations in Guardian stores.
+
+Cocoon also works with Animals Asia, a non-profit group. Together they ran campaigns to protect bears and to end elephant riding. The company collects old batteries for safe recycling and supports coffee farmers in Đắk Lắk. News about these activities often appears in the media and on social networks.
+
+? 1 | 8 | 12
+q: A brand can be positioned at three levels. At which level is Cocoon positioned most strongly? Explain.
+need: Brand positioning (attributes, benefits, beliefs and values)
+hint: Câu hỏi nói "three levels" của positioning, không phải three levels of product. Ba mức là attributes, benefits, beliefs and values.
+m: Coffee from Đắk Lắk, rose from Cao Bằng, vegan formula => Attributes => Đặc điểm của sản phẩm, đối thủ dễ bắt chước.
+m: Clean and soft skin with gentle plant ingredients => Benefits => Điều khách nhận được khi dùng.
+m: Kind to animals and proud of Vietnamese nature => Beliefs and values => Mức mạnh nhất, tạo gắn bó tình cảm.
+m: Campaigns with Animals Asia; Leaping Bunny and The Vegan Society marks => Proof of the values => Hành động và chứng nhận làm cho lời nói đáng tin.
+x: Product mix width; Line stretching
+c: Cocoon uses special local ingredients (attributes).
+c: These ingredients care for the skin in a gentle way (benefits).
+c: But other brands can also use coffee or rose.
+c: So Cocoon links its products with a belief: beauty without hurting animals (beliefs and values).
+c: It proves this belief with certificates and animal campaigns.
+c: Customers who share this belief feel close to the brand and stay loyal.
+D: Marketers can position a brand at three levels. The lowest level is product attributes, the next is benefits, and the strongest is beliefs and values.
+M: Cocoon uses all three. Its attributes are local plants, such as Đắk Lắk coffee and Cao Bằng rose, in a vegan formula. The benefit is gentle care for skin and hair. At the highest level, the brand stands for kindness to animals and pride in Vietnamese nature.
+E: I think Cocoon is strongest at the level of beliefs and values. Attributes are easy to copy, because any company can buy coffee or rose. A belief is harder to copy, because it needs real action over many years. Cocoon has this action: it has international vegan marks, it runs campaigns to protect bears and elephants, and it offers refill stations. These facts make the promise believable. When customers buy a bottle, they also feel that they do something good.
+C: Therefore, beliefs and values are the heart of Cocoon's position. The ingredients and the product benefits are still necessary, because people will not buy again if the product does not work.
+v: Trả lời thẳng một mức rồi chứng minh, nhưng vẫn phải nhắc cả ba mức để thấy bạn hiểu khung. Câu "easy to copy / hard to copy" là lý lẽ chuẩn của textbook.
+r: Nêu đúng 3 mức positioning
+r: Chọn rõ 1 mức mạnh nhất
+r: Mỗi mức có dữ kiện của Cocoon
+r: Giải thích vì sao attributes dễ bị bắt chước
+r: Dùng chứng nhận/chiến dịch làm bằng chứng
+w: Trả lời bằng core, actual, augmented product. Đó là khung khác.
+
+? 2 | 8 | 12
+q: How do packaging and labels help Cocoon communicate its brand? Use facts from the case.
+need: Packaging; labeling and logos; sustainability in packaging
+hint: Đề nêu thẳng packaging và labels. Nhớ vai trò: packaging chứa, bảo vệ, thu hút, truyền tải positioning; label thì identify, describe, promote.
+m: Packs can be recycled and have no plastic shrink wrap => Sustainable packaging => Bao bì làm đúng điều brand nói.
+m: The label says coffee from Đắk Lắk or rose from Cao Bằng => Label describes the product => Nhãn mô tả nguồn gốc, thành phần.
+m: Leaping Bunny, PETA and The Vegan Society marks on the pack => Label promotes and proves the promise => Nhãn chứng minh lời hứa vegan.
+m: Return empty bottles and refill stations at Guardian => Product support service => Dịch vụ kèm theo, kéo khách quay lại.
+x: Vertical conflict; Brand licensing
+c: A buyer in a shop sees many similar cosmetics on the shelf.
+c: The pack and the label are the first things this buyer sees.
+c: Local ingredient names tell what is special in the product.
+c: International marks prove that the product is vegan and not tested on animals.
+c: Recyclable packs and refill stations show that the brand acts as it speaks.
+c: The buyer trusts the promise and chooses Cocoon.
+D: Packaging holds and protects a product, but it also attracts attention and communicates the brand's position. Labels identify the product, describe it and promote it.
+M: Cocoon's labels describe where its ingredients come from, such as coffee from Đắk Lắk. They also show the marks of Leaping Bunny, PETA and The Vegan Society. The packs can be recycled and have no plastic shrink wrap. Customers can return empty bottles or refill them at 20 stations in Guardian stores.
+E: This is useful because buyers cannot check in the shop if a product is really vegan. The marks come from outside groups, so they make the promise more believable. The packaging also says the same thing as the brand. If Cocoon talked about nature but used a lot of plastic, customers would not trust it. The refill service gives customers another reason to come back to the shop.
+C: So packaging and labels work like a silent salesperson for Cocoon. They show what the product is, prove the vegan promise and support the brand's "kind to nature" position at the moment of purchase.
+v: Cấu trúc hay: vai trò của label, vai trò của packaging, rồi nói hai thứ này khớp với positioning. Có thể thêm một câu về rủi ro: nếu nhãn nói quá sự thật thì mất lòng tin.
+r: Nêu vai trò của packaging
+r: Nêu vai trò của label (identify, describe, promote)
+r: Dùng ít nhất 3 dữ kiện đúng
+r: Giải thích vì sao chứng nhận bên ngoài đáng tin
+r: Nối với positioning của brand
+w: Gọi các dấu Leaping Bunny, PETA là "co-branding". Đó là chứng nhận trên label, không phải hai brand cùng ra một sản phẩm.
+
+? 3 | 15 | 14
+q: Cocoon works with Animals Asia to protect bears and elephants. Evaluate this activity as public relations. Could advertising do the same job?
+need: Public relations (functions, role and impact); moral appeal; believable source
+hint: Tổ chức phi lợi nhuận, báo chí đưa tin, hình ảnh tốt: đó là PR. Câu "Could advertising do the same job?" yêu cầu so sánh PR với advertising.
+m: Campaigns with a non-profit group for animals in Vietnam => Public affairs => Xây quan hệ với cộng đồng.
+m: The media and social networks report the activities => Earned media => Được đưa tin mà không mua chỗ quảng cáo.
+m: "Protect bears, end elephant riding" => Moral appeal => Nói tới điều đúng, điều nên làm.
+m: Animals Asia stands next to the brand => Credible message source => Người nói đáng tin nên thông điệp đáng tin.
+x: Lobbying; Cash refund offer
+c: Cocoon wants people to believe that it cares about animals.
+c: If only an ad says this, people may think it is just for selling.
+c: So it takes real action with Animals Asia.
+c: The media and social users tell the story.
+c: The message comes from others, so it is more believable at a lower cost.
+c: Advertising can then repeat the story and show the products.
+D: Public relations means building good relations with a company's publics through favourable publicity, a good corporate image and good handling of bad stories. It can have a strong effect at a much lower cost than advertising.
+M: The campaigns with Animals Asia are public affairs, because they build relations with the community. They use a moral appeal: protecting bears and ending elephant riding is the right thing to do. Animals Asia is a credible source, and the media and social networks spread the story.
+E: PR fits this message better than advertising. If an ad says "we love animals", people may not believe it, because the company paid for it. When a non-profit group and the news tell the story, the message is more believable. However, PR has limits. Cocoon cannot control what the media say or when they say it, and the story may not mention the products.
+C: So advertising cannot fully replace this activity. The best way is to use both: PR builds trust in the brand, and advertising and social media repeat the same message and show the products. The campaign must also be honest and long-term, or people will see it as only an image.
+v: Với đề "Evaluate", phải có điểm mạnh, điểm yếu và phán quyết. Nhắc integrated marketing communications ở cuối để nối PR với advertising.
+r: Định nghĩa PR và nêu đúng function
+r: Nêu moral appeal hoặc credible source
+r: So sánh PR với advertising (believable, cost, control)
+r: Nêu ít nhất 1 hạn chế của PR
+r: Có phán quyết và đề xuất kết hợp
+w: Chỉ kể lại các hoạt động vì động vật. "Evaluate" cần nói hoạt động đó tốt ở đâu, yếu ở đâu và vì sao.
+more: Use the BAV model to evaluate Cocoon. | Differentiation mạnh (vegan, local plants), relevance tăng, esteem tốt, knowledge còn thấp hơn các brand quốc tế lớn.

@@ -1,0 +1,935 @@
+#8A|1
+Q: How do Kotler and Armstrong use the word "product"?
+= Anything offered to a market that might satisfy a want or need
+- A physical object that a buyer can own, store and later resell
+- Any good that carries a brand name, a package and a warranty
+- Something made in a factory and sold to consumers for a profit
+> Product không chỉ là hàng hóa cầm nắm được: services, events, persons, places, organizations, ideas đều là product. Từ khóa của định nghĩa là "anything… offered to a market… satisfy a want or need".
+
+#8A|1
+Q: An activity, benefit or satisfaction offered for sale that is essentially intangible and does not result in the ownership of anything is called a(n) ____.
+= service
+- supply
+- capital item
+- augmented product
+> Hai từ khóa của service: intangible (vô hình) và no ownership (không sở hữu). Thấy cả hai là chọn service.
+
+#8A|1
+Q: The most basic product level answers the question "What is the buyer really buying?" This level is the ____.
+= core customer value
+- actual product
+- augmented product
+- product mix
+> Three levels of product đi từ trong ra ngoài: core customer value, actual product, augmented product. Câu hỏi "really buying" luôn nói về core customer value.
+
+#8A|1
+Q: Brand name, quality level, packaging, features and design all belong to the ____.
+= actual product
+- core customer value
+- augmented product
+- product mix
+> Actual product có 5 phần: quality level, features, design, brand name, packaging. Warranty, delivery, after-sale service mới thuộc augmented product.
+
+#8A|2
+Q: A laptop maker adds a two-year warranty, free delivery and a 24-hour help line. At which level is it adding value?
+= Augmented product
+- Core customer value
+- Actual product
+- Product line depth
+> Warranty, delivery and credit, after-sale service, product support là các phần của augmented product: lợi ích cộng thêm quanh core và actual product.
+
+#8A|2
+Q: Charles Revson of Revlon said, "In the factory, we make cosmetics; in the store, we sell hope." Which idea does this illustrate?
+= Buyers look for a core benefit, not just a physical item
+- Cosmetics are unsought products that need hard selling
+- Packaging matters more to buyers than product quality
+- Services are harder to judge than physical products
+> "Hope" chính là core customer value. Khách không mua màu son mà mua cảm giác đẹp hơn, tự tin hơn.
+
+#8A|2
+Q: GoPro says it helps people capture and share their most meaningful experiences. The company is describing its product in terms of ____.
+= core customer value
+- product features
+- conformance quality
+- product line length
+> GoPro không nói về megapixel hay vỏ chống nước (actual product) mà nói về lợi ích gốc khách tìm kiếm: lưu lại và chia sẻ cảm xúc.
+
+#8A|2
+Q: Which of these is closest to a pure tangible good, with almost no service attached?
+= A bar of soap
+- A medical exam
+- A hotel stay
+- A tax consultation
+> Market offering chạy từ pure tangible good (soap, toothpaste, salt) đến pure service (doctor's exam, financial services). Ở giữa là các kết hợp goods và services.
+
+#8A|2
+Q: As products and services become more commoditized, many companies try to stand out by ____.
+= creating and managing customer experiences
+- removing the services that support the product
+- moving every product into exclusive outlets
+- matching the lowest price in the market
+> Khi hàng hóa na ná nhau (commoditized), bước tiếp theo là customer experience. Ví dụ: Apple Store, Starbucks Experience, Buffalo Wild Wings.
+
+#8A|3
+Q: A bookshop adds a coffee corner, weekly author talks and cosy chairs so that people enjoy the time they spend there. The shop is mainly moving toward selling ____.
+= experiences
+- supplies
+- specialty goods
+- licensed brands
+> Sách vẫn thế, nhưng shop tạo ra trải nghiệm quanh việc mua sách. Đây là bước từ goods/services lên experiences để differentiate.
+
+#8A|3
+Q: A phone brand keeps the same hardware and design but adds free cloud storage and same-day repair. Which statement is correct?
+= It has changed the augmented product
+- It has changed the core customer value
+- It has changed the actual product
+- It has changed the product mix width
+> Hardware và design (actual product) giữ nguyên. Cloud storage và repair là dịch vụ cộng thêm nên thuộc augmented product.
+
+#8A|2
+Q: When marketers develop a product, what should they identify first?
+= The core customer value that consumers seek
+- The package that will hold the product
+- The warranty that competitors now offer
+- The brand name that sounds most modern
+> Trình tự của textbook: xác định core customer value, rồi thiết kế actual product, rồi tìm cách augment nó.
+
+#8B|1
+Q: Products that customers buy frequently, immediately and with minimal comparison and buying effort are ____ products.
+= convenience
+- shopping
+- specialty
+- unsought
+> Convenience products: mua thường xuyên, ít so sánh, giá thấp, phân phối rộng. Ví dụ: laundry detergent, candy, magazines, fast food.
+
+#8B|1
+Q: Before buying a sofa, a family compares several brands on suitability, quality, price and style. For this family the sofa is a(n) ____ product.
+= shopping
+- convenience
+- specialty
+- unsought
+> Dấu hiệu của shopping product là so sánh kỹ trên suitability, quality, price, style. Ví dụ: furniture, clothing, major appliances, hotel services.
+
+#8B|1
+Q: Life insurance, preplanned funeral services and blood donations are classic examples of ____ products.
+= unsought
+- specialty
+- shopping
+- convenience
+> Unsought products: khách không biết tới, hoặc biết nhưng bình thường không nghĩ tới việc mua.
+
+#8B|2
+Q: Which type of consumer product usually has exclusive distribution in only one or a few outlets per market area?
+= Specialty products
+- Convenience products
+- Shopping products
+- Unsought products
+> Nhớ theo cặp: convenience đi với widespread (intensive), shopping đi với selective, specialty đi với exclusive distribution. Unsought thì "varies".
+
+#8B|2
+Q: Some buyers travel far to reach a Rolex dealer and hardly compare the watch with other brands. For them, the watch is a ____ product.
+= specialty
+- shopping
+- convenience
+- capital
+> Specialty product: brand preference mạnh, special purchase effort, ít so sánh, low price sensitivity. Nếu khách so sánh kỹ nhiều hãng thì mới là shopping product.
+
+#8B|2
+Q: Which marketing approach usually fits unsought products best?
+= Aggressive advertising and personal selling
+- Low prices in as many outlets as possible
+- Exclusive outlets with very little promotion
+- Selective distribution with no advertising
+> Khách không tự tìm đến nên producer và resellers phải chủ động: nhiều advertising và personal selling (ví dụ tư vấn bảo hiểm).
+
+#8B|2
+Q: A low price, widespread distribution and mass promotion by the producer are typical of ____ products.
+= convenience
+- specialty
+- shopping
+- unsought
+> Theo Table 8.1: convenience có low price, widespread distribution ở nơi thuận tiện, mass promotion do producer làm.
+
+#8B|3
+Q: A student buys bottled water at the nearest kiosk without thinking about the brand. Later she spends two weeks comparing laptops. She has bought a ____ product and then a ____ product.
+= convenience; shopping
+- convenience; specialty
+- shopping; unsought
+- unsought; shopping
+> Nước đóng chai: mua nhanh, không so sánh nên là convenience. Laptop: so sánh hai tuần nên là shopping. Specialty chỉ đúng khi bạn ấy chỉ muốn đúng một brand.
+
+#8B|2
+Q: What separates a consumer product from an industrial product?
+= The purpose for which it is bought
+- The price that the buyer pays
+- The size and weight of the item
+- The number of competing brands
+> Cùng một món hàng có thể thuộc cả hai loại. Mua để personal consumption là consumer product; mua để sản xuất hoặc kinh doanh là industrial product.
+
+#8B|3
+Q: Mr. Nam buys a lawn mower for his own garden. His sister buys the same model for her landscaping business. Which statement is right?
+= His is a consumer product; hers is an industrial product
+- Both are consumer products because the model is the same
+- Both are industrial products because both are machines
+- His is a specialty product; hers is a convenience product
+> Ví dụ kinh điển trong textbook: phân loại theo purpose, không theo bản thân món hàng.
+
+#8B|1
+Q: What are the three groups of industrial products and services?
+= Materials and parts; capital items; supplies and services
+- Raw materials; finished goods; consumer services
+- Convenience items; shopping items; specialty items
+- Installations; accessories; unsought equipment
+> Ba nhóm industrial: materials and parts (đi vào sản phẩm), capital items (giúp sản xuất, vận hành), supplies and services (hỗ trợ hằng ngày).
+
+#8B|2
+Q: Factory buildings, generators and elevators belong to which group of industrial products?
+= Capital items
+- Materials and parts
+- Operating supplies
+- Business services
+> Đây là installations, một phần của capital items. Phần còn lại là accessory equipment (hand tools, lift trucks, computers, desks).
+
+#8B|2
+Q: Lubricants, paper, paint and brooms used in a factory are best classified as ____.
+= supplies
+- installations
+- component parts
+- raw materials
+> Supplies gồm operating supplies và repair/maintenance items. Textbook gọi chúng là "convenience products of the industrial field" vì mua nhanh, ít so sánh.
+
+#8B|2
+Q: Which of the following belongs to "materials and parts"?
+= A small motor sold to a fan maker
+- A lift truck used in a warehouse
+- Window cleaning for an office tower
+- A drill press fixed to a factory floor
+> Motor đi vào thành phẩm (quạt) nên là component part. Lift truck và drill press là capital items, window cleaning là business service.
+
+#8B|2
+Q: A city runs a campaign to attract tourists, new residents and company offices. This is ____ marketing.
+= place
+- person
+- social
+- internal
+> Place marketing: tạo, duy trì hoặc thay đổi thái độ và hành vi đối với một địa điểm (thành phố, vùng, quốc gia).
+
+#8B|2
+Q: A public agency uses commercial marketing tools to persuade motorcyclists to wear helmets. This is an example of ____.
+= social marketing
+- person marketing
+- organization marketing
+- interactive marketing
+> Social marketing dùng công cụ marketing để thay đổi hành vi vì lợi ích cá nhân và xã hội. Đừng nhầm với social media marketing.
+
+#8B|2
+Q: GE's "Imagination at Work" campaign promoted the company as a whole instead of a single product. This is ____.
+= organization marketing
+- place marketing
+- social marketing
+- internal marketing
+> Organization marketing nhằm tạo hoặc thay đổi thái độ của target consumers đối với cả tổ chức, thường qua PR hoặc corporate image campaign.
+
+#8B|3
+Q: Most major innovations are unsought products at first. What moves them out of this group?
+= Marketing that makes consumers aware of them
+- A higher price that signals better quality
+- A longer warranty than older products offer
+- Exclusive distribution through a few dealers
+> Textbook: phần lớn innovations là unsought "until consumers become aware of them through marketing". Vì vậy sản phẩm mới cần nhiều promotion.
+
+#8C|1
+Q: Which list shows the individual product decisions in Figure 8.2, in order?
+= Attributes, branding, packaging, labeling and logos, support services
+- Positioning, name selection, sponsorship, development, brand audit
+- Attributes, product line, product mix, packaging, support services
+- Branding, pricing, packaging, advertising, product support services
+> 5 quyết định cho từng sản phẩm: product attributes, branding, packaging, labeling and logos, product support services. Đáp án có positioning và sponsorship là của Figure 8.5 (brand strategy).
+
+#8C|1
+Q: The characteristics of a product that bear on its ability to satisfy stated or implied customer needs define product ____.
+= quality
+- style
+- depth
+- consistency
+> Đây là định nghĩa product quality của American Society for Quality. Chú ý: quality được định nghĩa theo customer needs, không chỉ là "không lỗi".
+
+#8C|2
+Q: Freedom from defects and consistency in delivering a targeted level of performance is called ____.
+= conformance quality
+- performance quality
+- return on quality
+- service recovery
+> Hai chiều của product quality: performance quality (level, mức hiệu năng) và conformance quality (consistency, đúng chuẩn và không lỗi).
+
+#8C|3
+Q: "A Chevrolet can have just as much quality as a Rolls-Royce." This statement is true if quality means ____.
+= conformance quality
+- performance quality
+- number of features
+- brand prestige
+> Chevy không êm và sang bằng Rolls-Royce (performance quality thấp hơn) nhưng có thể đều đặn giao đúng mức chất lượng khách trả tiền (conformance quality).
+
+#8C|2
+Q: Why do most companies NOT offer the highest possible performance quality?
+= Few customers want or can afford such a high level
+- High performance quality is not allowed by law
+- Conformance quality falls when performance rises
+- Customers cannot notice any difference in quality
+> Công ty chọn quality level khớp với target market needs và mức của đối thủ, không phải mức cao nhất có thể.
+
+#8C|1
+Q: An approach in which all of the company's people are involved in constantly improving products, services and business processes is called ____.
+= total quality management
+- return on quality
+- internal marketing
+- service differentiation
+> TQM: mọi người trong công ty cùng cải tiến liên tục. Return-on-quality thì nhìn quality như một khoản đầu tư phải có kết quả lợi nhuận.
+
+#8C|2
+Q: Under the return-on-quality approach, a company ____.
+= treats quality as an investment that must bring bottom-line results
+- gives customers their money back whenever they find a defect
+- offers the highest quality possible and ignores what it costs
+- lets its biggest competitor set the quality standard to follow
+> Return-on-quality giữ cho nỗ lực chất lượng phải "accountable for bottom-line results".
+
+#8C|2
+Q: How should a company decide whether to add a new product feature?
+= Compare its value to customers with its cost to the company
+- Add every feature that the market leader already offers
+- Ask engineers which feature is the most advanced today
+- Choose the feature that takes the least time to develop
+> Feature đáng thêm là feature khách đánh giá cao so với chi phí của công ty. Muốn biết thì khảo sát người đã dùng sản phẩm.
+
+#8C|2
+Q: What is the main difference between style and design?
+= Style is only appearance; design also improves usefulness
+- Style is for services; design is for physical products
+- Style is decided by customers; design is decided by law
+- Style costs more; design is cheaper to change later
+> "Design is more than skin deep": good design đóng góp cho cả usefulness lẫn looks. Style có thể đẹp mà không làm sản phẩm tốt hơn.
+
+#8C|1
+Q: A name, term, sign, symbol or design, or a combination of these, that identifies the maker or seller of a product is a ____.
+= brand
+- label
+- package
+- feature
+> Định nghĩa brand. Label chỉ là nhãn gắn trên sản phẩm; brand rộng hơn và nằm trong tâm trí khách.
+
+#8C|3
+Q: Discount retailer Payless opened a fake luxury shop called "Palessi." Influencers paid as much as $645 for shoes that normally sold for under $40. What does this show?
+= Brands strongly shape how people perceive a product
+- A higher price always means a higher quality level
+- Discount stores cannot sell shoes to trendy buyers
+- Influencers prefer products without any brand name
+> Cùng một đôi giày, chỉ đổi brand thì perceived value đổi hẳn. Ví dụ này có trong slide chương 8 và minh họa luôn cho brand equity.
+
+#8C|2
+Q: Which of these is a benefit of branding for the seller rather than for the buyer?
+= Legal protection for unique product features
+- Help in identifying products that suit them
+- Confidence that quality stays the same
+- Less time spent on comparing products
+> Với seller: legal protection, segment markets, kể câu chuyện thương hiệu. Với buyer: nhận diện sản phẩm, yên tâm về quality và consistency.
+
+#8C|1
+Q: Traditionally, the primary function of a package was to ____.
+= hold and protect the product
+- tell the story of the brand
+- persuade people in the store
+- list the nutrition facts
+> Ban đầu package chỉ để hold and protect. Ngày nay nó còn là công cụ marketing: thu hút, truyền đạt positioning và "chốt sale".
+
+#8C|2
+Q: Why is the package sometimes called the seller's best and last chance to influence buyers?
+= Most purchase decisions are made in the store, at the shelf
+- Packages are cheaper to produce than newspaper ads
+- Buyers cannot return a product once the package is open
+- Every package must carry a promotional message by law
+> Người mua ra khoảng 3/4 quyết định ngay trong cửa hàng, nên package trở thành promotional medium ở điểm bán.
+
+#8C|2
+Q: A label shows who made the product, what it contains and how to use it safely. Which function is the label performing?
+= Describing the product
+- Identifying the brand
+- Promoting the brand
+- Protecting the product
+> Label có 3 chức năng: identify (tên sản phẩm/brand), describe (ai làm, thành phần, cách dùng), promote (hỗ trợ positioning, gắn kết khách). Protect là việc của package.
+
+#8C|2
+Q: Why must a company be careful when it redesigns its logo?
+= Customers often form strong attachments to brand symbols
+- A logo can legally be registered only once by a company
+- A new logo always lowers the quality of the product
+- Simple, modern logos are hard to read on small screens
+> Khách gắn bó càng mạnh thì càng khó chấp nhận logo mới. Textbook khuyên báo trước và giải thích lý do, như Google đã làm.
+
+#8C|2
+Q: Lexus dealers pick up cars for servicing, return them clean and offer comfortable lounges. These are examples of ____.
+= product support services
+- product line stretching
+- internal marketing
+- brand sponsorship
+> Product support services augment actual product và là phần quan trọng của brand experience sau khi bán.
+
+#8D|1
+Q: A group of products that are closely related because they function in a similar way, are sold to the same customers, use the same types of outlets or fall within given price ranges is a ____.
+= product line
+- product mix
+- brand extension
+- product portfolio
+> Product line là một nhóm sản phẩm liên quan. Product mix (hay product portfolio) là tất cả các line và item của một người bán.
+
+#8D|1
+Q: Which product mix dimension refers to the number of different product lines a company carries?
+= Width
+- Length
+- Depth
+- Consistency
+> Width = số product lines. Length = tổng số items. Depth = số phiên bản của mỗi sản phẩm. Consistency = mức liên quan giữa các lines.
+
+#8D|2
+Q: Colgate Total comes in regular, clean mint, advanced whitening, deep clean and several other versions. This describes the ____ of Colgate's product mix.
+= depth
+- width
+- length
+- consistency
+> Nhiều phiên bản của cùng một sản phẩm là depth. Nếu đề nói tới nhiều brands hoặc items trong line thì đó là length.
+
+#8D|1
+Q: How closely related a company's product lines are in end use, production requirements or distribution channels is called product mix ____.
+= consistency
+- width
+- length
+- depth
+> Colgate có consistency cao vì các line đều là hàng tiêu dùng đi qua cùng kênh phân phối.
+
+#8D|3
+Q: A company sells four product lines. The lines contain 6, 5, 3 and 2 items. What are the width and the length of its product mix?
+= Width 4, length 16
+- Width 16, length 4
+- Width 4, length 6
+- Width 6, length 4
+> Width = số lines = 4. Length = tổng số items = 6 + 5 + 3 + 2 = 16.
+
+#8D|2
+Q: A dairy company that sells milk, yogurt and ice cream launches its first line of ready-to-drink coffee. What has surely changed?
+= The product mix has become wider
+- The product mix has become shorter
+- Each product line has become deeper
+- The milk line has been stretched upward
+> Thêm một product line mới là tăng width. Thêm phiên bản cho sản phẩm cũ mới là tăng depth.
+
+#8D|2
+Q: A product line is too short if the manager can increase profits by ____.
+= adding items to the line
+- dropping items from the line
+- raising the price of each item
+- selling through fewer outlets
+> Line too short: thêm item thì tăng lợi nhuận. Line too long: bỏ item thì tăng lợi nhuận.
+
+#8D|1
+Q: Adding more items within the present range of a product line is called ____.
+= line filling
+- line stretching
+- multibranding
+- co-branding
+> Filling = thêm vào trong phạm vi hiện tại. Stretching = kéo dài ra ngoài phạm vi hiện tại (downward, upward, both ways).
+
+#8D|2
+Q: Mercedes introduced the lower-priced CLA line to attract younger, first-time buyers. This is an example of ____.
+= downward line stretching
+- upward line stretching
+- product line filling
+- product mix widening
+> Brand ở phân khúc cao kéo xuống giá thấp hơn là downward stretching.
+
+#8D|2
+Q: P&G added "Platinum" versions of Cascade and Dawn at higher price points. What was it doing?
+= Stretching its lines upward
+- Stretching its lines downward
+- Licensing its brand names
+- Creating private brands
+> Upward stretching: thêm bản cao cấp để tăng prestige hoặc đạt margin cao hơn.
+
+#8D|3
+Q: BMW covers a lower range with MINI, a higher range with Rolls-Royce, and adds models such as the X1, X3 and X4 in between. This strategy combines ____.
+= line stretching and line filling
+- licensing and co-branding
+- line filling and brand audits
+- store brands and multibrands
+> MINI và Rolls-Royce là stretching (ra ngoài range), các mẫu ở giữa là filling (lấp khoảng trống). Ví dụ này có trong slide.
+
+#8D|2
+Q: New items in a product line begin to eat up the sales of the company's own existing items. This problem is called ____.
+= cannibalization
+- disintermediation
+- commoditization
+- overpackaging
+> Line filling quá đà dẫn tới cannibalization và customer confusion. Item mới phải "noticeably different" với item cũ.
+
+#8D|2
+Q: Which of these is NOT a usual reason for product line filling?
+= Moving the line above its current price range
+- Using excess production capacity
+- Satisfying dealers who want more items
+- Plugging holes to keep out competitors
+> Vượt lên trên price range hiện tại là upward stretching, không phải filling.
+
+#8D|3
+Q: P&G sold off dozens of smaller brands so that it could invest in 70 to 80 core brands. What did P&G do to its product mix?
+= Streamlined it to regain focus
+- Widened it to enter new markets
+- Deepened it with more versions
+- Filled it to use extra capacity
+> Đôi khi công ty phải streamline product mix: bỏ những line yếu để tập trung nguồn lực ("less can be much more").
+
+#8E|1
+Q: Which four characteristics must a company consider when designing marketing programs for services?
+= Intangibility, inseparability, variability, perishability
+- Intangibility, flexibility, reliability, perishability
+- Invisibility, profitability, variability, durability
+- Inseparability, affordability, availability, quality
+> Mẹo nhớ: 2I, V, P. Đây là nhóm hay ra MCQ và cũng là câu 1 của company case Airbnb (chương 8).
+
+#8E|2
+Q: Before the flight, airline passengers have nothing but a ticket and a promise of safe arrival. Which service characteristic is this?
+= Intangibility
+- Inseparability
+- Variability
+- Perishability
+> Không thể thấy, nếm, sờ, nghe, ngửi service trước khi mua. Vì vậy buyers tìm các signals of service quality.
+
+#8E|3
+Q: The Mayo Clinic uses caring staff, calm buildings and patient stories online to show its quality. Which service problem is it mainly solving?
+= Intangibility
+- Perishability
+- Inseparability
+- Variability
+> Nhiệm vụ của service provider là "make the service tangible": dùng place, people, price, equipment, communications để gửi đúng tín hiệu chất lượng.
+
+#8E|2
+Q: Two receptionists at the same hotel give very different service on the same morning. This is an example of service ____.
+= variability
+- perishability
+- intangibility
+- inseparability
+> Variability: chất lượng phụ thuộc ai cung cấp, khi nào, ở đâu, như thế nào. Cách xử lý: training, quy trình chuẩn.
+
+#8E|2
+Q: A dentist charges a fee when a patient misses an appointment. Which service characteristic explains this rule?
+= Perishability
+- Intangibility
+- Variability
+- Inseparability
+> Service không thể lưu kho để bán sau. Giờ khám trống là giá trị mất luôn.
+
+#8E|3
+Q: Hotels lower prices in the off-season, and restaurants hire part-time staff for peak hours. Both tactics respond to service ____.
+= perishability
+- intangibility
+- variability
+- inseparability
+> Khi demand dao động, service firms phải cân bằng demand và supply: giảm giá mùa thấp điểm, thêm nhân viên giờ cao điểm.
+
+#8E|2
+Q: During a haircut, the client explains the style and reacts while the barber works. This customer coproduction reflects service ____.
+= inseparability
+- variability
+- perishability
+- intangibility
+> Service được sản xuất và tiêu dùng cùng lúc, không tách khỏi provider. Cả provider lẫn customer đều ảnh hưởng kết quả.
+
+#8E|2
+Q: What is the correct order of the service profit chain?
+= Internal service quality, satisfied employees, service value, satisfied customers, profits
+- Satisfied customers, internal service quality, service value, profits, satisfied employees
+- Profits, satisfied customers, satisfied employees, service value, internal service quality
+- Service value, satisfied customers, internal service quality, satisfied employees, profits
+> Chuỗi 5 mắt xích: chăm nhân viên trước, nhân viên tạo service value, khách hài lòng và trung thành, rồi mới tới profits and growth.
+
+#8E|1
+Q: The service profit chain links a service firm's profits with ____.
+= employee and customer satisfaction
+- supplier and reseller contracts
+- advertising reach and frequency
+- product mix width and depth
+> Định nghĩa service profit chain: lợi nhuận gắn với sự hài lòng của cả nhân viên và khách hàng.
+
+#8E|3
+Q: Four Seasons gives its employees free stays and treats them as well as its guests. Which idea is behind this practice?
+= Satisfied employees create satisfied customers
+- Employees are the hotel's most profitable guests
+- Free stays can replace employee training programs
+- Lower staff costs always improve service quality
+> Đây là mắt xích đầu của service profit chain (internal service quality) và cũng là internal marketing.
+
+#8E|1
+Q: Orienting and motivating customer-contact employees and support staff to work as a team to satisfy customers is ____ marketing.
+= internal
+- interactive
+- external
+- person
+> Internal = company với employees. Interactive = employees với customers. External = company với customers.
+
+#8E|2
+Q: Zappos trains every new hire for four weeks in how to deal with customers and satisfy their needs. Skills used in the service encounter itself belong to ____ marketing.
+= interactive
+- external
+- social
+- organization
+> Interactive marketing: chất lượng service phụ thuộc vào buyer-seller interaction trong service encounter.
+
+#8E|2
+Q: In Figure 8.4, external marketing takes place between ____.
+= the company and its customers
+- the company and its employees
+- the employees and the customers
+- the company and its suppliers
+> Tam giác services marketing: company, employees, customers. External marketing chính là 4Ps hướng tới khách.
+
+#8E|2
+Q: According to the text, internal marketing should ____ external marketing.
+= come before
+- replace
+- come after
+- cost more than
+> "Internal marketing must precede external marketing": nhân viên phải tin vào brand trước khi công ty hứa với khách.
+
+#8E|2
+Q: A bank is losing money in a price war with similar banks. What solution does the text suggest?
+= Develop a differentiated offer, delivery and image
+- Cut service staff until its prices are the lowest
+- Copy the services of the largest bank in the market
+- Stop external marketing and keep only loyal customers
+> Managing service differentiation: khi khách thấy các dịch vụ giống nhau thì họ chọn theo giá. Lối ra là khác biệt về offer, delivery, image.
+
+#8E|3
+Q: The Aflac duck and the GEICO gecko help insurance companies differentiate their service ____.
+= image
+- delivery
+- productivity
+- offer
+> Symbols and branding là cách khác biệt hóa image. Genius Bar là offer; online shopping và giao hàng tận nhà là delivery.
+
+#8E|2
+Q: What does the text describe as perhaps the best measure of service quality?
+= Customer retention
+- Market share
+- Advertising recall
+- Number of outlets
+> Khả năng giữ khách phụ thuộc vào việc service firm giao giá trị đều đặn đến đâu, nên customer retention là thước đo tốt nhất.
+
+#8E|3
+Q: To cut costs, an airline replaces staff with kiosks and charges extra for bags and seats. Many passengers become angry. What does this example warn against?
+= Raising productivity so hard that service quality falls
+- Spending too much money on employee training
+- Using too many symbols to build a service image
+- Making a service so tangible that buyers lose interest
+> Managing service productivity: đừng "take the service out of service". Tiết kiệm ngắn hạn có thể làm mất khách dài hạn.
+
+#8F|1
+Q: The differential effect that knowing the brand name has on customer response to the product or its marketing is called ____.
+= brand equity
+- brand value
+- brand sponsorship
+- brand extension
+> Brand equity = hiệu ứng khác biệt trong phản ứng của khách khi biết tên brand. Brand value = giá trị tài chính tính bằng tiền.
+
+#8F|1
+Q: The total financial value of a brand is known as ____.
+= brand value
+- brand equity
+- customer equity
+- brand positioning
+> Từ khóa "financial" là brand value. Ví dụ textbook: Apple khoảng 246 tỷ USD.
+
+#8F|2
+Q: In a blind test people like a cola, but when they see its brand name they like it less. This brand has ____.
+= negative brand equity
+- positive brand equity
+- high brand value
+- low conformance quality
+> Positive equity: khách phản ứng tốt hơn so với bản unbranded. Negative equity: phản ứng kém hơn khi biết tên brand.
+
+#8F|2
+Q: Young & Rubicam's BrandAsset Valuator measures brand strength on which four dimensions?
+= Differentiation, relevance, knowledge, esteem
+- Width, length, depth, consistency
+- Attention, interest, desire, action
+- Attributes, benefits, beliefs, values
+> Bốn chiều này là của brand strength. Width, length, depth, consistency là product mix; attention, interest, desire, action là AIDA.
+
+#8F|3
+Q: A well-known brand can bargain harder with supermarkets and launch new items more easily. These are advantages of ____.
+= high brand equity
+- low product consistency
+- a long product line
+- a private brand
+> High brand equity mang lại awareness và loyalty cao, leverage với resellers, dễ làm line/brand extension và phòng thủ trước price competition.
+
+#8F|2
+Q: From the weakest to the strongest level, brands can be positioned on ____.
+= attributes, benefits, beliefs and values
+- benefits, attributes, beliefs and values
+- beliefs and values, benefits, attributes
+- attributes, beliefs and values, benefits
+> Ba bậc brand positioning. Bậc cao nhất (beliefs and values) gắn kết cảm xúc sâu nhất, như Disney.
+
+#8F|2
+Q: Why are attributes the least desirable level for brand positioning?
+= Competitors can easily copy them
+- Customers never notice them
+- They are too emotional to explain
+- They are too costly to advertise
+> Attributes dễ bị copy, và khách quan tâm attribute đó làm được gì cho họ (benefit) hơn là bản thân attribute.
+
+#8F|3
+Q: Whirlpool stopped talking about motor power and ran the "Every Day, Care" campaign about looking after the people you love. It moved its positioning toward ____.
+= beliefs and values
+- product attributes
+- product benefits
+- low price
+> "Chăm sóc người mình yêu" là giá trị cảm xúc, tức bậc beliefs and values. Benefit sẽ là "giặt sạch hơn, tiết kiệm thời gian".
+
+#8F|2
+Q: Amazon.com began as an online bookseller, but its name allowed it to grow into many other categories. Which quality of a good brand name is this?
+= Extendable
+- Translatable
+- Easy to pronounce
+- Suggests a benefit
+> 6 tiêu chí chọn tên: suggests benefits, easy to pronounce/recognize/remember, distinctive, extendable, translatable, có thể đăng ký và bảo hộ.
+
+#8F|2
+Q: Aspirin, escalator and yo-yo were once protected brand names. What happened to them?
+= They became generic names that any seller can use
+- They were sold to large retailers as store brands
+- They were licensed to the makers of popular films
+- They lost their value because of negative equity
+> Khi brand name thành tên chung của cả category, công ty có thể mất quyền với tên đó. Vì vậy Kleenex nhắc mọi người viết "Kleenex® Brand Tissue".
+
+#8G|1
+Q: Which list shows the four brand sponsorship options?
+= National brand, private brand, licensed brand, co-brand
+- Line extension, brand extension, multibrand, new brand
+- Attributes, benefits, beliefs and values, brand mission
+- Product line, product mix, product depth, product width
+> Brand sponsorship trả lời "brand này đứng tên ai". Brand development (line extension, brand extension, multibrands, new brands) trả lời "phát triển brand theo hướng nào".
+
+#8G|2
+Q: A supermarket chain sells rice under the chain's own name, although another company grows and packs it. This rice is a ____.
+= store brand
+- national brand
+- licensed brand
+- co-brand
+> Store brand (private brand) do reseller tạo ra và sở hữu. National brand (manufacturer's brand) do nhà sản xuất đứng tên.
+
+#8G|2
+Q: Which of these is an advantage of store brands for the retailer?
+= Higher margins and products that rivals cannot sell
+- No need to stock, display or promote the products
+- Brand awareness that is built by the manufacturer
+- Legal protection against all price competition
+> Store brands khó gây dựng và tốn công trưng bày, quảng bá, nhưng cho margin cao hơn và exclusive products giúp tăng store traffic và loyalty.
+
+#8G|2
+Q: After its bankruptcy, Kodak let other companies put the Kodak name on their cameras and tablets in return for a fee. This is ____.
+= licensing
+- co-branding
+- multibranding
+- line filling
+> Licensing: trả phí để dùng tên hoặc biểu tượng có sẵn. Co-branding phải có hai brand nổi tiếng của hai công ty trên cùng một sản phẩm.
+
+#8G|2
+Q: Taco Bell and Doritos worked together to create the Doritos Locos Taco, which carries both names. This is an example of ____.
+= co-branding
+- licensing
+- private branding
+- brand extension
+> Hai established brand names của hai công ty khác nhau trên cùng một sản phẩm là co-branding. Lợi ích: thu hút rộng hơn, equity lớn hơn.
+
+#8G|3
+Q: What is a special risk of co-branding?
+= Damage to one partner's reputation can hurt the other
+- The retailer will own both of the brand names later
+- The product will become an unsought consumer product
+- Each partner must stop selling its own products
+> Hai bên phải tin nhau. Một brand dính scandal thì co-brand cũng bị ảnh hưởng. Ngoài ra hợp đồng phức tạp và phải phối hợp marketing chặt chẽ.
+
+#8G|1
+Q: Using an existing brand name for new forms, colours, sizes, ingredients or flavours in an existing category is a ____.
+= line extension
+- brand extension
+- multibrand
+- new brand
+> Ma trận Figure 8.6: tên cũ + category cũ = line extension; tên cũ + category mới = brand extension.
+
+#8G|2
+Q: Nest was known for smart thermostats. It then used the Nest name on a smoke and carbon monoxide alarm. This is a ____.
+= brand extension
+- line extension
+- multibrand
+- private brand
+> Existing brand name + new product category = brand extension.
+
+#8G|3
+Q: A company famous for instant noodles puts the same brand name on a new chili sauce. A month later it adds a shrimp flavour to its noodles. In order, these are a ____ and a ____.
+= brand extension; line extension
+- line extension; brand extension
+- brand extension; multibrand
+- new brand; line extension
+> Chili sauce là category mới (brand extension). Vị tôm vẫn là mì gói, category cũ (line extension). Luôn hỏi: tên cũ hay mới? category cũ hay mới?
+
+#8G|2
+Q: PepsiCo sells Pepsi, Mountain Dew, Mirinda and other soft drink brands at the same time. This strategy is called ____.
+= multibrands
+- line extension
+- brand extension
+- co-branding
+> New brand names trong existing category = multibrands. Mục tiêu: phục vụ nhiều segment, chiếm shelf space, tăng tổng market share.
+
+#8G|3
+Q: What is the main drawback of a multibrand strategy?
+= Each brand may win only a small share and little profit
+- The parent brand may lose its special meaning to buyers
+- Retailers will refuse to give shelf space to the company
+- Customers will see all of the brands as a single product
+> Công ty dễ dàn trải nguồn lực cho nhiều brand. Mất ý nghĩa của parent brand là rủi ro của line extension và brand extension.
+
+#8G|3
+Q: Cheetos lip balm failed quickly. Which rule of brand extension did it break?
+= The extension should fit the parent brand
+- The extension should use a brand-new name
+- The extension should stay in the same category
+- The extension should be sold at a lower price
+> Một brand extension tốt phải fit với parent brand, và parent brand phải cho nó lợi thế ở category mới.
+
+#8G|2
+Q: According to the text, brands are NOT maintained by advertising alone but by customers' ____.
+= brand experiences
+- purchasing power
+- price comparisons
+- demographic profile
+> Advertising tạo awareness, nhưng brand được duy trì bởi mọi touch point: sử dụng thực tế, word of mouth, website, nhân viên.
+
+#8A|2
+Q: Starbucks says that it does not sell just coffee; it sells the "Starbucks Experience". What is the main idea of this story?
+= Strong brands sell an experience, not only an item
+- Coffee shops should compete mainly on a low price
+- A good product does not need any branding at all
+- Services cannot be combined with physical products
+> Opener Chapter 8. Coffee là actual product, còn thứ khách mua là trải nghiệm: không gian, nhân viên, cảm giác "Life happens over coffee".
+
+#8A|3
+Q: For a smartphone, which option gives the three product levels in the order core, actual, augmented?
+= Staying connected; camera and design; warranty and repair
+- Camera and design; staying connected; warranty and repair
+- Warranty and repair; camera and design; staying connected
+- Staying connected; warranty and repair; camera and design
+> Core = lợi ích khách thực sự mua. Actual = features, design, quality level, brand name, packaging. Augmented = dịch vụ và lợi ích cộng thêm.
+
+#8A|3
+Q: Harley-Davidson riders say that they buy freedom, independence and a feeling of power. At which product level are these benefits?
+= Core customer value
+- Actual product
+- Augmented product
+- Product support
+> Ví dụ Figure 8.1 (18e). Động cơ, thiết kế, tên Harley là actual product. Cảm giác tự do là core customer value.
+
+#8A|2
+Q: Buffalo Wild Wings promises the ultimate "Wings. Beer. Sports." time for fans. What is the company doing?
+= Creating a customer experience around its product
+- Selling unsought products with aggressive selling
+- Moving from a service to a pure tangible good
+- Using licensed names from famous sports teams
+> Đồ ăn và dịch vụ dễ bị commoditized, nên công ty bán trải nghiệm cho fan thể thao.
+
+#8C|1
+Q: Labels can identify the product or brand, describe it and ____ it.
+= promote
+- produce
+- price
+- protect
+> 3 functions của label: identify, describe, promote. Protect là việc của packaging.
+
+#8C|3
+Q: A juice maker changes to a bottle that is easy to open, easy to carry and hard to spill. Which product decision is this, and what is its benefit?
+= Packaging; it can give an advantage over competitors
+- Labeling; it can describe the legal facts of the juice
+- Branding; it can make the juice a private label item
+- Line filling; it can add more flavors in the same range
+> Packaging tốt không chỉ bảo vệ sản phẩm mà còn tạo convenience và competitive advantage.
+
+#8E|2
+Q: Emirates gives first-class passengers private suites with sliding doors, minibars and large screens. Which part of service differentiation is this?
+= Offer
+- Delivery
+- Image
+- Productivity
+> Differentiation của service có 3 phần: offer (tính năng khác biệt), delivery (người và cách phục vụ tốt hơn), image (symbols, branding).
+
+#8E|3
+Q: A spa trains its staff better than its rivals and makes its booking and service process faster and more reliable. Which part of service differentiation is this?
+= Delivery
+- Offer
+- Image
+- Productivity
+> Con người giỏi hơn, môi trường và quy trình tốt hơn là service delivery.
+
+#8F|1
+Q: Which of these is a desirable quality of a brand name?
+= It is easy to pronounce, recognize and remember
+- It is very close to the name of a famous rival
+- It describes only one small technical feature
+- It can be used in just one product category
+> 6 tiêu chí trên slide: suggests benefits, easy to pronounce/recognize/remember, distinctive, extendable, translatable, capable of registration and legal protection.
+
+#8F|3
+Q: A Vietnamese snack brand wants to export, but its name sounds like a rude word in another language. Which brand name quality does it lack?
+= It should translate easily into foreign languages
+- It should suggest the benefits of the product
+- It should be extendable to other categories
+- It should be capable of legal protection
+> Khi đi ra thị trường quốc tế, brand name phải "translatable for the global economy".
+
+#8F|3
+Q: A Disney World regular says, "I have a deep love and bond to all things Disney." At which level is this brand positioned?
+= Beliefs and values
+- Product attributes
+- Product benefits
+- Price and quality
+> Kết nối cảm xúc sâu là mức cao nhất của brand positioning: beliefs and values. Mức thấp nhất là attributes, tiếp theo là benefits.
+
+#8F|3
+Q: Two identical white T-shirts are shown to students. When one of them carries a famous sports logo, they will pay three times more for it. This extra response comes from ____.
+= positive brand equity
+- conformance quality
+- product line filling
+- service variability
+> Brand equity = khác biệt trong phản ứng của khách khi biết brand name. Cùng sản phẩm, phản ứng tốt hơn nhờ tên thì equity dương.
+
+#8F|2
+Q: Kleenex asks writers and advertisers to say "Kleenex Brand Tissue" and to add the trademark symbol. Why?
+= To stop the name from becoming a generic word
+- To show that the brand is a private label now
+- To change from tissues to a different category
+- To make the name shorter and easier to remember
+> Tên quá nổi có thể thành danh từ chung (như aspirin, escalator) và mất legal protection.
+
+#8G|1
+Q: The brand development matrix (Figure 8.6) combines which two dimensions?
+= Brand name and product category, each existing or new
+- Product quality and product price, each high or low
+- Market growth and market share, each high or low
+- Service offer and service delivery, each old or new
+> 4 ô: line extension (tên cũ, category cũ), brand extension (tên cũ, category mới), multibrands (tên mới, category cũ), new brands (tên mới, category mới).
+
+#8G|2
+Q: A food company enters the pet care market for the first time and creates a completely new name for it. Which brand development strategy is this?
+= New brands
+- Line extension
+- Brand extension
+- Multibrands
+> Tên mới + category mới = new brands. Nếu tên mới nhưng vẫn category cũ thì là multibrands.

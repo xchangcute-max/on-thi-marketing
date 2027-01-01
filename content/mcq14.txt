@@ -1,0 +1,943 @@
+#14A|1
+Q: The specific blend of promotion tools that a company uses to persuasively communicate customer value and build customer relationships is its ____.
+= promotion mix
+- product mix
+- channel mix
+- media vehicle
+> Promotion mix, còn gọi là marketing communications mix. Đừng nhầm với product mix (toàn bộ product lines) hay marketing mix (4Ps).
+
+#14A|1
+Q: Which list contains the five tools of the promotion mix?
+= Advertising, sales promotion, personal selling, PR, direct and digital
+- Product, price, place, promotion and positioning of the brand
+- Television, radio, newspapers, magazines and outdoor media
+- Awareness, knowledge, liking, preference and conviction
+> 5 tools: advertising, sales promotion, personal selling, public relations, direct and digital marketing. Danh sách C là media types, danh sách D là buyer-readiness stages.
+
+#14A|1
+Q: Any paid form of nonpersonal presentation and promotion of ideas, goods or services by an identified sponsor is called ____.
+= advertising
+- public relations
+- personal selling
+- sales promotion
+> Ba từ khóa của advertising: paid, nonpersonal, identified sponsor.
+
+#14A|1
+Q: Short-term incentives to encourage the purchase or sale of a product or service are called ____.
+= sales promotion
+- advertising
+- public relations
+- direct marketing
+> Từ khóa: short-term incentives. Ví dụ discounts, coupons, displays, demonstrations.
+
+#14A|1
+Q: Which tool is the personal interaction by the firm's sales force to engage customers, make sales and build relationships?
+= Personal selling
+- Sales promotion
+- Public relations
+- Digital marketing
+> Từ khóa: sales force, personal interaction. Sales promotion nghe giống nhưng là ưu đãi ngắn hạn.
+
+#14A|1
+Q: Obtaining favorable publicity, building a good corporate image and handling unfavorable rumors are the work of ____.
+= public relations
+- advertising
+- sales promotion
+- personal selling
+> PR xây quan hệ tốt với các publics của công ty, và xử lý tin đồn, sự kiện bất lợi.
+
+#14A|1
+Q: Engaging directly with carefully targeted consumers to get an immediate response and build lasting relationships is ____.
+= direct and digital marketing
+- mass media advertising
+- corporate public relations
+- trade sales promotion
+> Từ khóa: carefully targeted individual consumers + immediate response + lasting relationships.
+
+#14A|2
+Q: Which feature separates advertising from public relations?
+= The company pays for the media space or time
+- The company wants people to like the brand
+- The message can appear in a newspaper or online
+- The message can reach a large number of people
+> Với PR, công ty không trả tiền cho space hay time trên media mà trả cho nhân sự tạo câu chuyện. Advertising luôn là paid form.
+
+#14A|3
+Q: A milk tea chain offers "buy one, get one free" this weekend only. Which promotion tool is this?
+= Sales promotion
+- Advertising
+- Public relations
+- Personal selling
+> Ưu đãi ngắn hạn để khách mua ngay là sales promotion. Poster thông báo ưu đãi thì là advertising, nhưng bản thân ưu đãi là sales promotion.
+
+#14A|3
+Q: After a rumor about unsafe ingredients, a food company invites journalists to its factory and answers their questions. Which tool is it using?
+= Public relations
+- Sales promotion
+- Advertising
+- Direct marketing
+> Xử lý unfavorable rumors và tạo publicity tốt qua báo chí: public relations.
+
+#14A|3
+Q: A company sends trained staff to hospitals to explain a new scanner and discuss the contract. Which tool is this?
+= Personal selling
+- Public relations
+- Advertising
+- Sales promotion
+> Sales force gặp trực tiếp người mua, tìm hiểu nhu cầu và chốt: personal selling.
+
+#14A|3
+Q: An online bookshop emails each customer a list of books based on past orders, with a "Buy now" button. Which tool is this?
+= Direct and digital marketing
+- Mass media advertising
+- Public relations
+- Personal selling
+> Nhắm đúng từng khách, cá nhân hóa và muốn immediate response: direct and digital marketing.
+
+#14A|3
+Q: A bank places a large branded billboard beside a highway. Which promotion tool is this?
+= Advertising
+- Public relations
+- Sales promotion
+- Direct marketing
+> Trả tiền (paid), không gặp trực tiếp (nonpersonal), có logo ngân hàng (identified sponsor): advertising, dạng outdoor.
+
+#14A|2
+Q: Press releases, sponsorships, special events and webpages are typical tools of ____.
+= public relations
+- sales promotion
+- personal selling
+- advertising
+> Còn discounts, coupons, displays, demonstrations là của sales promotion. Sales presentations, trade shows là của personal selling.
+
+#14A|2
+Q: Trade shows, sales presentations and incentive programs for the sales force belong to which promotion tool?
+= Personal selling
+- Advertising
+- Public relations
+- Direct and digital marketing
+> Sách xếp sales presentations, trade shows, incentive programs vào personal selling.
+
+#14A|2
+Q: Which statement about marketing communication is correct?
+= Package, price and store also send messages to buyers
+- Only the five promotion tools can communicate to buyers
+- Product design has no role in communicating with buyers
+- Promotion works best when it is separate from the 4Ps
+> Promotion mix là hoạt động giao tiếp chính, nhưng design, price, package, store cũng "nói" với khách. Vì vậy cả marketing mix phải phối hợp.
+
+#14A|3
+Q: A noodle brand buys 30 seconds on a TV channel and shows its logo at the end. Which words in the definition of advertising match "buys" and "shows its logo"?
+= Paid form; identified sponsor
+- Nonpersonal; short-term incentive
+- Good relations; favorable publicity
+- Immediate response; sales force
+> Đây là kiểu mapping đề case hay hỏi: "buys" → paid form, "shows its logo" → identified sponsor, "TV channel" → nonpersonal.
+
+#14A|2
+Q: What do sales promotion and personal selling have in common?
+= Both are tools inside the promotion mix
+- Both are always done face to face with buyers
+- Both are short-term incentives to buy
+- Both are free for the company to use
+> Cả hai đều thuộc promotion mix, nhưng sales promotion là short-term incentive, còn personal selling là tương tác cá nhân của sales force.
+
+#14B|1
+Q: Carefully coordinating the company's many communication channels to deliver a clear, consistent and compelling message is called ____.
+= integrated marketing communications
+- the buyer-readiness process
+- multichannel distribution
+- the objective-and-task method
+> IMC. Nhớ ba chữ C của message: clear, consistent, compelling.
+
+#14B|1
+Q: Which three factors are changing today's marketing communications?
+= Consumers, marketing strategies and digital technology
+- Suppliers, raw materials and production technology
+- Wholesalers, franchise contracts and transportation
+- Fixed costs, variable costs and the break-even point
+> Slide: consumers are changing, marketing strategies are changing, advances in digital technology.
+
+#14B|2
+Q: How are consumers changing in the new marketing communications model?
+= They are better informed and can create brand messages
+- They depend more on information supplied by marketers
+- They have stopped using any kind of mobile technology
+- They prefer one standard message made for everybody
+> Consumers tự tìm thông tin, trao đổi với nhau, thậm chí tạo brand messages của riêng họ: "better informed and more communications empowered".
+
+#14B|2
+Q: How are marketing strategies changing in the new communications model?
+= From mass marketing to more focused programs
+- From focused programs back to mass marketing
+- From digital channels to printed newspapers
+- From customer engagement to one-way ads
+> Mass markets bị phân mảnh nên marketers chuyển sang chương trình tập trung cho các micromarkets hẹp hơn.
+
+#14B|2
+Q: Adidas now uses only digital channels to engage its younger consumers. Which idea does this example illustrate?
+= Budgets are moving from old media to online and mobile media
+- Traditional media give better engagement with young people
+- IMC means that a brand should always use only one channel
+- Young consumers can be reached only through personal selling
+> Ví dụ trên slide cho "new marketing communications model": ngân sách chuyển từ old-media mainstays sang online, social, mobile.
+
+#14B|2
+Q: What do most marketers expect to happen to traditional mass media?
+= They will stay in a changing mix with digital media
+- They will disappear completely within a year or two
+- They will take back all of the money spent on digital
+- They will be used only by not-for-profit organizations
+> Sách: không phải old-media model sụp đổ hoàn toàn mà là "a shifting mix of both".
+
+#14B|1
+Q: Creating, inspiring, sharing and curating brand messages and conversations with and among consumers is called ____.
+= content marketing
+- personal selling
+- trade promotion
+- noise reduction
+> Content marketing: marketers không chỉ làm "TV ads" mà quản lý nội dung, cả của brand lẫn của consumers.
+
+#14B|1
+Q: Content marketing managers share brand messages across a mix of ____ channels.
+= paid, owned, earned and shared
+- direct, indirect, short and long
+- upstream, downstream and reverse
+- corporate, contractual and administered
+> POES: paid (trả tiền), owned (kênh của mình), earned (người khác nói về mình), shared (được chia sẻ trên mạng xã hội).
+
+#14B|3
+Q: A popular news site writes a positive story about a brand without being paid. For the brand, this is ____ media.
+= earned
+- paid
+- owned
+- outdoor
+> Earned media: brand "kiếm được" nhờ câu chuyện hay. Website của brand là owned, quảng cáo YouTube là paid.
+
+#14B|2
+Q: Why do companies need integrated marketing communications?
+= Buyers merge all brand content into a single message
+- Buyers can easily separate ads, PR and sales messages
+- Buyers receive too few brand messages in a normal day
+- Buyers trust a brand more if its messages do not match
+> Consumers không phân biệt nguồn content như marketers. Mọi thứ nhập thành một ấn tượng về brand, nên nội dung mâu thuẫn sẽ làm rối brand image và positioning.
+
+#14B|2
+Q: What is a common reason why a company's messages do not match each other?
+= Different departments and agencies create the content
+- The law does not allow a brand to repeat its message
+- Consumers ask brands to send a new message each day
+- All of the content is made by only one single manager
+> Ad do agency làm, PR do phòng PR làm, social do nhóm khác làm. Không ai điều phối thì message lệch nhau.
+
+#14B|3
+Q: A soap brand's TV ad says "pure luxury", its social posts say "cheapest soap in town" and its package says "made for hospitals". What is the main problem?
+= A lack of integrated marketing communications
+- A lack of media reach among the target audience
+- A lack of channel members in the local market
+- A lack of variable costs in the price decision
+> Ba kênh nói ba positioning khác nhau: không clear, không consistent. Khách không biết brand là gì.
+
+#14B|3
+Q: Burger King's campaigns are often wacky, but they all unite around its "Home of the Whopper" positioning. This is a good example of ____.
+= integrated marketing communications
+- the competitive-parity method
+- a one-sided message argument
+- an administered marketing system
+> Opener Chapter 14 (18e). Cách làm đa dạng, khác thường nhưng mọi thứ cùng nói một positioning: Home of the Whopper, flame-grilled, 100% beef.
+
+#14B|2
+Q: Does IMC mean that every channel must show exactly the same ad?
+= No, each channel plays its own role but supports one message
+- Yes, the same ad must be copied to every channel with no change
+- No, each channel should choose its own separate positioning
+- Yes, because consumers never look at more than one channel
+> Integrated không có nghĩa là giống hệt. Lowe's dùng TV, YouTube, Pinterest, Twitter cho các vai trò khác nhau, nhưng tất cả theo "Never Stop Improving".
+
+#14B|3
+Q: Snickers uses TV ads, tweets, selfie contests and even wrappers with words like "Cranky", all based on "You're not you when you're hungry". Why is this strong IMC?
+= Many media carry one consistent brand message
+- Many media carry many different brand positions
+- One medium is used to save the advertising budget
+- One message is sent to sellers but not to buyers
+> Mỗi kênh có cách thể hiện riêng, kể cả packaging, nhưng chung một big idea và một positioning "Snickers satisfies".
+
+#14B|2
+Q: Some companies appoint a marketing communications director. What is the main purpose of this job?
+= To unify the company's image across all communications
+- To sell the products directly to wholesalers and retailers
+- To set prices that match the prices of main competitors
+- To control the quality of raw materials in the factory
+> Trước đây không ai chịu trách nhiệm điều phối. Vị trí này giúp messages nhất quán và tăng sales impact.
+
+#14B|2
+Q: Combining the vast reach of TV with the better targeting and interaction of digital video shows that different media ____.
+= have different strengths that should be coordinated
+- give the same results, so one medium is always enough
+- compete with each other, so they must not be combined
+- cannot carry the same brand positioning to consumers
+> Trong IMC mỗi medium có vai trò riêng trong việc engage, inform, persuade. Sách gọi sự kết hợp này là video convergence.
+
+#14C|1
+Q: In the communication process, the two major parties are the ____.
+= sender and receiver
+- message and media
+- encoding and decoding
+- response and feedback
+> 9 elements chia nhóm: 2 parties (sender, receiver), 2 tools (message, media), 4 functions (encoding, decoding, response, feedback) và noise.
+
+#14C|1
+Q: Which two elements are the major communication tools?
+= Message and media
+- Sender and receiver
+- Encoding and decoding
+- Noise and feedback
+> Tools = message (nội dung được gửi) và media (kênh truyền).
+
+#14C|1
+Q: The process of putting thought into symbolic form is called ____.
+= encoding
+- decoding
+- feedback
+- noise
+> Encoding: sender chuyển ý tưởng thành chữ, hình, âm thanh. Decoding: receiver giải nghĩa các ký hiệu đó.
+
+#14C|1
+Q: The process by which the receiver assigns meaning to the symbols sent by the sender is called ____.
+= decoding
+- encoding
+- response
+- feedback
+> Decoding là việc của receiver. Nếu decoding khác với encoding thì message bị hiểu sai.
+
+#14C|1
+Q: Unplanned static or distortion that makes the receiver get a different message than the one sent is called ____.
+= noise
+- clutter cost
+- feedback
+- response
+> Noise = nhiễu: phân tâm, quá nhiều quảng cáo khác, hình ảnh gây hiểu lầm.
+
+#14C|2
+Q: What is the difference between response and feedback?
+= Feedback is the part of the response sent back to the sender
+- Response is sent by the company, feedback is sent by the media
+- Response happens before decoding, feedback happens before encoding
+- Feedback is always positive, while response is always negative
+> Response = mọi phản ứng của receiver sau khi nhận message. Feedback = phần phản ứng quay trở lại tới sender.
+
+#14C|3
+Q: McDonald's ad agency turns an idea into words, music and pictures for a TV commercial. Which element of the communication process is this?
+= Encoding
+- Decoding
+- Feedback
+- Response
+> Ví dụ trong sách: agency assembles words, sounds, and illustrations into an ad = encoding.
+
+#14C|3
+Q: While a commercial is playing, a viewer checks messages on a phone and misses the main point. In the communication process, this is ____.
+= noise
+- feedback
+- encoding
+- a moral appeal
+> Sự phân tâm làm méo hoặc mất message: noise.
+
+#14C|3
+Q: After watching an ad, a viewer decides to try the new burger next week but tells nobody. In the communication process, this is the viewer's ____.
+= response
+- feedback
+- encoding
+- media
+> Có phản ứng nhưng chưa quay lại tới sender, nên là response, chưa phải feedback. Nếu viewer gửi email cho công ty thì thành feedback.
+
+#14C|3
+Q: Thousands of customers write comments under a brand's video to praise it. For the brand, these comments are ____.
+= feedback
+- encoding
+- noise
+- media
+> Phản ứng của receiver đã quay lại tới sender: feedback. Digital media giúp feedback nhanh hơn nhiều.
+
+#14C|2
+Q: A message is more likely to be effective when the sender's field of experience ____.
+= overlaps with the receiver's field of experience
+- is completely different from the receiver's field
+- is kept secret from the receiver of the message
+- includes only people who work for the company
+> Hai field of experience càng giao nhau thì encoding và decoding càng khớp. Vì vậy phải hiểu khách trước khi viết message.
+
+#14C|3
+Q: A city copywriter uses gamer slang in an ad for farmers aged 60 and over. The farmers do not understand it. Which problem does this show?
+= Little overlap between the two fields of experience
+- Too much personal selling in the promotion mix
+- Too little money spent by the percentage method
+- A tying agreement between sender and receiver
+> Ký hiệu quen với sender nhưng lạ với receiver, nên decoding thất bại.
+
+#14C|2
+Q: In today's interactive media, what does it mean to "flip" the communication process?
+= Companies must also receive and respond to consumer messages
+- Companies must stop sending any messages to their consumers
+- Consumers must pay for the ads that they choose to watch
+- The media must decide what the brand positioning will be
+> Không chỉ hỏi "How can we engage customers?" mà còn "How can we let customers engage us?".
+
+#14C|3
+Q: Map this story: a brand pays for an Instagram ad; Linh sees it, thinks "this is for young people" and buys one. Which element is Linh's thought "this is for young people"?
+= Decoding
+- Encoding
+- Media
+- Feedback
+> Brand = sender, Instagram = media, Linh = receiver, suy nghĩ giải nghĩa quảng cáo = decoding, hành động mua = response.
+
+#14D|1
+Q: What is the first step in developing effective marketing communications?
+= Identify the target audience
+- Design the message
+- Choose the media
+- Collect feedback
+> Phải biết nói với ai trước. Target audience quyết định what, how, when, where và who will say it.
+
+#14D|1
+Q: What is the correct order of steps in developing effective communications?
+= Audience, objectives, message, media, source and feedback
+- Objectives, media, audience, feedback, message and source
+- Message, audience, media, objectives, source and feedback
+- Media, message, source, audience, feedback and objectives
+> Slide: identify target audience → determine objectives → design message → choose media → select message source and collect feedback.
+
+#14D|2
+Q: The target audience strongly affects decisions about what will be said, how, when, where and ____.
+= who will say it
+- what it will cost to produce
+- which factory will make it
+- how many lines to stretch
+> 5 quyết định trên slide: what, how, when, where, who.
+
+#14D|1
+Q: What is the correct order of the buyer-readiness stages?
+= Awareness, knowledge, liking, preference, conviction, purchase
+- Knowledge, awareness, preference, liking, purchase, conviction
+- Awareness, liking, knowledge, conviction, preference, purchase
+- Attention, interest, desire, action, preference, conviction
+> Mẹo nhớ: biết tên → hiểu → thích → thích hơn brand khác → tin là tốt nhất → mua.
+
+#14D|2
+Q: A consumer likes a brand more than all competing brands but is not yet sure that it is right for her. Which buyer-readiness stage is she in?
+= Preference
+- Awareness
+- Conviction
+- Knowledge
+> Thích hơn đối thủ = preference. Khi tin chắc đây là lựa chọn tốt nhất cho mình thì mới là conviction.
+
+#14D|2
+Q: A shopper believes that a cereal is the best choice for his family but has not bought it yet. Which stage has he reached?
+= Conviction
+- Liking
+- Knowledge
+- Awareness
+> Tin rằng brand tốt nhất cho mình = conviction. Việc còn lại là đẩy sang purchase, ví dụ bằng coupon.
+
+#14D|3
+Q: In a survey, 90% of students know the name of a new drink, but only 10% can say what is in it or why it is different. What should the next campaign build first?
+= Knowledge
+- Awareness
+- Conviction
+- Purchase
+> Awareness đã cao (90%), vấn đề là họ chưa hiểu sản phẩm. Mục tiêu tiếp theo là knowledge.
+
+#14D|3
+Q: Many people say that they want a new phone "one day", and they believe it is the best, but they keep waiting. Which action fits this stage best?
+= A limited-time offer to push them to buy
+- A teaser ad that only shows the brand name
+- A long article about what a smartphone is
+- A new logo to make the brand easier to see
+> Họ đã ở conviction. Cần giúp họ vượt bước cuối bằng coupon, giảm giá có hạn hay special offer để dẫn tới purchase.
+
+#14D|2
+Q: "Good deeds followed by good words" means that good communications ____.
+= work only when the product itself gives real value
+- can save any weak product if the budget is large
+- should start before the product has been designed
+- are more important than quality in the long run
+> Quảng cáo giỏi cho sản phẩm kém chỉ làm khách nhận ra điểm yếu nhanh hơn. Product phải tốt trước.
+
+#14D|1
+Q: In the AIDA model, a good message should get attention, hold interest, arouse desire and ____.
+= obtain action
+- offer advice
+- increase awareness
+- avoid argument
+> AIDA = Attention, Interest, Desire, Action.
+
+#14D|3
+Q: An ad ends with the line "Order before midnight to get free delivery" and a big button. Which part of AIDA does this ending support?
+= Action
+- Attention
+- Interest
+- Desire
+> Lời kêu gọi hành động rõ ràng, có thời hạn: obtain Action.
+
+#14D|3
+Q: A video opens with a loud sound and a strange picture so that people stop scrolling. Which part of AIDA is this?
+= Attention
+- Action
+- Desire
+- Interest
+> Ba giây đầu để người xem dừng lại là get Attention. Sau đó mới giữ Interest, tạo Desire và kêu gọi Action.
+
+#14D|1
+Q: In message design, message content is about ____ and message structure and format are about ____.
+= what to say; how to say it
+- who says it; where to say it
+- how to say it; what to say
+- when to say it; who says it
+> Slide: message content = "what to say" (appeal), structure and format = "how to say it".
+
+#14D|1
+Q: An appeal that relates to the audience's self-interest by showing quality, economy, value or performance is a(n) ____ appeal.
+= rational
+- emotional
+- moral
+- social
+> Rational appeal: lý trí, lợi ích cụ thể cho bản thân. Emotional: cảm xúc. Moral: điều đúng đắn.
+
+#14D|1
+Q: An appeal to the audience's sense of what is "right" and "proper" is a(n) ____ appeal.
+= moral
+- rational
+- emotional
+- comparative
+> Moral appeal thường dùng cho social causes như môi trường, giúp người khó khăn.
+
+#14D|3
+Q: Colgate shows a boy carrying water and says, "What you waste in two minutes is all his family needs for a day." Which type of appeal is this mainly?
+= Moral appeal
+- Rational appeal
+- Scientific appeal
+- Price appeal
+> Sách xếp chiến dịch "Close the tap while brushing" vào moral appeal: kêu gọi làm điều đúng (tiết kiệm nước).
+
+#14D|3
+Q: A pain-relief ad says, "Fewer pills, and the pain stays away all day." Which type of appeal is this?
+= Rational appeal
+- Emotional appeal
+- Moral appeal
+- Fantasy appeal
+> Nói về performance và lợi ích thực tế cho người dùng: rational appeal, giống ví dụ Aleve trong sách.
+
+#14D|3
+Q: A car ad shows a son helping his sad father feel young again by letting him drive. It hardly mentions engine data. Which type of appeal is this?
+= Emotional appeal
+- Rational appeal
+- Moral appeal
+- Technical appeal
+> Kể chuyện để chạm cảm xúc, như quảng cáo "The Commander" của Audi: emotional appeal.
+
+#14D|3
+Q: The Snickers idea "You're not you when you're hungry" works across countries, ages and genders. Why?
+= It uses hunger, an emotional appeal that everyone knows
+- It uses scientific data about sugar that experts checked
+- It uses a low price that people in all countries can pay
+- It uses a moral appeal about sharing food with the poor
+> Slide: "a powerful and universal emotional appeal, hunger". Ai cũng từng khó ở khi đói nên ai cũng hiểu.
+
+#14D|2
+Q: Which of these is one of the three message structure issues?
+= Whether to give a one-sided or a two-sided argument
+- Whether to use a storage or a distribution warehouse
+- Whether to set a high or a low break-even volume
+- Whether to use intensive or selective distribution
+> 3 issues: có draw a conclusion hay để người xem tự kết luận; strongest arguments first hay last; one-sided hay two-sided argument.
+
+#14D|3
+Q: Listerine once said, "Listerine tastes bad twice a day." What kind of message structure is this?
+= A two-sided argument
+- A one-sided argument
+- A moral appeal
+- A comparative ad
+> Thừa nhận điểm yếu (vị khó chịu) để tăng credibility. One-sided chỉ nói điểm mạnh.
+
+#14D|2
+Q: When is a two-sided message likely to work better than a one-sided one?
+= When the audience is highly educated or hears opposing claims
+- When the audience already loves the brand and never questions it
+- When the product has no weak points that buyers can complain about
+- When the company wants to hide a problem from the target audience
+> Two-sided còn hợp khi brand có negative association cần vượt qua. Nó tăng uy tín và giúp khách khó bị đối thủ lung lay.
+
+#14D|2
+Q: Headline, illustration, colors, size and position of an ad are decisions about message ____.
+= format
+- content
+- source
+- feedback
+> Format = hình thức thể hiện. Để gây chú ý có thể dùng novelty, contrast, hình ảnh bắt mắt, định dạng lạ.
+
+#14D|1
+Q: Which of these is a personal communication channel?
+= A phone call between a salesperson and a buyer
+- A billboard for a soft drink beside a busy road
+- A TV commercial shown during a football match
+- A bank lobby designed to make people feel safe
+> Personal = hai hay nhiều người giao tiếp trực tiếp với nhau: face-to-face, phone, mail/email, texting, chat.
+
+#14D|1
+Q: Nonpersonal communication channels include major media, atmospheres and ____.
+= events
+- salespeople
+- friends
+- online chats
+> Nonpersonal: mang message không có tiếp xúc hay feedback cá nhân. Gồm major media, atmospheres, events.
+
+#14D|3
+Q: A law office uses dark wood, quiet rooms and framed certificates so that clients feel confident. Which nonpersonal channel is this?
+= Atmosphere
+- Event
+- Display media
+- Word of mouth
+> Atmospheres = môi trường được thiết kế để tạo hoặc củng cố xu hướng mua.
+
+#14D|1
+Q: People whose opinions are sought by others are called ____.
+= opinion leaders
+- late majority
+- franchisees
+- media buyers
+> Opinion leaders đứng giữa mass media và người ít tiếp xúc media, mang message tới họ.
+
+#14D|1
+Q: Cultivating opinion leaders and getting them to spread information about a product in their communities is called ____.
+= buzz marketing
+- native advertising
+- trade promotion
+- reminder advertising
+> Buzz marketing tận dụng word-of-mouth influence. Ví dụ Netflix với "Grammasters" trên Instagram.
+
+#14D|3
+Q: A new skincare brand gives samples to 100 popular beauty reviewers and asks them to share honest opinions with followers. This is mainly ____.
+= buzz marketing
+- a push strategy
+- a cooling-off rule
+- a rational appeal
+> Nuôi dưỡng opinion leaders để họ lan truyền thông tin: buzz marketing. Giống cách BzzAgent làm.
+
+#14D|2
+Q: For which kind of product does personal influence carry the greatest weight?
+= Products that are expensive, risky or highly visible
+- Products that are cheap and bought every single day
+- Products that nobody else can see the buyer using
+- Products that need no information before they are bought
+> Mua món đắt, rủi ro hoặc dễ bị người khác nhìn thấy thì khách càng hỏi ý kiến bạn bè, gia đình, reviews.
+
+#14D|2
+Q: Food companies promote their products to doctors and dentists so that these people recommend them. Which step is this about?
+= Selecting a credible message source
+- Setting the total promotion budget
+- Choosing the strongest argument order
+- Measuring behavior after the campaign
+> Message từ nguồn đáng tin (credible) hoặc được yêu thích thì thuyết phục hơn: celebrities (athletes, entertainers) và professionals (health-care providers).
+
+#14D|2
+Q: What is the main lesson from brands that were embarrassed by a celebrity's scandal?
+= Choose message sources carefully, because their image sticks
+- Never use real people in any kind of marketing message
+- Use only cartoon characters, because they cost much less
+- Pay celebrities more money so that they stay with the brand
+> Ví dụ Lance Armstrong: người đại diện sai làm hoen ố image của brand.
+
+#14D|2
+Q: What does collecting feedback on a campaign include?
+= Asking what people recall and measuring what they do
+- Asking rivals how much they will spend next year
+- Checking the delivery time of the products in stock
+- Calculating the unit cost at several output levels
+> Hỏi khách nhớ gì, thấy bao nhiêu lần, cảm thấy thế nào; và đo behavior: bao nhiêu người mua, kể cho người khác, ghé cửa hàng.
+
+#14D|3
+Q: 80% of shoppers know a store's ads, 60% of them visited, but only 20% of the visitors were satisfied. What should the store do?
+= Improve the store experience and keep the campaign
+- Double the ad budget to create more awareness
+- Change the media because the ads do not reach people
+- Stop all promotion because nobody knows the store
+> Đọc số theo chuỗi: awareness tốt → visits tốt → satisfaction kém. Chỗ gãy là trải nghiệm trong cửa hàng, không phải promotion.
+
+#14D|3
+Q: Only 40% of people know a store, 30% of them have shopped there, but 80% of those shoppers come back. What should the store do?
+= Strengthen promotion to bring in more people
+- Improve the products because buyers leave
+- Close the store because few people return
+- Cut the promotion budget to protect profit
+> Khách đã thử thì quay lại 80%: trải nghiệm tốt. Chỗ yếu là awareness 40%, nên cần tăng promotion.
+
+#14E|1
+Q: Setting the promotion budget at the level management thinks the company can pay for is the ____ method.
+= affordable
+- percentage-of-sales
+- competitive-parity
+- objective-and-task
+> Affordable method: còn bao nhiêu tiền thì chi bấy nhiêu. Small businesses hay dùng.
+
+#14E|1
+Q: Setting the promotion budget at 4% of forecasted sales is the ____ method.
+= percentage-of-sales
+- affordable
+- competitive-parity
+- objective-and-task
+> Percentage-of-sales: theo % current sales, forecasted sales hoặc % unit sales price.
+
+#14E|1
+Q: Setting the promotion budget to match competitors' outlays is the ____ method.
+= competitive-parity
+- affordable
+- objective-and-task
+- percentage-of-sales
+> Parity = ngang bằng. Chi theo mức của đối thủ hoặc trung bình ngành.
+
+#14E|1
+Q: Which method sets the budget by defining objectives, determining tasks and estimating the costs of these tasks?
+= Objective-and-task
+- Competitive-parity
+- Percentage-of-sales
+- Affordable
+> Tổng chi phí các tasks chính là promotion budget đề xuất.
+
+#14E|2
+Q: What is the main weakness of the affordable method?
+= It ignores the effect of promotion on sales
+- It always copies the budget of competitors
+- It needs too much research about the tasks
+- It makes promotion the first spending priority
+> Promotion bị xếp cuối danh sách ưu tiên, budget mỗi năm một khác nên khó lập kế hoạch dài hạn, và thường dẫn tới underspending.
+
+#14E|2
+Q: What is wrong with the logic of the percentage-of-sales method?
+= It treats sales as the cause of promotion, not the result
+- It is too difficult for managers to understand and apply
+- It gives no link between spending, price and unit profit
+- It makes the company spend more when its sales go down
+> Đúng ra promotion tạo ra sales. Với cách này, khi sales giảm thì budget cũng giảm, đúng lúc cần chi nhiều hơn.
+
+#14E|2
+Q: Some managers say that competitors' budgets represent "the collective wisdom of the industry". How does the chapter judge this argument?
+= It is not valid, because each company has its own needs
+- It is valid, because rivals know our company very well
+- It is valid, because it has always stopped promotion wars
+- It is not valid, because competitors never advertise
+> Không có cơ sở để tin đối thủ biết rõ hơn mình nên chi bao nhiêu, và cũng không có bằng chứng parity ngăn được promotion wars.
+
+#14E|2
+Q: Which method is the most logical but also the most difficult to use?
+= Objective-and-task
+- Affordable
+- Percentage-of-sales
+- Competitive-parity
+> Logic nhất vì đi từ mục tiêu, khó nhất vì khó biết task nào sẽ đạt được mục tiêu.
+
+#14E|3
+Q: A company expects sales of 20 billion VND and sets its promotion budget at 5% of forecasted sales. What is the budget?
+= 1 billion VND
+- 4 billion VND
+- 100 million VND
+- 5 billion VND
+> 20 tỷ × 5% = 1 tỷ. Percentage-of-sales method.
+
+#14E|3
+Q: To reach 70% awareness, a café chain needs online videos (300 million VND), posters (120 million) and a launch event (80 million). With the objective-and-task method, the budget is ____.
+= 500 million VND
+- 300 million VND
+- 420 million VND
+- 700 million VND
+> Objective: 70% awareness. Tasks: videos, posters, event. Costs: 300 + 120 + 80 = 500 triệu. Cộng tất cả các tasks lại.
+
+#14E|3
+Q: A shop owner says, "First I pay rent, salaries and stock. If some money is left, I use it for ads." Which budget method is this?
+= Affordable method
+- Objective-and-task method
+- Competitive-parity method
+- Percentage-of-sales method
+> Lấy doanh thu trừ chi phí rồi mới chia phần còn lại cho advertising: affordable method.
+
+#14E|3
+Q: Sales of a brand fall by 30%, so its promotion budget is automatically cut by 30%. Which method is the company using, and what is the danger?
+= Percentage-of-sales; less support when the brand needs more
+- Competitive-parity; the start of a long promotion war
+- Objective-and-task; too many goals in the same year
+- Affordable; too much spending when sales go down
+> Budget chạy theo sales nên khi cần đảo chiều sales đang giảm thì lại không có tiền. Đó là điểm yếu lớn nhất.
+
+#14E|3
+Q: A sports drink brand hears that its main rival spends $2 million on ads, so it decides to spend $2 million too. Which method is this?
+= Competitive-parity method
+- Objective-and-task method
+- Affordable method
+- Percentage-of-sales method
+> Chi bằng đối thủ. Nhưng mục tiêu, positioning và tình hình của hai công ty có thể rất khác nhau.
+
+#14F|1
+Q: Which promotion tool can reach masses of geographically dispersed buyers at a low cost per exposure and repeat a message many times?
+= Advertising
+- Personal selling
+- Public relations
+- Direct marketing
+> Điểm mạnh của advertising: reach rộng, low cost per exposure, lặp lại nhiều lần, rất expressive.
+
+#14F|2
+Q: What is a main weakness of mass-media advertising?
+= It is impersonal and mostly one-way communication
+- It cannot repeat the same message to an audience
+- It can reach only a few buyers in one small area
+- It is the least expressive of all promotion tools
+> Advertising không thuyết phục trực tiếp như salespeople, người xem không thấy cần chú ý hay trả lời, và một số dạng như network TV rất đắt.
+
+#14F|1
+Q: Which tool is the most effective at building buyers' preferences, convictions and actions?
+= Personal selling
+- Advertising
+- Public relations
+- Sales promotion
+> Personal selling mạnh ở các giai đoạn cuối của buying process, vì hai bên hiểu nhau và điều chỉnh ngay lập tức.
+
+#14F|2
+Q: Why is personal selling called a longer-term commitment than advertising?
+= The size of a sales force is hard to change quickly
+- Salespeople always sign contracts for at least ten years
+- Ads must run for many years before they have any effect
+- Salespeople can reach more buyers than a television ad
+> Ads có thể tăng giảm nhanh, còn sales force thì không. Personal selling cũng là tool đắt nhất tính theo mỗi lần tiếp xúc.
+
+#14F|2
+Q: "Advertising says, 'Buy our product.' ____ says, 'Buy it now.'"
+= Sales promotion
+- Public relations
+- Content marketing
+- Personal selling
+> Sales promotion mời gọi và thưởng cho quick response.
+
+#14F|2
+Q: What is the main limit of sales promotion?
+= Its effects are often short-lived
+- It cannot attract any attention
+- It works only for industrial goods
+- It is the slowest way to get sales
+> Hiệu ứng ngắn hạn, không xây được long-run brand preference và customer relationships tốt như advertising hay personal selling.
+
+#14F|1
+Q: Which tool is very believable because news stories and events seem more real than ads?
+= Public relations
+- Sales promotion
+- Advertising
+- Direct marketing
+> Message tới người đọc dưới dạng "news and events" chứ không phải lời bán hàng, nên đáng tin hơn và tới được cả người né quảng cáo.
+
+#14F|1
+Q: Direct and digital marketing is more targeted, and it is also ____.
+= immediate, personalized and interactive
+- slow, impersonal and one-way
+- public, general and hard to change
+- free, unplanned and hard to measure
+> Message có thể soạn nhanh, cá nhân hóa và thay đổi theo phản ứng của khách.
+
+#14F|3
+Q: A company sells factory machines that cost 5 billion VND each to about 40 possible buyers. Which promotion tool should lead its mix?
+= Personal selling
+- TV advertising
+- Coupons and contests
+- Outdoor advertising
+> Ít khách, giá cao, sản phẩm phức tạp, cần tư vấn và thương lượng: personal selling. Đây cũng là lý do B-to-B thường "push" nhiều hơn.
+
+#14F|3
+Q: A yogurt brand wants a fast rise in sales this month to clear stock. Which tool fits this goal best?
+= Sales promotion
+- Corporate PR
+- Image advertising
+- Investor relations
+> Mục tiêu ngắn hạn, cần quick response: sales promotion.
+
+#14F|1
+Q: A strategy that uses the sales force and trade promotion to move the product through channels is a ____ strategy.
+= push
+- pull
+- reach
+- parity
+> Push: producer hướng vào channel members, họ lại quảng bá tới final consumers.
+
+#14F|1
+Q: A strategy that spends a lot on consumer advertising and promotion so that final consumers demand the product is a ____ strategy.
+= pull
+- push
+- parity
+- skimming
+> Pull: tạo "demand vacuum" ở final consumers, nhu cầu đó kéo sản phẩm qua channel.
+
+#14F|3
+Q: John Deere does little promotion to homeowners. Its sales force works with Lowe's, Home Depot and dealers, who then sell to homeowners. Which strategy is this?
+= Push strategy
+- Pull strategy
+- Buzz strategy
+- Skimming strategy
+> Hoạt động marketing của producer hướng vào channel members: push.
+
+#14F|3
+Q: Unilever advertises Axe directly to young men, who then ask for it in stores. The stores order it from Unilever. Which strategy is this?
+= Pull strategy
+- Push strategy
+- Parity strategy
+- Trade strategy
+> Demand đi từ consumers → retailers → producer: pull.
+
+#14F|3
+Q: A snack producer gives supermarkets an extra discount and display money so that they order more and promote its chips. This is mainly a ____.
+= push strategy using trade promotion
+- pull strategy using consumer promotion
+- push strategy using image advertising
+- pull strategy using public relations
+> Ưu đãi dành cho retailers (trade promotion) để họ đẩy hàng tới khách: push.
+
+#14F|2
+Q: How do business-to-consumer and business-to-business companies usually differ?
+= B-to-C pulls more; B-to-B pushes more
+- B-to-C pushes more; B-to-B pulls more
+- Both use only pull promotion strategies
+- Both use only push promotion strategies
+> B-to-C: advertising trước, rồi sales promotion, personal selling, PR. B-to-B: personal selling trước, rồi sales promotion, advertising, PR.
+
+#14F|2
+Q: What do most large companies do about push and pull?
+= They combine both strategies
+- They choose push strategies only
+- They choose pull strategies only
+- They avoid both of the strategies
+> Ví dụ Unilever: quảng cáo để pull khách tới cửa hàng, đồng thời dùng sales force và trade promotion để push hàng lên kệ.
+
+#14F|2
+Q: Where does the integration of the promotion mix start?
+= With customers and every touch point they have
+- With the cheapest media that the firm can buy
+- With the budget that the main competitor sets
+- With the size of the company's own sales force
+> Integrating the promotion mix starts with customers: mọi touch point phải có content và positioning nhất quán.
+
+#14F|3
+Q: A store advertises a sewing machine at a very low price, then says it is bad and pushes buyers toward a costly model. This is called ____.
+= bait-and-switch advertising
+- comparative advertising
+- two-sided messaging
+- reminder advertising
+> Dùng món rẻ làm mồi rồi đổi sang món đắt: unethical và illegal.
+
+#14F|2
+Q: Which ad would be deceptive under the rules in this chapter?
+= Claiming fuel savings that happen only in unusual conditions
+- Showing a famous actor who really uses the company's product
+- Comparing two brands with honest and carefully tested data
+- Reminding people that an old product is still sold in stores
+> Xe chỉ được quảng cáo mức tiêu hao nếu đạt được trong typical conditions. Ad có khả năng gây hiểu lầm đã là sai, dù chưa ai bị lừa.
+
+#14F|1
+Q: What should salespeople do to follow the rules of "fair competition"?
+= Not offer bribes and not disparage competitors
+- Not talk about any features of their product
+- Not contact buyers who already know the brand
+- Not compare the price with last year's price
+> Slide: follow fair competition, không hối lộ, không tìm cách lấy trade secrets của đối thủ, không nói xấu đối thủ.

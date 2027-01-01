@@ -1,0 +1,479 @@
+== snickers | promo | 15 | Snickers
+title: Snickers: you're not you when you're hungry
+from: Brand mở đầu slide Chapter 15
+src: Slide Chapter 15 và textbook Chapter 14, câu chuyện mở đầu về Snickers
+text:
+For many years Snickers had one clear position: the bar stops hunger. Its line was "Snickers satisfies". But in the early 2000s this message became old. Sales and market share stopped growing. The company, Mars, did not want to change the position. It needed a fresh creative idea.
+
+In 2010 Snickers showed a new ad during the Super Bowl, the most watched sports event in the United States. In the ad, a young man plays football very badly, and he looks like Betty White, an actress in her eighties. After one bite of Snickers he becomes himself again. The ad ends with "You're not you when you're hungry", and then "Snickers satisfies". It was the best-liked ad of that Super Bowl.
+
+The idea works for men and women, old and young people, because everyone knows how hunger changes a person. Snickers used it in more than 80 countries, with local languages and local famous people. It also used it in many media. There were TV ads and print ads. "Hunger Bars" had words such as Cranky, Loopy or Goofball on the pack. Thirteen famous YouTubers made videos, celebrities in the UK posted strange messages on Twitter, and fans could join a selfie contest.
+
+Snickers became the world's best-selling candy, with sales of about $3.5 billion.
+
+? 1 | 15 | 14
+q: Explain how Snickers moved from a message strategy to a creative concept and then to message execution.
+need: Message strategy, creative concept ("big idea"), message execution
+hint: Ba chữ strategy, concept, execution là một quy trình có thứ tự. Đây là dạng linear thinking điển hình của Chapter 15.
+m: "Snickers satisfies": the bar stops hunger => Message strategy => Nói lợi ích gì cho khách (customer benefit).
+m: "You're not you when you're hungry" => Creative concept (big idea) => Ý tưởng làm lợi ích đó sống động, khác biệt.
+m: A young man plays like Betty White, then becomes himself after one bite => Message execution => Cách kể: tình huống, giọng hài, người nổi tiếng.
+m: Everyone knows how hunger changes a person => Meaningful appeal => Chạm vào điều khách quan tâm.
+x: Media timing; Cost per 1,000
+c: Snickers chooses one customer benefit: it stops hunger (message strategy).
+c: The benefit is clear, but the old way to say it is boring.
+c: The brand finds a big idea: when you are hungry, you are not yourself (creative concept).
+c: The idea gives a simple story: a person acts like someone else, eats, and is normal again.
+c: Each ad uses this story with a new person and a funny tone (message execution).
+c: People enjoy the ads and still remember that Snickers stops hunger.
+D: Advertising creates a message in three steps. The message strategy decides what benefit to tell customers. The creative concept, or "big idea", brings this strategy to life in a special and memorable way. Message execution is how the idea is shown, with a style, tone, words and format.
+M: For Snickers, the message strategy is "Snickers satisfies": the bar stops hunger. The creative concept is "You're not you when you're hungry". In the execution, a young man plays football like Betty White, and after one bite he becomes himself again. The tone is humorous.
+E: The order is important. The benefit was not new, and by the early 2000s people were bored with it. The big idea made the same benefit interesting, because everyone knows how hunger changes their mood. It also gave a simple story that can be told again with many different people. Because each execution ends with the same line, people laugh but still remember the benefit.
+C: Therefore, Snickers did not change its position. It only found a better creative concept to express it, and this helped the brand grow again.
+v: Viết theo thứ tự strategy, concept, execution và cho thấy bước sau sinh ra từ bước trước. Câu then chốt là "the position did not change, the creative concept changed".
+r: Định nghĩa đủ 3 bước theo thứ tự
+r: Strategy = lợi ích "satisfies"
+r: Concept = "You're not you…"
+r: Execution có chi tiết quảng cáo và tone
+r: Giải thích vì sao big idea làm lợi ích cũ thú vị trở lại
+w: Gọi "Snickers satisfies" là big idea. Đó là lợi ích và positioning; big idea là "You're not you when you're hungry".
+
+? 2 | 15 | 12
+q: Snickers used one idea in more than 80 countries. Should a global brand standardize or adapt its advertising? Use the case.
+need: International advertising: standardization vs adaptation
+hint: "80 countries" cộng với "local languages and local famous people" là tín hiệu của standardization vs adaptation.
+m: The same big idea and the same line in every country => Standardization => Giữ chung một hình ảnh brand.
+m: Local languages and local famous people => Adaptation => Chỉnh cho hợp văn hóa từng nước.
+m: The idea is created once and used many times => Benefit: lower advertising cost => Chi phí thấp hơn, phối hợp toàn cầu dễ hơn.
+m: Betty White is famous in the US, not everywhere => Reason to adapt => Khán giả phải nhận ra người nổi tiếng thì mới buồn cười.
+x: Pull strategy; Trade discount
+c: Hunger feels the same in every country.
+c: So one big idea can be understood everywhere (standardization).
+c: Using one idea saves money and keeps one brand image.
+c: But humour and celebrities are different in each culture.
+c: So each country uses its own language and famous people (adaptation).
+c: The brand is global in its idea and local in its details.
+D: Global advertisers can standardize, which means using the same advertising everywhere, or adapt the advertising to each market. Standardization lowers cost and keeps one global image. Adaptation fits local culture and needs better.
+M: Snickers does both. The big idea and the line "You're not you when you're hungry" stay the same in more than 80 countries. The language and the famous people are local.
+E: The idea can be standardized because hunger is universal. A person in the United States and a person in Vietnam both feel bad when they are hungry. But the details cannot be the same. The Betty White ad is funny because American viewers know her. If viewers in another country do not know her, the joke is lost. Local stars solve this problem, while the shared idea still protects the brand image and saves money.
+C: So a global brand should not choose only one side. I think the best way is to standardize the strategy and the big idea, and to adapt the language, people and examples. This is often called "think globally, act locally".
+v: Với câu "Should… or…", đừng chọn cực đoan nếu case cho thấy brand làm cả hai. Hãy chỉ rõ phần nào giữ chung, phần nào chỉnh.
+r: Định nghĩa standardization và adaptation
+r: Nêu lợi ích của từng cách
+r: Chỉ ra phần giống nhau và phần khác nhau của Snickers
+r: Giải thích vì sao (hunger là universal, humour thì không)
+r: Kết luận rõ ràng
+w: Viết chung chung "nên think global, act local" mà không nói cái gì global, cái gì local trong case.
+
+? 3 | 14 | 14
+q: Show that the Snickers campaign is an integrated marketing communications campaign. How can Mars know if it worked?
+need: Integrated marketing communications (IMC); communication effects and sales effects
+hint: Câu này có hai vế: "integrated" (IMC) và "know if it worked" (evaluating advertising). Trả lời thiếu một vế là mất nửa câu.
+m: TV, print, packs, YouTube and Twitter all use the same idea => Integrated marketing communications => Nhiều kênh, một thông điệp nhất quán.
+m: "Hunger Bars" and the selfie contest let people join => Customer engagement => Người dùng tham gia, không chỉ xem.
+m: The best-liked ad of the 2010 Super Bowl => Communication effect => Đo mức nhớ, thích và thái độ.
+m: The world's best-selling candy, about $3.5 billion => Sales and profit effect => Đo doanh số, lợi nhuận.
+x: Affordable method; Line filling
+c: Customers meet the brand in many places: TV, phone, shop and social media.
+c: If each place tells a different story, people will be confused.
+c: So Snickers repeats one idea in all media (IMC).
+c: Each medium has its own job: TV gives reach, and packs and contests create engagement.
+c: Mars first checks if people like and remember the message (communication effects).
+c: Then it checks sales and market share before and after the campaign (sales effects).
+D: Integrated marketing communications means that a company carefully coordinates all its communication channels to give a clear, consistent and compelling message about the brand.
+M: Snickers does this well. TV ads, print ads, "Hunger Bars", YouTube videos, Twitter posts and a selfie contest all use the idea "You're not you when you're hungry". Each channel also has a different job. TV reached a very large audience, the pack spoke to people in the shop, and the contest made people join.
+E: Because the message is the same, each contact makes the next one stronger. A person who saw the TV ad understands the word "Cranky" on the pack at once. To know if the campaign worked, Mars should check two things. Communication effects show whether people know, like and remember the ad. For example, it was the best-liked ad of the 2010 Super Bowl. Sales effects show whether people buy more. Snickers became the world's best-selling candy.
+C: However, price, shops and competitors also change sales, so Mars should compare results before and after the campaign. Overall, the case shows both a strong message and a strong business result.
+v: Hai vế nên tách hai đoạn. Ý ghi điểm: sales effects khó đo hơn vì doanh số còn chịu ảnh hưởng của price, distribution, competition.
+r: Định nghĩa IMC
+r: Ít nhất 3 kênh dùng chung một thông điệp
+r: Nói mỗi kênh có vai trò riêng
+r: Phân biệt communication effects và sales effects
+r: Dùng đúng dữ kiện và nêu hạn chế khi đo sales
+w: Liệt kê kênh rồi kết luận là IMC. Dùng nhiều kênh chưa đủ, phải chứng minh chúng cùng nói một thông điệp.
+more: Which execution style does the Betty White ad use? | Fantasy pha humour (một người biến thành người khác). Đây không phải testimonial, vì Betty White không khen sản phẩm.
+
+== burgerking | promo | 14 | Burger King
+title: Burger King: crazy ideas, one promise
+from: Brand mở đầu slide Chapter 14
+src: Slide Chapter 14 và textbook Chapter 15 (phần public relations)
+src: Whopper Detour (Marketing Dive) | https://www.marketingdive.com/news/burger-king-whopper-detour-mobile-marketer-awards/566224/
+src: Khảo sát người xem Moldy Whopper (Marketing Dive) | https://www.marketingdive.com/news/burger-kings-moldy-whopper-ad-sparks-visceral-reactions-but-scores-on-su/572827/
+src: Moldy Whopper (Marketing Dive) | https://www.marketingdive.com/news/burger-king-promotes-moldy-whopper-as-part-of-real-food-push/572545/
+text:
+Burger King is famous for wild marketing ideas. Some people think the campaigns are risky or have no connection. But they all come back to one promise that the company has kept for many years: Burger King is the "Home of the Whopper", a flame-grilled, 100% beef burger.
+
+In 2015 Burger King invited its big rival, McDonald's, to make one burger together, the "McWhopper", for Peace Day. It used newspaper ads and online content, and the money would go to a peace organisation. McDonald's said no, but the idea gave Burger King a lot of good news stories.
+
+In December 2018 the company ran "Whopper Detour" in the United States. Customers could order a Whopper for one cent in the Burger King app, but only when they were within 600 feet (about 180 metres) of a McDonald's restaurant. Then the app showed them the way to the nearest Burger King. The goal was to promote the new order-ahead service in the app. People downloaded the app about 1.5 million times, and for several days it was the top app in the App Store.
+
+In February 2020 Burger King showed the "Moldy Whopper". Photos and a video followed one burger for 34 days while it became old and covered with mould. The line was "The beauty of no artificial preservatives". A research company tested the ad. People who watched it to the end paid 10% more attention than to a normal fast-food ad, and viewers said that the message about preservatives was the best thing in it. But 26% of viewers did not want to buy from Burger King after they saw it.
+
+? 1 | 14 | 12
+q: Some people say that Burger King's campaigns have no connection. Do you agree? Use integrated marketing communications (IMC).
+need: Integrated marketing communications (IMC)
+hint: Câu hỏi về "connection" giữa nhiều chiến dịch là hỏi về tính nhất quán, tức IMC. Chốt ý bằng positioning "Home of the Whopper".
+m: "Home of the Whopper", flame-grilled, 100% beef => One consistent position => Điểm chung mà mọi chiến dịch quay về.
+m: News ads, app, video and social media are used in different campaigns => Many communication channels => Nhiều kênh khác nhau.
+m: McWhopper, Whopper Detour and Moldy Whopper all put the Whopper in the centre => Consistent message => Nhân vật chính luôn là Whopper.
+m: The funny, brave style appears each time => Consistent brand personality => Giọng điệu giống nhau.
+x: Product line filling; Percentage-of-sales method
+c: At first look, a peace offer, a one-cent app deal and a mouldy burger seem very different.
+c: IMC does not ask for the same ad. It asks for a clear and consistent message.
+c: In each campaign, the main character is the Whopper.
+c: Each campaign also has the same brave and funny voice.
+c: So customers receive the same idea: Burger King is the Home of the Whopper.
+c: The campaigns look different, but they are integrated.
+D: Integrated marketing communications means that a company coordinates all its channels to give a clear, consistent and compelling message about the company and its brands. It does not mean that every campaign must look the same.
+M: I do not agree with this opinion. The McWhopper, Whopper Detour and Moldy Whopper used different tools: newspaper ads, an app offer, photos and videos. But the Whopper is always in the centre. The voice is also the same: brave, funny and a little rude to McDonald's.
+E: This matters because people hear many messages every day. If each campaign told a different story, customers would only remember the joke. Here the jokes are new, so people pay attention, but the promise is old, so the brand becomes clearer each time. McWhopper says the Whopper is special enough to bring peace. Whopper Detour says it is worth a trip away from McDonald's. Moldy Whopper says it is real food.
+C: Therefore, the campaigns are connected by one position, "Home of the Whopper". There is still a risk: if an idea is too strange, people may remember the shock and forget the message.
+v: Với câu "Do you agree?", câu đầu của phần map phải nói rõ agree hay disagree. Câu hay nhất: IMC là nhất quán về thông điệp, không phải giống nhau về hình thức.
+r: Định nghĩa IMC
+r: Nói rõ đồng ý hay không
+r: Ít nhất 2 chiến dịch làm bằng chứng
+r: Chỉ ra điểm chung: Whopper, giọng điệu
+r: Nêu rủi ro hoặc điều kiện
+w: Kể lại từng chiến dịch mà không chỉ ra điểm chung. Đề hỏi về sự kết nối.
+
+? 2 | 14 | 14
+q: Use the AIDA model to analyse "Whopper Detour". Which promotion tools did Burger King use?
+need: AIDA (attention, interest, desire, action); promotion mix tools
+hint: Đề nêu thẳng AIDA. Nhớ thêm vế hai: gọi đúng tên tool, ở đây mạnh nhất là sales promotion cộng với digital marketing.
+m: "Order a Whopper at McDonald's" is a strange and funny message => Attention => Khiến người ta dừng lại.
+m: People want to know how the app finds a McDonald's nearby => Interest => Giữ sự tò mò.
+m: A Whopper for only one cent => Desire => Lý do để muốn ngay.
+m: Download the app, order and drive to the nearest Burger King => Action => Hành động cụ thể, đo được.
+m: One-cent offer for a short time => Sales promotion => Khuyến khích ngắn hạn để mua ngay.
+x: Personal selling; Moral appeal
+c: The idea sounds crazy: go near McDonald's to buy a Whopper (attention).
+c: People read more to understand how it works (interest).
+c: The one-cent price makes them want it now (desire).
+c: To get it, they must download the app and order (action).
+c: The app then guides them to a Burger King restaurant.
+c: Burger King gets what it wanted: many people now have the order-ahead app.
+D: AIDA describes four things that a good message should do: get Attention, hold Interest, create Desire and obtain Action.
+M: Whopper Detour follows this path. It gets attention because asking people to go near McDonald's to buy a Whopper is surprising. It holds interest because people want to know how the app works. The one-cent price creates desire. Finally, the action is very clear: download the app, order, and drive to the nearest Burger King.
+E: The main tools are sales promotion and digital marketing. The one-cent Whopper is a short-term incentive, so people want to act now. The app is digital, so the company can reach each person at the right place and the right time. The news and social media also gave free attention, which is public relations. These tools support each other: PR spreads the story, the price gives a reason to act, and the app makes the action easy.
+C: The campaign matched its goal, because the app was downloaded about 1.5 million times. However, a one-cent price cannot continue for long. Burger King needs normal offers and good service to keep these users after the campaign.
+v: Trong mỗi bước AIDA hãy viết một dữ kiện và một lý do. Cuối bài nên so kết quả với mục tiêu ban đầu (app order-ahead), đó là logical thinking.
+r: Nêu đủ 4 bước AIDA đúng thứ tự
+r: Mỗi bước có dữ kiện của chiến dịch
+r: Gọi tên đúng sales promotion và digital/direct
+r: So kết quả với mục tiêu là promote app
+r: Nêu hạn chế hoặc bước tiếp theo
+w: Gọi ưu đãi một cent là advertising. Ưu đãi ngắn hạn để thúc mua là sales promotion; quảng cáo chỉ là cách báo tin về ưu đãi đó.
+
+? 3 | 15 | 12
+q: Evaluate the "Moldy Whopper" ad. Use the three characteristics of a good advertising appeal.
+need: Advertising appeals: meaningful, believable, distinctive
+hint: "Three characteristics of advertising appeals" trong slide Chapter 15: meaningful, believable, distinctive. Dùng chúng như ba tiêu chí chấm điểm.
+m: No artificial preservatives: many people want real food => Meaningful => Nói tới lợi ích khách quan tâm.
+m: A video that follows one burger for 34 days => Believable => Cho thấy bằng chứng, không chỉ nói.
+m: Other brands always show perfect burgers => Distinctive => Khác hẳn quảng cáo đồ ăn thường thấy.
+m: 26% of viewers did not want to buy after the ad => Risk of a negative emotional appeal => Cảm xúc tiêu cực có thể gắn vào brand.
+x: Objective-and-task method; Vertical conflict
+c: Many customers worry about artificial things in fast food.
+c: Burger King wants to say that the Whopper has no artificial preservatives.
+c: A normal ad with a beautiful burger looks like every other ad, and people may not trust it.
+c: So the brand shows the burger becoming old, because real food becomes old.
+c: This is surprising and easy to remember, and it proves the message.
+c: But the ugly picture can also make some people not want to eat.
+D: A good advertising appeal has three characteristics. It is meaningful (it shows a benefit that customers care about), believable (customers trust it) and distinctive (it is different from competitors).
+M: The Moldy Whopper is meaningful, because many people want food without artificial preservatives. It is believable, because the video shows one real burger for 34 days. It is very distinctive, because other food ads always show fresh and perfect burgers. In the test, people paid 10% more attention than to a normal fast-food ad.
+E: The ad uses a weak point to prove a strong point. Mould looks bad, but it shows that the burger is real food. This makes people stop, think and talk about it, so the brand also gets free media attention. The problem is the feeling. Food advertising normally makes people hungry, but this picture did the opposite for some people. In the test, 26% of viewers did not want to buy from Burger King after the ad.
+C: Overall, I think it is a strong ad for changing what people think about the quality of the food, but not for selling more burgers today. Burger King should use it together with ads that show the fresh, flame-grilled Whopper.
+v: Dùng đúng ba tiêu chí như ba đề mục nhỏ, rồi thêm một đoạn "nhưng". Kết luận nên nói quảng cáo này hợp với mục tiêu nào.
+r: Nêu 3 tiêu chí và ý nghĩa
+r: Mỗi tiêu chí có dữ kiện
+r: Giải thích logic "điểm xấu chứng minh điểm tốt"
+r: Nêu rủi ro của cảm xúc tiêu cực, có số liệu 26%
+r: Kết luận có điều kiện hoặc đề xuất
+w: Chỉ viết cảm nhận cá nhân "em thấy ghê". Evaluate phải dựa vào tiêu chí lý thuyết.
+more: Why was the McWhopper idea good PR even though McDonald's said no? | Tin thú vị, chi phí thấp, báo chí và mạng xã hội lan truyền; Burger King trông thân thiện, hài hước. Lời từ chối còn tạo thêm tin.
+
+== volvo | promo | 14 | Volvo Trucks
+title: Volvo Trucks: "Live Tests"
+from: Company Case của textbook, Chapter 14
+src: Textbook Chapter 14, Company Case "Volvo Trucks"
+text:
+Volvo Trucks sells large trucks to transport companies. It is a business-to-business (B2B) company. Some years ago it prepared its first big launch in 20 years: five new truck models in one year. In the past it used trade magazines, PR and direct mail. This time it wanted people all over the world to talk about its trucks, but TV advertising was too expensive.
+
+Its agency found two important facts. First, truck drivers love their trucks in an emotional way, like other people love their cars. Second, many people influence a company's decision to buy a truck: drivers, bosses, colleagues, friends, family and even customers.
+
+The result was "Live Tests", a series of short films on YouTube. Each film showed one feature in an exciting way. In "The Ballerina", a woman walked on a wire between two moving trucks to show precise steering. In "The Technician", a truck drove over an engineer who was in the sand up to his neck, to show the height of the truck. In "Epic Split", the action star Jean-Claude Van Damme did a full split between two trucks that were moving backwards. This showed Volvo Dynamic Steering. Ads in trucking magazines and interviews with Volvo engineers supported the films.
+
+"Epic Split" had 60 million views in one month. The whole campaign had more than 100 million views, 8 million shares and 20,000 news stories. In a survey of 2,200 truck owners, half of those who saw the films were more likely to choose Volvo next time, and one third had contacted a dealer or visited the website. In the month of "Epic Split", Volvo delivered 31% more trucks to dealers than in the same month one year before.
+
+? 1 | 14 | 14
+q: Analyse "Live Tests" with the steps in developing effective marketing communication.
+need: Steps in developing effective communication (audience, objectives, message, channels, source, feedback)
+hint: Cụm "steps in developing effective marketing communication" là 6 bước theo thứ tự. Viết theo thứ tự đó là đã có linear thinking.
+m: Truck buyers and also drivers, bosses, friends and family => Target audience => Agency phát hiện nhiều người ảnh hưởng quyết định mua.
+m: Make people everywhere talk about five new trucks => Communication objective => Bắt đầu từ awareness, rồi liking và preference.
+m: Each film shows one feature with a dangerous, exciting test => Message design => Nội dung rational, cách kể emotional.
+m: YouTube films, trucking magazines and interviews => Communication channels => Kết hợp kênh đại chúng và kênh chuyên ngành.
+m: Volvo engineers and Van Damme => Message source => Người nói đáng tin hoặc gây chú ý.
+m: Views, shares and a survey of 2,200 truck owners => Feedback => Đo người xem nghĩ gì, làm gì.
+x: Markup pricing; Line extension
+c: Volvo learns that many people influence a truck purchase (target audience).
+c: So it wants everyone, not only buyers, to know and like the new trucks (objective).
+c: It shows each feature with an exciting test (message).
+c: It puts the films on YouTube and uses trade magazines for experts (channels).
+c: Engineers and a famous action star present the trucks (source).
+c: It checks views, shares and a survey of truck owners (feedback).
+D: A company develops effective communication in six steps: identify the target audience, set the objectives, design the message, choose the channels, select the message source and collect feedback.
+M: Volvo Trucks followed all six. The audience was not only truck buyers but also drivers, bosses, friends and family, because they all influence the decision. The objective was to make people talk about five new models, so it started with awareness and then liking. Each message showed one feature, such as steering, in an exciting test. The channels were YouTube films, trucking magazines and interviews. The sources were engineers and a famous action star. Feedback came from views, shares and a survey of 2,200 truck owners.
+E: The first step decided the others. Because many people influence the purchase, a message only for managers was not enough. Therefore Volvo needed films that ordinary people also enjoy, and YouTube was the right place for them. At the same time, experts needed facts, so trade magazines and engineers gave more information.
+C: The campaign worked because each step fits the step before it. The survey supports this: half of the truck owners who saw the films were more likely to choose Volvo next time.
+v: Câu nối quan trọng: "The first step decided the others." Người chấm muốn thấy các bước phụ thuộc nhau chứ không phải sáu gạch đầu dòng rời.
+r: Đủ 6 bước, đúng thứ tự
+r: Mỗi bước có dữ kiện
+r: Nêu insight về nhiều người ảnh hưởng
+r: Giải thích vì sao bước sau dựa vào bước trước
+r: Dùng số liệu feedback để kết luận
+w: Viết target audience là "people who buy trucks" và bỏ mất insight về người ảnh hưởng.
+
+? 2 | 14 | 12
+q: Volvo had no money for TV. Explain how it used paid, owned, earned and shared media instead.
+need: Content marketing: paid, owned, earned, shared (POES); nature of promotion tools in B2B
+hint: "No money for TV" cộng với YouTube, báo chí, chia sẻ là tín hiệu của POES.
+m: Ads in trucking magazines => Paid media => Trả tiền mua chỗ quảng cáo.
+m: Volvo Trucks' YouTube channel, website and Facebook page => Owned media => Kênh của chính công ty.
+m: 20,000 news stories => Earned media => Báo chí tự đưa tin.
+m: 8 million shares => Shared media => Người xem chia sẻ cho nhau.
+x: Push strategy; Trade promotion
+c: TV is too expensive, so Volvo needs content that travels without much money.
+c: It makes exciting films and puts them on its own YouTube channel (owned).
+c: Small paid ads in trucking magazines tell experts about the films (paid).
+c: Viewers are surprised and share the films (shared).
+c: News media write about them because they are interesting (earned).
+c: The films reach over 100 million views at a much lower media cost.
+D: Today marketers act as content managers. They create brand content and spread it through a mix of paid, owned, earned and shared media (POES).
+M: Volvo used all four. Ads in trucking magazines were paid media. Its YouTube channel, website and Facebook page were owned media. Viewers shared the films 8 million times, which is shared media. The press wrote about 20,000 stories, which is earned media.
+E: The key was the quality of the content. Normal truck ads are only interesting for truck buyers, so nobody shares them. A star doing a split between two moving trucks is interesting for everyone, so viewers shared it and journalists wrote about it. In this way, a small paid budget created a very large audience. The message was still about the product, because each stunt proved one feature, for example precise steering.
+C: Therefore, a company without a TV budget can still reach many people if its content is worth sharing. The weakness is control: nobody can be sure that a film will go viral. So Volvo was right to keep trade magazines for its real buyers.
+v: Nên nói được vì sao earned và shared xảy ra: nội dung đủ hay. Câu về hạn chế (không kiểm soát được viral) làm bài sâu hơn.
+r: Giải thích POES
+r: Mỗi loại media có dữ kiện đúng
+r: Nêu vì sao nội dung được chia sẻ
+r: Nối stunt với tính năng sản phẩm
+r: Nêu hạn chế hoặc lý do giữ trade press
+w: Xếp video YouTube vào paid media. Volvo đăng trên kênh của mình nên đó là owned; chỉ là paid nếu trả tiền để chạy quảng cáo.
+
+? 3 | 15 | 12
+q: Most people who watched "Epic Split" will never buy a truck. Was the campaign still a good investment? Use communication effects and sales effects.
+need: Evaluating advertising effectiveness: communication effects, sales and profit effects; return on advertising investment
+hint: Đề hỏi "a good investment?" nghĩa là hỏi cách đánh giá quảng cáo và ROI.
+m: 100 million views and 8 million shares => Communication effect: awareness => Cho thấy nhiều người biết, chưa nói họ sẽ mua.
+m: Half of truck owners who saw it were more likely to choose Volvo => Communication effect: preference => Đúng nhóm khách mục tiêu, giá trị hơn lượt xem.
+m: One third contacted a dealer or visited the website => Action by real buyers => Bước gần với việc mua.
+m: 31% more trucks delivered than the same month one year before => Sales effect => Kết quả kinh doanh, nhưng có thể do nhiều nguyên nhân.
+x: Competitive-parity method; Product publicity
+c: Views show that people know the brand, but most viewers are not buyers.
+c: So we must look at the real target group: truck owners.
+c: In the survey, half of them were more likely to choose Volvo.
+c: One third took a real step, such as contacting a dealer.
+c: Truck deliveries also went up by 31%.
+c: The low media cost and these results show that the investment was good.
+D: Companies evaluate advertising in two ways. Communication effects show if the ad changes what people know, feel and prefer. Sales and profit effects show if the ad brings more sales and profit compared with its cost.
+M: "Epic Split" had 60 million views in a month, and the campaign had more than 100 million views. But the better evidence comes from truck owners. Half of those who saw the films were more likely to choose Volvo, and one third contacted a dealer or visited the website. In the same month, Volvo delivered 31% more trucks than one year before.
+E: The large audience was not useless. Friends, family and drivers influence the decision, so their opinion also helps. But views alone do not pay the bills. The survey matters more because it measures people who can really buy. The sales number is good, but we must be careful. Five new models, prices and the economy can also increase sales, so we cannot say that the film caused all of the 31%.
+C: I think the campaign was a good investment, because it reached the right people at a low media cost and moved them closer to buying. To be more certain, Volvo should compare areas or periods with and without the campaign.
+v: Điểm cộng lớn là nhận ra "correlation is not proof": doanh số tăng chưa chắc do quảng cáo. Nói được điều này là thể hiện logical thinking.
+r: Phân biệt 2 loại effects
+r: Dùng số liệu của đúng nhóm khách mục tiêu
+r: Giải thích giá trị của người không mua
+r: Nêu cẩn trọng khi kết luận về sales
+r: Có phán quyết rõ
+w: Lấy 100 million views làm bằng chứng duy nhất cho thành công.
+more: Which message appeals did Volvo use? | Rational (steering, ground clearance) được kể bằng emotional (hồi hộp, thán phục).
+
+== geico | promo | 15 | GEICO
+title: GEICO: one line, many funny characters
+from: Brand mở đầu Chapter 15 trong textbook
+src: Textbook Chapter 15, câu chuyện mở đầu về GEICO
+text:
+GEICO is a car insurance company in the United States. It started in 1936 and sold insurance only to government workers and military officers with very good driving records. It had no agents. It sold directly to customers, so its costs and prices were lower. For almost 60 years it used only direct mail and telephone.
+
+In 1994 GEICO wanted to grow. It started its first national TV, radio and print ads with a small budget of $10 million. In 1996 the investor Warren Buffett bought the company and asked the marketing team to speed up. In ten years the advertising budget grew to more than $500 million a year. Today it is more than $1.1 billion, nearly two times more than any other insurance company.
+
+Each GEICO ad gives the same promise: "15 minutes could save you 15 percent or more on car insurance." But the company tells it in many funny ways. Its competitors used serious lines, for example "You're in good hands with Allstate". GEICO chose humour. In 1999 a small green gecko appeared, because people often said the name GEICO wrongly, like "gecko". The gecko was planned for only one ad, but people loved it. Later the brand added cavemen, a talking pig, a happy camel and "Unskippable" online videos.
+
+Now more than 90% of people who look for insurance know GEICO. The company is number two in the US car insurance market.
+
+? 1 | 15 | 12
+q: How did GEICO's advertising objectives change over time? Use informative, persuasive and reminder advertising.
+need: Advertising objectives (informative, persuasive, reminder)
+hint: "Over time" cộng với "objectives" nghĩa là xếp ba loại inform, persuade, remind theo thời gian và lý do.
+m: 1994: most drivers do not know GEICO or how direct insurance works => Informative advertising => Giới thiệu, giải thích cách mua và giá.
+m: "15 minutes could save you 15 percent or more" makes people leave their old company => Persuasive advertising => Tạo preference, khuyến khích đổi sang GEICO.
+m: More than 90% of insurance shoppers now know GEICO, and new funny ads still appear => Reminder advertising => Giữ brand trong đầu khách.
+m: Insurance is a mature, very competitive market => Reason for persuasive and reminder ads => Giai đoạn sản phẩm quyết định mục tiêu.
+x: Trade promotion; Exclusive territories
+c: In 1994 few people know GEICO.
+c: So the first ads explain who GEICO is and how people can save money (informative).
+c: When people know the brand, they still have insurance with another company.
+c: So the ads give a clear reason to change: save 15 percent (persuasive).
+c: Now almost everyone knows GEICO, but people change insurance only sometimes.
+c: So new funny ads keep the name in their mind until that day comes (reminder).
+D: Advertising can have three main objectives: to inform, to persuade or to remind. The right objective depends on what customers already know and on the stage of the market.
+M: In 1994 GEICO was not well known, so its first national ads were informative. They explained that people could buy insurance directly and save money. After that, the brand had to be persuasive. The line "15 minutes could save you 15 percent or more" gives drivers a reason to leave their old company. Today more than 90% of people who look for insurance know GEICO, so many ads also work as reminders.
+E: The change is logical. People cannot choose a brand that they do not know, so information comes first. When they know it, they need a reason to change, so persuasion is next. But people do not buy car insurance every day. If GEICO stops talking, they may forget it at the moment they need to choose. This is why it continues to show new, funny ads.
+C: In short, GEICO moved from informing to persuading and reminding. In fact, the famous line does two jobs at the same time: it persuades people to save money and reminds them of the brand.
+v: Thứ tự inform, persuade, remind đi theo mức hiểu biết của khách. Thêm ý "one ad can do more than one job" cho thấy bạn không học vẹt.
+r: Nêu 3 loại objective
+r: Mỗi loại gắn đúng giai đoạn và dữ kiện
+r: Giải thích vì sao thứ tự như vậy
+r: Nêu đặc điểm ngành (mua không thường xuyên, cạnh tranh)
+r: Kết luận ngắn
+w: Nói GEICO chỉ dùng reminder vì đã nổi tiếng. Câu "save you 15 percent" vẫn là persuasive.
+
+? 2 | 15 | 12
+q: GEICO uses many different characters but only one line. Why is this a good message strategy?
+need: Creative concept; message execution (styles, tone); breaking through the clutter
+hint: Hai mặt đối lập: nhiều nhân vật (execution) và một câu duy nhất (message strategy). Hãy tách bạch hai tầng này.
+m: "15 minutes could save you 15 percent or more" in every ad => Message strategy => Một lợi ích rõ ràng: nhanh và tiết kiệm.
+m: Gecko, cavemen, talking pig, happy camel => Message execution => Nhiều cách kể cho cùng một lời hứa.
+m: Competitors used serious lines, but GEICO chose humour => Distinctive tone => Nổi bật giữa đám đông quảng cáo giống nhau.
+m: A small green gecko speaks for the brand => Personality symbol => Nhân vật đại diện cho sản phẩm.
+m: The name sounds like "gecko" => Helps people remember the brand name => Giải quyết vấn đề khó đọc tên.
+x: Reseller support; Break-even volume
+c: Car insurance is a boring product, and people see many ads for it.
+c: So GEICO needs to be different to get attention, and it chooses humour.
+c: But one joke becomes old after people see it many times.
+c: So the company often creates new characters (message execution).
+c: At the end of each ad, the same line appears (message strategy).
+c: People enjoy something new but always remember the same benefit.
+D: The message strategy is the main benefit that the brand wants to tell customers. The message execution is the style, tone, words and format that bring this message to life.
+M: GEICO's message strategy never changes: "15 minutes could save you 15 percent or more on car insurance." The execution changes often: a gecko, cavemen, a talking pig, a camel and "Unskippable" videos. The tone is always humorous, while competitors use a serious tone.
+E: This works for three reasons. First, people see too many ads every day, and insurance is not an exciting topic. Humour helps GEICO break through this clutter. Second, one funny ad becomes boring after some time, so new characters keep the campaign fresh. Third, because the same line closes every ad, people do not get lost. They learn one simple benefit: fast and cheaper. The gecko also helps, because it sounds like the name GEICO and becomes a symbol of the brand.
+C: Therefore, GEICO is consistent in what it says and flexible in how it says it. The only danger is that people remember the joke but not the brand, so the line and the logo must always be clear.
+v: Câu kết luận mẫu rất đáng nhớ: "consistent in what it says, flexible in how it says it". Dùng được cho nhiều brand khác.
+r: Phân biệt strategy và execution
+r: Dùng ít nhất 2 nhân vật làm ví dụ
+r: Giải thích vai trò của humour trong clutter
+r: Giải thích vì sao cần đổi mới liên tục
+r: Nêu vai trò của câu chốt không đổi
+w: Khen "quảng cáo hài nên hay". Cần nói humour giải quyết vấn đề gì (clutter, sản phẩm nhàm chán).
+
+? 3 | 15 | 14
+q: GEICO spends more than $1.1 billion a year on advertising. Which factors can explain this large budget? Is there any risk?
+need: Factors in setting the advertising budget (product life cycle stage, market share, competition and clutter, product differentiation); budget methods
+hint: Đề hỏi "factors" của advertising budget, khác với "methods". Factors: PLC stage, market share, competition/clutter, differentiation.
+m: GEICO wanted to take customers from bigger companies => Market share goal => Giành thị phần cần chi nhiều hơn giữ thị phần.
+m: Many insurance companies advertise all the time => Competition and clutter => Phải chi nhiều để được nghe thấy.
+m: Car insurance looks the same from one company to another => Low product differentiation => Cần quảng cáo để tạo khác biệt.
+m: No agents, so ads must bring customers to the phone or website => Direct business model => Quảng cáo làm thay việc của agents.
+x: Inseparability; Selective distribution
+c: GEICO has no agents to find customers.
+c: So advertising must bring people to its phone line and website.
+c: Insurance products look similar, and many competitors also advertise.
+c: So GEICO must speak louder and in a special way to be noticed.
+c: The brand also wants to win market share, and this needs more money than keeping it.
+c: The budget is high, but it is reasonable if new customers bring more profit than the cost.
+D: The advertising budget depends on several factors, such as the stage in the product life cycle, the market share, the competition and clutter, and how different the product is.
+M: Most of these factors push GEICO's budget up. It started as a small brand and wanted to take market share from big companies. The market has many advertisers, for example Allstate and State Farm. Car insurance also looks similar from one company to another. In addition, GEICO has no agents, so advertising must do the work of finding customers.
+E: Building market share costs more than keeping it, because people must be moved away from their old company. When there is a lot of clutter, a small budget is not heard. When products look the same, advertising has to create the difference, and GEICO does this with humour and a clear saving. The results support the spending: awareness is over 90%, and the brand is number two in the market.
+C: The risk is waste. A larger budget does not always bring more sales, and people can get tired of too many ads. So GEICO should not spend only to beat competitors. It should set clear objectives and check if each part of the budget brings new customers.
+v: Nhớ tách factors (yếu tố làm ngân sách cao hay thấp) với methods (cách tính ngân sách). Câu cuối khéo léo gợi objective-and-task method.
+r: Nêu ít nhất 3 factors
+r: Mỗi factor gắn dữ kiện của GEICO
+r: Giải thích chiều tác động (vì sao làm budget tăng)
+r: Dùng kết quả để đánh giá
+r: Nêu rủi ro và đề xuất
+w: Trả lời bằng 4 budget methods (affordable, percentage-of-sales…) trong khi đề hỏi factors.
+more: Which media and execution styles did GEICO use? | TV, radio, print, online video; personality symbol (gecko), fantasy, humour.
+
+== cvs | promo | 15 | CVS Health
+title: CVS Quits: a shop stops selling cigarettes
+from: Ví dụ về public relations trong textbook, Chapter 15
+src: Textbook Chapter 15, phần public relations tools
+text:
+CVS Health is a large chain of pharmacies (drugstores) in the United States. A few years ago it decided to stop selling cigarettes and all tobacco products in its stores. This decision meant losing $2 billion in sales. CVS said that it was the right thing to do for its customers and for the company, and that it matched its purpose: "helping people on their path to better health".
+
+CVS planned a public relations campaign called "CVS Quits for Good". It bought full-page ads in big newspapers such as The New York Times. It sent out news releases with videos from its leaders. It made a small website, cvsquits.com, and used the hashtag #cvsquits. On the day when the stores stopped selling tobacco, the CEO rang the bell at the New York Stock Exchange, and the company put out a 50-foot cigarette at an event in New York. At the same time, CVS started a national programme to help smokers stop smoking.
+
+The story was mentioned 2,557 times on TV and radio, and it became a top topic on Facebook and Twitter with 200,000 mentions. The company's stock price went up 9.2% in three weeks. In a survey, one in four people who did not shop at CVS said they would move their prescriptions to CVS. The magazine PR Week named it the campaign of the year.
+
+? 1 | 15 | 12
+q: Which public relations tools did CVS use? Explain how they worked together.
+need: Major public relations tools (news, special events, written and audiovisual materials, corporate identity, public service activities, online and social media)
+hint: Đề hỏi "PR tools", không phải "PR functions". Tools là phương tiện cụ thể: news, events, written materials, audiovisual, public service, website.
+m: News releases with videos from company leaders => News and audiovisual materials => Cung cấp tin và hình để báo chí dùng.
+m: The stock exchange bell and the 50-foot cigarette => Special events => Tạo hình ảnh để TV và mạng xã hội đưa.
+m: cvsquits.com and #cvsquits => Online and social media => Nơi giải thích đầy đủ và để mọi người chia sẻ.
+m: A national programme to help smokers stop => Public service activities => Việc làm thật cho cộng đồng.
+x: Full-line forcing; Coupon
+c: CVS makes a brave decision that is interesting for the news.
+c: It prepares news releases and videos, so journalists have a clear story.
+c: It makes events with strong pictures, so TV and social media want to show them.
+c: The website and the hashtag help people read more and share.
+c: The stop-smoking programme proves that CVS really cares about health.
+c: All tools repeat one message: helping people on their path to better health.
+D: Public relations uses many tools, such as news, special events, written and audiovisual materials, public service activities, and websites and social media.
+M: CVS used most of them. It sent news releases with videos from its leaders. It created special events: the CEO rang the stock exchange bell, and the company put out a 50-foot cigarette in New York. It made the website cvsquits.com and the hashtag #cvsquits. It also started a national programme to help smokers, which is a public service activity. Newspaper ads supported the campaign.
+E: The tools worked together because each one had a different job. The news releases gave facts to journalists. The events gave strong pictures, so TV and social media wanted to show the story. The website and hashtag let people read more and share. Most important, the stop-smoking programme showed real action. Without it, people could say that CVS only wanted free publicity.
+C: Because all tools repeated one message, "helping people on their path to better health", the story was clear and believable. This is why it received 2,557 TV and radio mentions and became a top topic online.
+v: Cấu trúc tốt: gọi tên tool, rồi nói nhiệm vụ riêng của nó trong chiến dịch. Chữ "together" buộc bạn nói về sự phối hợp.
+r: Gọi đúng tên ít nhất 4 PR tools
+r: Mỗi tool có dữ kiện
+r: Nói nhiệm vụ riêng của từng tool
+r: Giải thích vì sao chúng phối hợp tốt
+r: Nêu thông điệp chung
+w: Trả lời bằng PR functions (press relations, lobbying…). Functions là nhiệm vụ của bộ phận PR, tools là phương tiện họ dùng.
+
+? 2 | 15 | 12
+q: Why was public relations a better choice than only advertising for this news?
+need: Role and impact of PR; nature of promotion tools (advertising vs PR)
+hint: So sánh hai tools. Dùng các tiêu chí: believable, cost, control, reach.
+m: TV news and social media tell the story => High believability => Tin do người khác kể đáng tin hơn quảng cáo.
+m: 2,557 mentions and 200,000 social mentions were not bought => Low cost for strong impact => Không trả tiền cho thời lượng đưa tin.
+m: The decision is surprising: a shop gives up $2 billion => News value => Có giá trị tin tức nên báo chí muốn đưa.
+m: Full-page newspaper ads explain the reason in the company's own words => Control of the message in advertising => Lý do vẫn cần advertising.
+x: Push money; Percentage-of-sales method
+c: CVS wants people to believe that it cares about health.
+c: If only an ad says so, people may think it is just selling.
+c: But giving up $2 billion is real news, so journalists want to write about it.
+c: News from other people is more believable than an ad.
+c: The company pays for the events and the staff, but not for the news time.
+c: Newspaper ads still help, because CVS can control every word in them.
+D: Advertising is paid and controlled by the company. Public relations builds a good image by getting favourable attention from the media and the public. It is often more believable and costs much less.
+M: The CVS decision was real news: a shop gave up $2 billion to protect people's health. TV and radio mentioned the story 2,557 times, and there were 200,000 mentions on social media. CVS did not pay for this space.
+E: PR was better for two reasons. First, the message was about trust. If an ad says "we care about your health", people can think it is only for selling. When journalists and ordinary people tell the same story, it is more believable. Second, the cost was low compared with the impact, because the media wanted to report a surprising decision. However, PR cannot be controlled. Journalists can add negative comments, for example that CVS sold cigarettes for many years.
+C: So PR should lead this campaign, and advertising should support it. CVS did exactly this: the newspaper ads explained the decision in its own words, and PR spread the story. This is a good example of integrated marketing communications.
+v: Nhớ nêu cả mặt yếu của PR (không kiểm soát được) để bài cân bằng, rồi kết luận hai tool bổ sung nhau.
+r: Nêu khác biệt giữa advertising và PR
+r: Lý do believable có dữ kiện
+r: Lý do cost/impact có dữ kiện
+r: Nêu hạn chế của PR
+r: Kết luận phối hợp hai tools
+w: Nói PR "miễn phí hoàn toàn". Công ty vẫn trả tiền cho nhân sự, sự kiện, tài liệu; chỉ không trả tiền cho chỗ đưa tin.
+
+? 3 | 8 | 14
+q: CVS lost $2 billion in sales. How can this decision still make the brand stronger? Use brand positioning and one idea about responsible marketing.
+need: Brand positioning on beliefs and values; consistency between product mix and brand promise; socially responsible communication
+hint: Đề nối quyết định về sản phẩm (ngừng bán thuốc lá) với brand. Dùng positioning: attributes, benefits, beliefs and values.
+m: "Helping people on their path to better health" => Beliefs and values => Mức positioning mạnh nhất.
+m: A pharmacy that sells cigarettes breaks its own promise => Product mix does not match the position => Sản phẩm mâu thuẫn với lời hứa.
+m: CVS stops selling tobacco and helps smokers stop => Proof by action => Hành động chứng minh cho giá trị.
+m: One in four people who did not shop there would move their prescriptions => New customers => Lợi ích dài hạn bù lại phần mất.
+x: Cannibalization; Comparative advertising
+c: CVS says that it helps people to be healthier (beliefs and values).
+c: But it also sells cigarettes, so the promise and the product do not match.
+c: It removes tobacco, even though it loses $2 billion.
+c: The large sacrifice shows that the promise is real.
+c: People trust the brand more, and some new customers want to move to CVS.
+c: In the long term, stronger trust can bring more value than tobacco sales.
+D: A brand can be positioned on attributes, benefits, or beliefs and values. The strongest brands stand for a belief that customers share.
+M: CVS positions itself on a belief: "helping people on their path to better health". Before the decision, there was a problem. The same shop sold medicine and cigarettes, so its products did not match its promise. By removing tobacco and helping smokers stop, CVS made its words and actions the same.
+E: The decision is stronger because it was expensive. Anyone can say "we care about health", but few companies give up $2 billion to prove it. This makes the promise believable, and trust is very important for a pharmacy, because people buy medicine there. The case shows early signs of success: one in four people who did not shop at CVS said they would move their prescriptions, and the stock price went up 9.2% in three weeks. Of course, a survey answer is not the same as a real purchase, so CVS still had to follow the results.
+C: Therefore, the company lost short-term sales but built a clearer and more trusted brand. This is also responsible marketing, because it put customers' health before quick money.
+v: Câu này buộc bạn nối Product với Promotion: sản phẩm bán ra phải khớp với thông điệp. Câu "a survey answer is not the same as a real purchase" thể hiện tư duy logic.
+r: Nêu 3 mức positioning, chọn beliefs and values
+r: Chỉ ra mâu thuẫn trước khi ngừng bán
+r: Giải thích vì sao sự hy sinh làm lời hứa đáng tin
+r: Dùng ít nhất 2 kết quả trong case
+r: So sánh ngắn hạn với dài hạn
+w: Chỉ viết "CVS làm điều tốt nên được yêu mến". Cần nối hành động với positioning và với khách mới.
+more: Which PR functions can you see? | Press relations (news releases), public affairs (chương trình cai thuốc), investor relations (sự kiện ở sàn chứng khoán).

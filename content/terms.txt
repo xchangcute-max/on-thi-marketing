@@ -1,0 +1,160 @@
+8A | Product | Anything offered to a market that can satisfy a need or want. | Gồm cả hàng hóa, dịch vụ, sự kiện, con người, nơi chốn, tổ chức, ý tưởng.
+8A | Service | An activity or benefit that you cannot touch and do not own after you buy it. | Hai từ khóa: intangible, no ownership. Ví dụ cắt tóc, vé máy bay.
+8A | Core customer value | The real benefit that the buyer is looking for. | Trả lời "What is the buyer really buying?"
+8A | Actual product | The real item with its brand name, quality, features, design and packaging. | Phần khách nhìn thấy và cầm được.
+8A | Augmented product | Extra services and benefits around the actual product. | Giao hàng, bảo hành, hỗ trợ, dịch vụ sau bán.
+8B | Convenience product | A product people buy often, quickly and with little comparison. | Giá thấp, bán khắp nơi: kem đánh răng, nước ngọt.
+8B | Shopping product | A product people buy less often and compare on quality, price and style. | Nội thất, ô tô, đồ điện gia dụng.
+8B | Specialty product | A product with a special brand or feature that buyers make a special effort to get. | Rolex, đồ thiết kế. Khách ít so sánh.
+8B | Unsought product | A product people do not know about or do not think of buying. | Bảo hiểm nhân thọ, hiến máu. Cần quảng cáo và sales mạnh.
+8B | Industrial product | A product bought for making other products or running a business. | Khác consumer product ở mục đích mua.
+8B | Capital items | Industrial products that help production or operations. | Nhà xưởng, máy móc, thiết bị văn phòng.
+8B | Social marketing | Using marketing tools to change behavior for the good of people and society. | Chiến dịch đội mũ bảo hiểm, bỏ thuốc lá.
+8C | Product quality | How well a product satisfies customer needs. | Gồm performance quality và conformance quality.
+8C | Conformance quality | Being free of defects and giving the promised level every time. | Đều đặn, đúng chuẩn, không phải "cao cấp nhất".
+8C | Style and design | Style is the look. Design also makes the product useful. | Design sâu hơn style.
+8C | Brand | A name, sign, symbol or design that shows who makes or sells a product. | Giúp khách nhận ra và tin.
+8C | Packaging | Designing and making the container or wrapper of a product. | Chứa, bảo vệ, thu hút, truyền positioning.
+8C | Label | It identifies, describes and promotes the product. | Ba việc: identify, describe, promote.
+8D | Product line | A group of products that are closely related. | Cùng cách dùng, nhóm khách, kênh bán hoặc tầm giá.
+8D | Line filling | Adding more items inside the present range. | Coi chừng cannibalization.
+8D | Line stretching | Adding items outside the present range: downward, upward or both. | Ví dụ hãng xe sang làm xe giá mềm hơn.
+8D | Cannibalization | New items take sales from the company's own old items. | Món mới "ăn" doanh số món cũ.
+8D | Product mix width | The number of different product lines. | Đếm số dòng.
+8D | Product mix length | The total number of items in all lines. | Đếm tổng số món.
+8D | Product mix depth | The number of versions of each product in a line. | Size, vị, công thức của từng món.
+8D | Product mix consistency | How closely the lines are related in use, production or distribution. | Các dòng "gần họ" nhau tới đâu.
+8E | Intangibility | Services cannot be seen, tasted or felt before purchase. | Cần bằng chứng: review, hình ảnh, không gian.
+8E | Inseparability | A service cannot be separated from its provider. | Khách và người phục vụ cùng có mặt.
+8E | Variability | Service quality depends on who, when, where and how. | Cần đào tạo và chuẩn hóa.
+8E | Perishability | Services cannot be stored for later sale. | Ghế trống hôm nay là mất doanh thu.
+8E | Service profit chain | A chain that links employee and customer satisfaction with company profit. | Năm mắt xích, bắt đầu từ internal service quality.
+8E | Internal marketing | Training and motivating employees to satisfy customers. | Công ty với nhân viên.
+8E | Interactive marketing | Service quality depends on the contact between employee and customer. | Nhân viên với khách.
+8F | Brand equity | The difference that knowing the brand name makes to customer response. | Khách thích hơn, chịu trả nhiều hơn vì biết tên.
+8F | Brand value | The total financial value of a brand. | Tính bằng tiền.
+8F | Brand positioning | Placing the brand in customers' minds by attributes, benefits, or beliefs and values. | Beliefs and values là mức mạnh nhất.
+8G | Private brand | A brand created and owned by a retailer or other reseller. | Còn gọi là store brand.
+8G | Licensing | Paying to use a name, symbol or character that is already famous. | Nhân vật Marvel, Disney trên sản phẩm.
+8G | Co-branding | Two brands of different companies on the same product. | Cộng equity của hai bên.
+8G | Line extension | An existing brand name on new versions in the same category. | Thêm vị, size, dạng mới.
+8G | Brand extension | An existing brand name in a new category. | Starbucks sang instant coffee.
+8G | Multibrands | Different brand names in the same category. | Chiếm nhiều kệ, hợp nhiều nhóm khách.
+10A | Price | The money charged, or all the values customers give up to get a benefit. | P duy nhất tạo ra doanh thu.
+10A | Price floor | The lowest sensible price, set by costs. | Dưới mức này không có lãi.
+10A | Price ceiling | The highest possible price, set by perceived value. | Trên mức này không ai mua.
+10B | Customer value-based pricing | Setting price on buyers' perceptions of value, not on cost. | Bắt đầu từ khách.
+10B | Good-value pricing | The right mix of quality and service at a fair price. | Không đồng nghĩa với giá rẻ.
+10B | Everyday low pricing | A constant low price with few or no discounts. | Viết tắt EDLP.
+10B | High-low pricing | Higher everyday prices with frequent short discounts. | Hay có đợt sale.
+10B | Value-added pricing | Adding features and services to support a higher price. | Thêm giá trị thay vì giảm giá.
+10C | Cost-based pricing | Setting price on costs plus a fair return. | Product driven.
+10C | Fixed costs | Costs that do not change with production or sales. | Tiền thuê, lãi vay, lương quản lý.
+10C | Variable costs | Costs that change directly with production. | Nguyên liệu, bao bì.
+10C | Experience curve | Average cost falls as total production experience grows. | Làm nhiều nên quen tay.
+10C | Cost-plus pricing | Adding a standard markup to the cost. | Unit cost ÷ (1 − % lời trên giá bán).
+10C | Break-even volume | The number of units at which total revenue equals total cost. | Fixed cost ÷ (price − variable cost).
+10C | Target return pricing | Setting price to break even or make a target profit. | (Fixed cost + lãi) ÷ (price − variable cost).
+10D | Competition-based pricing | Setting price on competitors' strategies, costs, prices and offers. | Phải so giá trị, không chỉ so giá.
+10E | Target costing | Start with an ideal price, then find costs that make it possible. | Từ giá suy ra chi phí.
+10F | Pure competition | Many sellers of the same product; nobody controls the price. | Lúa mì, đồng.
+10F | Monopolistic competition | Many sellers with different offers and a range of prices. | Brand và quảng cáo quan trọng.
+10F | Oligopolistic competition | A few large sellers that watch each other closely. | Một bên đổi giá, bên kia phản ứng.
+10F | Pure monopoly | One seller controls the market. | Thường bị nhà nước quản lý giá.
+10F | Demand curve | It shows how many units people buy at different prices. | Thường giá tăng, demand giảm.
+10F | Price elasticity | How much demand changes when price changes. | % đổi lượng mua ÷ % đổi giá.
+10F | Inelastic demand | Demand hardly changes when price changes a little. | Trị tuyệt đối nhỏ hơn 1.
+10F | Elastic demand | Demand changes a lot when price changes a little. | Trị tuyệt đối lớn hơn 1.
+12A | Upstream partners | Firms that supply materials, parts, information, money and skills. | Phía nhà cung cấp.
+12A | Downstream partners | Wholesalers and retailers on the customer side. | Phía khách hàng.
+12A | Supply chain view | A "make and sell" view that starts with materials and capacity. | Bắt đầu từ nhà máy.
+12A | Demand chain view | A "sense and respond" view that starts with customer needs. | Bắt đầu từ khách.
+12A | Value delivery network | The company, suppliers, distributors and customers working as partners. | Cả hệ thống cùng tốt lên.
+12B | Marketing channel | Organizations that help bring a product to the user. | Còn gọi là distribution channel.
+12B | Direct channel | A channel with no intermediary. | Nhà sản xuất bán thẳng.
+12B | Indirect channel | A channel with one or more intermediaries. | Qua retailer, wholesaler.
+12B | Channel level | One layer of intermediaries between producer and buyer. | Đếm số lớp trung gian.
+12C | Channel conflict | Disagreement among channel members about goals, roles and rewards. | Gồm horizontal và vertical.
+12C | Horizontal conflict | Conflict between firms at the same channel level. | Hai đại lý tranh khách.
+12C | Vertical conflict | Conflict between different levels of the same channel. | Hãng và đại lý.
+12D | Conventional channel | Independent firms that each try to maximize their own profit. | Không ai điều khiển ai.
+12D | Vertical marketing system | Producer, wholesalers and retailers act as one system. | Viết tắt VMS.
+12D | Corporate VMS | Stages of production and distribution under one owner. | Giữ nhau bằng sở hữu.
+12D | Contractual VMS | Independent firms joined by contracts. | Franchise là ví dụ phổ biến.
+12D | Administered VMS | Led by the size and power of one member. | Walmart, P&G.
+12D | Franchise organization | A franchisor links several stages and gives rights to franchisees. | Nhượng quyền.
+12D | Horizontal marketing system | Companies at one level join to follow a new opportunity. | CVS trong Target.
+12D | Multichannel distribution | One firm uses two or more channels to reach customers. | Cửa hàng cộng app cộng web.
+12D | Disintermediation | Cutting out intermediaries or replacing old types with new ones. | Bỏ hoặc thay trung gian.
+12E | Intensive distribution | Selling in as many outlets as possible. | Cho convenience products.
+12E | Selective distribution | Using more than one but fewer than all willing outlets. | Cho shopping products.
+12E | Exclusive distribution | Giving only a few dealers the right to sell in an area. | Cho hàng xa xỉ.
+12F | Exclusive dealing | The seller requires dealers not to sell competitors' products. | Cấm bán hàng đối thủ.
+12F | Tying agreement | The dealer must take most or all of the line to get a strong product. | Full-line forcing.
+12G | Marketing logistics | Planning and controlling the flow of goods and information to customers at a profit. | Còn gọi là physical distribution.
+12G | Supply chain management | Managing flows among suppliers, the company, resellers and consumers. | Quản lý cả upstream và downstream.
+12G | Reverse logistics | Moving broken, unwanted or extra products back. | Hàng trả, tái chế.
+12G | Just-in-time logistics | Keeping very small stocks; new stock arrives when needed. | Giảm chi phí tồn kho.
+12G | Integrated logistics management | Teamwork inside and outside the company for better service and lower cost. | Các phòng ban và đối tác cùng phối hợp.
+12G | Third-party logistics | An outside company does logistics work for the client. | Viết tắt 3PL.
+14A | Promotion mix | The blend of tools used to communicate value and build relationships. | Năm công cụ.
+14A | Advertising | Paid, nonpersonal promotion by an identified sponsor. | Trả tiền, không trực tiếp từng người.
+14A | Sales promotion | Short-term incentives to buy now. | Coupon, giảm giá, quà tặng.
+14A | Personal selling | Personal contact by the sales force to engage and sell. | Đắt nhất mỗi lần gặp, thuyết phục nhất.
+14A | Public relations | Building good relations and a good image with the public. | Tin tốt, xử lý tin xấu.
+14A | Direct and digital marketing | Talking directly with chosen customers for a quick response and a long relationship. | Email, mobile, social media.
+14B | Integrated marketing communications | Coordinating all channels to give one clear, consistent and compelling message. | Viết tắt IMC.
+14B | Content marketing | Creating and sharing brand content across paid, owned, earned and shared media. | Marketer như người quản lý nội dung.
+14B | Owned media | Channels that the company controls. | Website, app, fanpage, bao bì.
+14B | Earned media | Attention from the press or the public that is not paid for. | Báo chí tự đưa tin.
+14B | Shared media | Content that users share with each other. | Hashtag, share, viral.
+14C | Encoding | Turning an idea into words, pictures or sound. | Việc của người gửi.
+14C | Decoding | Giving meaning to the message. | Việc của người nhận.
+14C | Noise | Anything that disturbs the message. | Phân tâm, quảng cáo đối thủ.
+14C | Feedback | The part of the response that goes back to the sender. | Khác response: chỉ phần quay lại.
+14D | Buyer-readiness stages | Awareness, knowledge, liking, preference, conviction, purchase. | Sáu bậc tâm lý trước khi mua.
+14D | AIDA | Attention, interest, desire, action. | Bốn việc một thông điệp tốt phải làm.
+14D | Rational appeal | A message about practical benefits. | Chất lượng, tiết kiệm, hiệu quả.
+14D | Emotional appeal | A message that creates positive or negative feelings. | Vui, yêu thương, sợ hãi.
+14D | Moral appeal | A message about what is right. | Môi trường, giúp người.
+14D | Two-sided argument | A message that shows both strong and weak points. | Hợp với khách hiểu biết nhiều.
+14D | Opinion leader | A person whose advice other people ask for. | Người có ảnh hưởng trong nhóm.
+14D | Buzz marketing | Helping opinion leaders spread information about a product. | Nuôi dưỡng người lan truyền.
+14E | Affordable method | Setting the budget at the level the company can afford. | Còn bao nhiêu chi bấy nhiêu.
+14E | Percentage-of-sales method | Setting the budget as a percentage of sales or price. | Coi sales là nguyên nhân, đúng ra là kết quả.
+14E | Competitive-parity method | Setting the budget to match competitors. | Đối thủ chưa chắc đúng.
+14E | Objective-and-task method | Setting objectives, listing tasks and adding their costs. | Hợp lý nhất nhưng khó nhất.
+14F | Push strategy | Promoting to resellers, who then promote to consumers. | Sales force, trade promotion.
+14F | Pull strategy | Promoting to final consumers so that they ask for the product. | Advertising, consumer promotion.
+14F | Bait-and-switch | Advertising a cheap item to attract buyers, then selling an expensive one. | Cách làm bị cấm.
+15A | Advertising objective | A specific communication task for a specific audience in a specific time. | Việc gì, với ai, trong bao lâu.
+15A | Informative advertising | Advertising that introduces a new category and builds primary demand. | Khi loại hàng còn mới.
+15A | Persuasive advertising | Advertising that builds selective demand for a brand. | Khi cạnh tranh tăng.
+15A | Reminder advertising | Advertising that keeps customers thinking about a mature product. | Khi brand đã quen.
+15A | Comparative advertising | Comparing a brand directly or indirectly with others. | Một dạng persuasive.
+15B | Market share factor | Winning share needs more advertising money than keeping share. | Một yếu tố của budget.
+15C | Message strategy | The general message and benefit that the brand will communicate. | Nói lợi ích gì.
+15C | Creative concept | The "big idea" that brings the message strategy to life. | Ý tưởng làm lợi ích dễ nhớ.
+15C | Message execution | The approach, style, tone, words and format of the ad. | Cách kể.
+15C | Slice of life | Typical people use the product in a normal situation. | Cảnh đời thường.
+15C | Personality symbol | A character that represents the product. | Con gecko của GEICO.
+15C | Testimonial | A believable or famous person speaks well of the product. | Lời khen, chứng thực.
+15C | Brand integration | Making the brand part of entertainment or content. | Sản phẩm trong phim, MV.
+15C | Native advertising | Paid content that looks like the normal content around it. | Trông như bài viết tự nhiên.
+15D | Reach | The percentage of the target market that sees the campaign. | Bao nhiêu %.
+15D | Frequency | The average number of times a person sees the message. | Mấy lần mỗi người.
+15D | Media impact | The quality value of one exposure through a medium. | Cùng lời nhắn, media uy tín có impact hơn.
+15D | Media engagement | How much people care about and interact with the media content. | Rating, lượt đọc, click.
+15D | Media vehicle | A specific medium within a general type. | Một chương trình, một tờ báo cụ thể.
+15D | Real-time marketing | Reacting at once to something that is happening now. | Tweet của Oreo lúc mất điện.
+15E | Communication effects | Whether the ad communicates its message well. | Nhớ, hiểu, thích.
+15E | Sales and profit effects | Whether the ad brings more sales and profit. | Khó đo hơn vì nhiều yếu tố khác.
+15E | Return on advertising investment | Net return from advertising divided by its cost. | Lợi nhuận ròng ÷ chi phí quảng cáo.
+15E | Standardization | Using the same advertising in all markets. | Rẻ, hình ảnh thống nhất.
+15E | Adaptation | Changing advertising for each local market. | Hợp văn hóa từng nước.
+15F | Press relations | Creating and placing news to attract attention. | Còn gọi là press agency.
+15F | Product publicity | Making a specific product known. | Chỉ cho một sản phẩm.
+15F | Public affairs | Building relations with local or national communities. | Quan hệ cộng đồng.
+15F | Lobbying | Working with lawmakers and officials to influence laws. | Tác động tới luật.
+15F | Investor relations | Keeping good relations with shareholders and the financial community. | Với cổ đông.
+15F | Development | Working with donors or nonprofit members for money or volunteers. | Với nhà tài trợ.

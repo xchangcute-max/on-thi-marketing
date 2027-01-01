@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Ôn thi Marketing</title>
+<meta name="claude:search" content="Trang ôn thi final môn Principles of Marketing (Kotler), chương 8, 10, 12, 14 và 15. Người học đọc tóm tắt lý thuyết có sơ đồ, luyện hơn 500 câu trắc nghiệm có giải thích, viết 13 case study về Product và Promotion, lật thẻ thuật ngữ và thi thử đề 50 câu kèm 2 case. Trang chủ vẽ một kệ hàng màu hồng, mỗi chương là một món. Còn gọi là web ôn MCQ, mock exam, flashcards marketing.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Paytone+One&display=swap">
+<style>
+/*CSS*/
+</style>
+</head>
+<body>
+<header class="top"><div><b><a href="#home">Ôn thi Marketing</a></b><nav aria-label="Chính">
+<a href="#home" data-n="home">Tổng quan</a><a href="#notes-8" data-n="notes">Lý thuyết</a><a href="#mcq" data-n="mcq">MCQ</a><a href="#case" data-n="case">Case study</a><a href="#exam" data-n="exam">Thi thử</a>
+</nav></div></header>
+<main>
+<nav class="tabs" id="tabs" aria-label="Chương" hidden><div>
+<a href="#notes-8">Ch 8 Product</a><a href="#notes-10">Ch 10 Pricing</a><a href="#notes-12">Ch 12 Channels</a><a href="#notes-14">Ch 14 IMC</a><a href="#notes-15">Ch 15 Ads, PR</a><a href="#terms">Thuật ngữ</a>
+</div></nav>
+<div id="app"></div>
+<div id="notes" hidden>
+<!--NOTES-->
+</div>
+</main>
+<footer class="foot"><div class="wrap"><p id="status" role="status"></p>
+<p>Lý thuyết theo slide môn học và sách Principles of Marketing của Kotler và Armstrong. Câu hỏi, case và bài mẫu được soạn để luyện tập, không phải đề thi thật.</p>
+<button id="reset" data-a="reset" aria-controls="reset-box">Xóa toàn bộ tiến độ</button>
+<div class="note2" id="reset-box" hidden>Xóa hết kết quả MCQ, bài viết case và lịch sử thi thử. Không lấy lại được.
+<div class="row" style="margin-top:10px"><button class="btn sm" style="color:var(--btnink);text-decoration:none" id="reset-yes" data-a="resetyes">Xóa hết</button><button class="btn alt sm" style="text-decoration:none" data-a="reset">Giữ lại</button></div></div>
+</div></footer>
+<nav class="dock" aria-label="Chính">
+<a href="#home" data-n="home"><!--I:home-->Tổng quan</a><a href="#notes-8" data-n="notes"><!--I:notes-->Lý thuyết</a><a href="#mcq" data-n="mcq"><!--I:mcq-->MCQ</a><a href="#case" data-n="case"><!--I:case-->Case</a><a href="#exam" data-n="exam"><!--I:exam-->Thi thử</a>
+</nav>
+<script>
+{
+/*JS*/
+}
+</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</body>
+</html>

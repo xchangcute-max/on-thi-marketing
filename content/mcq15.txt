@@ -1,0 +1,999 @@
+#15A|1
+Q: Which four decisions must marketers make when developing an advertising program?
+= Objectives, budget, strategy and evaluation
+- Product, price, place and promotion
+- Attention, interest, desire and action
+- Warehousing, inventory, transport and data
+> Figure 15.1: setting objectives → setting budget → developing strategy (message + media) → evaluating results.
+
+#15A|1
+Q: What is the first step in developing an advertising program?
+= Setting advertising objectives
+- Setting the advertising budget
+- Choosing the media vehicles
+- Writing the headline and copy
+> Objectives đi trước vì nó quyết định budget, message, media và cách đánh giá.
+
+#15A|1
+Q: An advertising objective is a specific communication task to be accomplished with a specific target audience during a specific ____.
+= period of time
+- type of media
+- level of price
+- sales territory
+> Objective tốt có đủ: task (làm gì), audience (với ai), time (trong bao lâu).
+
+#15A|3
+Q: Which of these is the best advertising objective?
+= Raise awareness among students in Hue from 20% to 50% in 3 months
+- Make the most beautiful and creative commercial in the whole industry
+- Become a brand that everybody in Vietnam loves and always remembers
+- Run ads on social media more often than all of our main competitors
+> Đủ ba yếu tố: task (awareness 20% → 50%), audience (students in Hue), time (3 months). Các câu khác không đo được hoặc không có thời hạn.
+
+#15A|1
+Q: Advertising objectives can be classified by their primary purpose: to inform, to persuade or to ____.
+= remind
+- refund
+- reduce
+- recycle
+> Informative, persuasive, reminder advertising.
+
+#15A|1
+Q: Informative advertising is used heavily when a company ____.
+= introduces a new product category
+- wants to keep a mature product in mind
+- attacks a competitor in a busy market
+- needs to lower its channel conflict
+> Khách chưa biết loại sản phẩm này là gì nên phải cung cấp thông tin, để xây primary demand.
+
+#15A|1
+Q: Persuasive advertising becomes more important when ____.
+= competition in the market increases
+- the product category is totally new
+- the brand has no competitors at all
+- everybody already buys the brand
+> Nhiều brands cạnh tranh nên phải thuyết phục khách chọn brand của mình: selective demand.
+
+#15A|1
+Q: Reminder advertising is most important for ____ products.
+= mature
+- new-to-the-world
+- unsought
+- industrial
+> Sản phẩm đã quen thuộc thì mục tiêu là giữ quan hệ và để khách tiếp tục nghĩ tới, như Coca-Cola.
+
+#15A|2
+Q: What is the difference between primary demand and selective demand?
+= Primary is for the category; selective is for one brand
+- Primary is for one brand; selective is for the category
+- Primary is for business buyers; selective is for families
+- Primary is for cheap goods; selective is for luxury goods
+> Primary demand = nhu cầu với cả loại sản phẩm (informative). Selective demand = nhu cầu với brand của mình (persuasive).
+
+#15A|3
+Q: The first makers of high-definition TVs had to explain the better picture and larger screen to buyers. What type of advertising was this?
+= Informative advertising
+- Persuasive advertising
+- Reminder advertising
+- Comparative advertising
+> Product category mới, cần giải thích lợi ích: informative, xây primary demand.
+
+#15A|3
+Q: After HDTVs became common, Samsung tried to convince buyers that its brand gave the best quality for the money. What type of advertising was this?
+= Persuasive advertising
+- Informative advertising
+- Reminder advertising
+- Native advertising
+> Thị trường đã có nhiều brands, cần xây selective demand cho Samsung: persuasive.
+
+#15A|3
+Q: Coca-Cola's expensive TV ads mostly keep its relationship with consumers alive, not explain the drink. What type of advertising is this?
+= Reminder advertising
+- Informative advertising
+- Comparative advertising
+- Technical advertising
+> Ai cũng biết Coke. Mục tiêu là duy trì quan hệ và để khách tiếp tục nghĩ tới: reminder.
+
+#15A|3
+Q: An ad says, "From March 1, our monthly plan costs only 99,000 VND." Which objective is this?
+= To inform the market of a price change
+- To remind buyers where to buy the product
+- To build a brand community of loyal fans
+- To keep the brand in mind in off-seasons
+> Table 15.1: "informing the market of a price change" thuộc informative advertising.
+
+#15A|3
+Q: A sunscreen brand shows a few ads in the cool season "so that you do not forget us before summer". Which type of advertising is this?
+= Reminder advertising
+- Informative advertising
+- Persuasive advertising
+- Comparative advertising
+> Table 15.1: "keeping the brand in a customer's mind during off-seasons" là reminder.
+
+#15A|2
+Q: Which objective belongs to persuasive advertising?
+= Encouraging people to switch to a brand
+- Explaining how a new product works
+- Describing available services and support
+- Reminding people where to buy a product
+> Persuasive còn có: building brand preference, changing perceptions of value, persuading to purchase now, creating engagement, building brand community.
+
+#15A|2
+Q: Which objective belongs to informative advertising?
+= Suggesting new uses for a product
+- Building brand preference among users
+- Maintaining relationships with customers
+- Persuading customers to purchase now
+> Informative còn có: telling about a new product, explaining how it works, price change, services and support, correcting false impressions.
+
+#15A|1
+Q: Advertising in which a company directly or indirectly compares its brand with other brands is called ____ advertising.
+= comparative
+- reminder
+- native
+- cooperative
+> Comparative advertising (attack advertising) là một dạng của persuasive advertising.
+
+#15A|2
+Q: Wendy's takes direct aim at McDonald's frozen-beef burgers and says that its own beef is "fresh, never frozen". This is an example of ____.
+= comparative advertising
+- reminder advertising
+- brand integration
+- public affairs
+> Ví dụ trên slide. Wendy's so sánh trực tiếp với đối thủ lớn để làm nổi bật positioning "fresh, never frozen".
+
+#15A|2
+Q: What is the main risk of comparative advertising?
+= Rivals may answer, and a costly ad war can start
+- Buyers will not notice any difference between brands
+- The company must pay its rivals for using their names
+- The ads can be shown only after the product is mature
+> Đối thủ có thể phản công, khiếu nại hoặc kiện. Cuối cùng là một advertising war mà không ai thắng.
+
+#15A|2
+Q: Why do smaller challengers often use comparative ads against a market leader?
+= To put themselves on an equal footing with the leader
+- To help the leader keep its first position in the market
+- To show that they do not need any positioning strategy
+- To build primary demand for a completely new category
+> Leader muốn giữ đối thủ ngoài choice set của khách. Challenger so sánh để chen vào cuộc trò chuyện và được nhìn ngang hàng.
+
+#15A|3
+Q: A start-up sells the first bottle that reminds people to drink water. Nobody knows this kind of product yet. Which ad objective should come first?
+= Inform, to build primary demand
+- Remind, to keep old customers
+- Persuade, to build selective demand
+- Compare, to attack a similar bottle
+> Category mới, chưa ai biết, chưa có đối thủ: informative, primary demand. Khi có nhiều brands bắt chước thì chuyển sang persuasive.
+
+#15A|2
+Q: What is the overall objective of advertising, according to the chapter?
+= To build customer relationships by communicating customer value
+- To make every viewer buy the product on the same day as the ad
+- To win creative awards that make the agency more famous
+- To replace the other four tools in the promotion mix
+> Nhiều ads không đòi khách mua ngay, như ads của Nike, mà thay đổi cách khách nghĩ và cảm nhận về brand.
+
+#15B|1
+Q: Which factors should be considered when setting the advertising budget?
+= Life-cycle stage, market share and competition
+- Upstream partners, warehouses and trucks
+- Reach, frequency and the size of the headline
+- Brand name, label design and after-sale support
+> Slide "Setting the Advertising Budget": stage in product life cycle, market share, competition.
+
+#15B|2
+Q: Why do new products usually need relatively large advertising budgets?
+= To build awareness and get people to try them
+- To remind loyal users who have bought for years
+- To keep the market share that they already have
+- To lower the fixed costs of the new factory
+> Giai đoạn giới thiệu: chưa ai biết, chưa ai dùng thử. Mature brands thì chi ít hơn theo tỉ lệ trên sales.
+
+#15B|2
+Q: Compared with new products, mature brands usually need ____ advertising budgets as a ratio to sales.
+= lower
+- higher
+- equal
+- no
+> Mature brands đã có awareness và trial. Bẫy "no": vẫn cần reminder advertising, không phải bằng 0.
+
+#15B|2
+Q: Why do low-share brands usually need more advertising spending as a percentage of sales?
+= Taking share costs more than keeping the share you have
+- Low-share brands always sell products of a higher quality
+- High-share brands are not allowed to advertise very often
+- Low-share brands never have any competitors to fight with
+> Xây thị trường hoặc giành share từ đối thủ tốn hơn là giữ share đang có.
+
+#15B|3
+Q: A new detergent looks and works almost the same as ten other brands in a market full of ads. What does this mean for its ad budget?
+= It may need heavy advertising to stand out
+- It needs almost no advertising to be noticed
+- It should use the smallest budget it can find
+- It should wait until other brands stop selling
+> Hai lý do cùng lúc: undifferentiated brand và high clutter. Cả hai đều đòi hỏi advertise mạnh hơn.
+
+#15B|2
+Q: What often happens when a company cuts brand-building ads in hard economic times?
+= Little short-term harm but possible long-term damage
+- A fast fall in sales but a stronger image in the future
+- Higher sales at once and higher market share for years
+- No effect on the brand now or at any time in the future
+> Cắt advertising dễ vì trước mắt sales ít đổi, nhưng về lâu dài hại brand image và market share.
+
+#15B|2
+Q: Audi increased its advertising during the Great Recession while rivals cut theirs. What happened?
+= Its brand awareness and buyer consideration rose
+- Its brand became unknown after the recession ended
+- It lost the market because buyers disliked the ads
+- It had to stop selling cars in the luxury segment
+> Khi đối thủ giảm, clutter giảm. Ai giữ hoặc tăng chi tiêu thì giành được competitive advantage.
+
+#15B|2
+Q: Why is measuring the results of ad spending called "an inexact science"?
+= Many other factors also affect how well ads work
+- Companies are not allowed to keep sales records
+- Ads never have any effect on the sales of a brand
+- Budgets are always decided by the ad agency alone
+> Có yếu tố kiểm soát được và không kiểm soát được. Vì vậy managers phải kết hợp judgment với quantitative analysis.
+
+#15C|1
+Q: Advertising strategy consists of two major elements: creating advertising messages and ____.
+= selecting advertising media
+- setting the channel level
+- choosing the price tier
+- hiring the sales force
+> Advertising strategy = message + media. Hai phần này phải phối hợp chặt với nhau.
+
+#15C|2
+Q: Why has media planning become as important as the creative message?
+= Media costs are high and there are many new targeted media
+- Consumers now watch every ad on only one national channel
+- Creative teams are no longer needed to make advertisements
+- Companies have stopped choosing specific target customers
+> Ba lý do trong slide: soaring media costs, more-focused target marketing, và hàng loạt online, mobile, social media mới.
+
+#15C|1
+Q: Today's consumers face so many ads that many simply skip or block them. This situation is called advertising ____.
+= clutter
+- impact
+- reach
+- parity
+> Advertising clutter: quá nhiều quảng cáo chen nhau. Ad phải interesting, useful hoặc entertaining mới được xem.
+
+#15C|1
+Q: Making the brand an inseparable part of some form of entertainment or content is called ____.
+= brand integration
+- brand extension
+- brand sponsorship
+- brand valuation
+> Brand integration còn gọi là branded entertainment. Đừng nhầm với brand extension (Ch 8: dùng tên cũ cho category mới).
+
+#15C|2
+Q: What is the most common form of brand integration?
+= Product placement in films and shows
+- Coupons in a local newspaper
+- Salespeople at a trade show
+- A public report for investors
+> Product placement: đưa brand vào như đạo cụ trong phim, TV show, video game.
+
+#15C|1
+Q: Brand-produced online content that looks like the natural content around it on a web or social media platform is ____.
+= native advertising
+- outdoor advertising
+- reminder advertising
+- comparative advertising
+> Native advertising (sponsored content): giống nội dung tự nhiên về form and function.
+
+#15C|3
+Q: A GoPro camera plays an important role in the film "The Martian". For GoPro, this is an example of ____.
+= brand integration
+- native advertising
+- a press release
+- direct marketing
+> Brand nằm trong nội dung giải trí (phim): brand integration, dạng product placement.
+
+#15C|3
+Q: A bank pays a news website to publish an article called "5 ways to save money". It has the same style as the site's own articles. This is ____.
+= native advertising
+- reminder advertising
+- investor relations
+- a two-sided message
+> Trả tiền, do brand tạo, nhưng hình thức giống nội dung xung quanh trên website: native advertising.
+
+#15C|3
+Q: A tea brand makes a funny ten-minute mini film. Millions of people choose to watch it on YouTube. The brand is using ____.
+= advertising merged with entertainment
+- trade promotion to push its products
+- the competitive-parity budget method
+- scientific evidence as an execution style
+> Làm ads hay tới mức người ta chủ động xem (advertainment). Sách gọi xu hướng này là "Madison & Vine".
+
+#15C|1
+Q: What is the first step in creating effective advertising content?
+= Planning a message strategy
+- Buying time on television
+- Hiring a famous celebrity
+- Measuring the sales effect
+> Message strategy = general message sẽ truyền tới consumers. Có message rồi mới tìm big idea và execution.
+
+#15C|2
+Q: Developing an effective message strategy begins with ____.
+= identifying customer benefits to use as appeals
+- choosing the colors and music of the commercial
+- copying the message of the strongest competitor
+- deciding how many times the ad will be repeated
+> Khách chỉ phản ứng khi tin mình được lợi. Message strategy phải đi ra từ positioning và customer value strategy.
+
+#15C|1
+Q: The compelling "big idea" that brings an advertising message strategy to life in a distinctive and memorable way is the ____.
+= creative concept
+- media vehicle
+- promotion budget
+- execution style
+> Creative concept = big idea. Nó có thể là một hình ảnh, một câu, hoặc cả hai.
+
+#15C|1
+Q: Advertising appeals should have three characteristics. They should be meaningful, believable and ____.
+= distinctive
+- expensive
+- musical
+- lengthy
+> Meaningful (có lợi ích đáng quan tâm), believable (đáng tin), distinctive (khác đối thủ).
+
+#15C|3
+Q: An ad says, "Our fridge keeps your food cold." Buyers agree and believe it, but all fridges do that. Which characteristic is missing?
+= Distinctive
+- Meaningful
+- Believable
+- Informative
+> Lợi ích này quan trọng và đáng tin, nhưng không khác đối thủ. GE Café nổi bật nhờ nước nóng lọc và máy pha K-Cup ngay trên cửa tủ.
+
+#15C|3
+Q: A cream ad promises, "Look 20 years younger after one night." Most women laugh at it. Which characteristic is missing?
+= Believable
+- Meaningful
+- Distinctive
+- Musical
+> Lợi ích có ý nghĩa và khác biệt, nhưng không ai tin: thiếu believable.
+
+#15C|3
+Q: For Snickers, "Snickers satisfies" is the long-time positioning. "You're not you when you're hungry" is best described as the ____.
+= creative concept
+- media vehicle
+- budget method
+- sales promotion
+> Positioning giữ nguyên, còn "You're not you…" là big idea làm positioning đó sống động, dễ nhớ.
+
+#15C|1
+Q: Turning the big idea into an actual ad that captures the target market's attention and interest is called message ____.
+= execution
+- strategy
+- evaluation
+- frequency
+> Message execution: chọn approach, style, tone, words, format. Thứ tự: message strategy → creative concept → message execution.
+
+#15C|2
+Q: What is the correct order when a company creates an advertising message?
+= Message strategy, creative concept, message execution
+- Creative concept, message execution, message strategy
+- Message execution, message strategy, creative concept
+- Message strategy, message execution, creative concept
+> Nói gì (strategy) → big idea nào (concept) → thể hiện ra sao (execution).
+
+#15C|3
+Q: An ad shows a normal family eating instant noodles together at home on a rainy evening. Which execution style is this?
+= Slice of life
+- Fantasy
+- Scientific evidence
+- Personality symbol
+> Người "typical" dùng sản phẩm trong khung cảnh bình thường: slice of life.
+
+#15C|3
+Q: An ad for sportswear shows a woman in a difficult yoga pose and talks about building a strong body step by step. Which execution style is this?
+= Lifestyle
+- Musical
+- Technical expertise
+- Scientific evidence
+> Cho thấy sản phẩm hợp với một lối sống cụ thể (yoga, sống khỏe): lifestyle. Ví dụ Athleta trong sách.
+
+#15C|2
+Q: How does a slice of life ad differ from a lifestyle ad?
+= Slice of life shows a normal use; lifestyle shows a way of living
+- Slice of life uses only songs; lifestyle uses only cartoon figures
+- Slice of life gives survey data; lifestyle gives expert knowledge
+- Slice of life creates a dream world; lifestyle shows a real factory
+> Slice of life: người bình thường dùng sản phẩm trong tình huống đời thường. Lifestyle: sản phẩm khớp với một phong cách sống.
+
+#15C|3
+Q: A perfume ad shows a woman floating above the sea at sunset in a dream world. Which execution style is this?
+= Fantasy
+- Slice of life
+- Testimonial
+- Technical expertise
+> Tạo một thế giới tưởng tượng quanh sản phẩm: fantasy.
+
+#15C|3
+Q: A beer ad tells a touching story about a lost puppy and says nothing about the taste of the beer. Which execution style is this?
+= Mood or image
+- Scientific evidence
+- Technical expertise
+- Testimonial
+> Mood or image: xây cảm xúc quanh sản phẩm, hầu như không nêu claims. Ví dụ "Lost Dog" của Budweiser.
+
+#15C|3
+Q: The GEICO Gecko and Ronald McDonald are examples of which execution style?
+= Personality symbol
+- Slice of life
+- Lifestyle
+- Endorsement
+> Nhân vật đại diện cho sản phẩm, hoạt hình hoặc người thật: personality symbol.
+
+#15C|3
+Q: The founder of a beer company talks about his many years of experience in brewing. Which execution style is this?
+= Technical expertise
+- Mood or image
+- Musical
+- Fantasy
+> Thể hiện chuyên môn của công ty trong việc làm ra sản phẩm: technical expertise (Samuel Adams).
+
+#15C|3
+Q: For years Crest has used study results to show that it fights cavities better than other brands. Which execution style is this?
+= Scientific evidence
+- Testimonial evidence
+- Personality symbol
+- Slice of life
+> Dùng survey hoặc scientific evidence chứng minh brand tốt hơn hoặc được thích hơn.
+
+#15C|3
+Q: A famous singer holds a drink and says, "I love it. You should try it." Which execution style is this?
+= Testimonial or endorsement
+- Technical expertise
+- Musical
+- Fantasy
+> Nguồn đáng tin hoặc được yêu thích giới thiệu sản phẩm: testimonial/endorsement. Bẫy: có ca sĩ nhưng không hát về sản phẩm nên không phải musical.
+
+#15C|3
+Q: Cartoon candies sing a love song about how much people want to eat them. Which execution style is this mainly?
+= Musical
+- Scientific evidence
+- Technical expertise
+- Testimonial
+> Người hoặc nhân vật hoạt hình hát về sản phẩm: musical, như M&M's "Love Ballad".
+
+#15C|2
+Q: Which three format elements make up a print ad?
+= Illustration, headline and copy
+- Reach, frequency and impact
+- Logo, label and package size
+- Sender, message and receiver
+> Illustration được nhìn thấy trước, headline kéo đúng người đọc tiếp, copy phải đơn giản nhưng thuyết phục.
+
+#15C|2
+Q: In a print ad, which element does the reader usually notice first?
+= The illustration
+- The headline
+- The copy
+- The price label
+> Illustration phải đủ mạnh để gây chú ý, sau đó tới headline, rồi copy.
+
+#15C|2
+Q: What is the job of the headline in a print ad?
+= To entice the right people to read the copy
+- To list every feature of the product in detail
+- To show the financial results of the company
+- To replace the illustration when it is too small
+> Headline là cầu nối giữa illustration (gây chú ý) và copy (thuyết phục).
+
+#15C|2
+Q: What is a main benefit of consumer-generated content?
+= It adds the voice of customers and raises engagement
+- It gives the company full control over every message
+- It always looks more professional than agency work
+- It makes the media plan and the budget unnecessary
+> Doritos "Crash the Super Bowl", GoPro, #MyWestElm. Nhược điểm: chất lượng không đều và khó kiểm soát.
+
+#15C|3
+Q: Converse asks fans to share pictures of the shoes they have customized and builds "Made By You" around them. What does this strategy rely on?
+= Customers co-creating the brand story
+- Experts proving the quality of the shoes
+- Dealers pushing the shoes to shoppers
+- Rivals comparing their shoes to Converse
+> Converse để khách tự định nghĩa brand (self-expression), dùng consumer-generated content thay vì tự áp đặt hình ảnh.
+
+#15D|1
+Q: What are the major steps in selecting advertising media, in order?
+= Reach and frequency, media types, media vehicles, timing
+- Media timing, media vehicles, media types, reach and frequency
+- Media types, reach and frequency, timing, media vehicles
+- Media vehicles, timing, reach and frequency, media types
+> (1) reach, frequency, impact, engagement → (2) major media types → (3) specific media vehicles → (4) media timing.
+
+#15D|1
+Q: The percentage of people in the target market who are exposed to an ad campaign during a given period is called ____.
+= reach
+- frequency
+- impact
+- engagement
+> Reach = bao nhiêu % người thấy. Frequency = trung bình mỗi người thấy mấy lần.
+
+#15D|1
+Q: How many times the average person in the target market is exposed to a message is called ____.
+= frequency
+- reach
+- impact
+- clutter
+> Frequency = số lần trung bình. Mẹo: "frequent" = thường xuyên.
+
+#15D|1
+Q: The qualitative value of a message exposure through a given medium is called media ____.
+= impact
+- reach
+- timing
+- frequency
+> Impact nói về chất lượng: cùng một message nhưng xuất hiện ở nơi uy tín hơn thì có giá trị hơn.
+
+#15D|3
+Q: A campaign's target market is 2 million people. In one month, 1.2 million of them see the ad at least once. What is the reach?
+= 60%
+- 12%
+- 120%
+- 40%
+> Reach = 1.2 / 2 = 60% target market. 40% là phần chưa thấy ad.
+
+#15D|3
+Q: "We want the average office worker in Ho Chi Minh City to see our ad four times this month." This goal is about ____.
+= frequency
+- reach
+- impact
+- engagement
+> Số lần trung bình một người thấy: frequency. Nếu nói "70% of office workers" thì là reach.
+
+#15D|3
+Q: The same ad is more believable in a respected news magazine than in a gossip paper. Which media concept explains this?
+= Impact
+- Reach
+- Frequency
+- Timing
+> Cùng nội dung nhưng giá trị của lần tiếp xúc khác nhau do medium: impact.
+
+#15D|2
+Q: Why do advertisers want to engage consumers and not simply reach them?
+= Engaged people are more likely to act on and share messages
+- Engaged people need to see the message many more times
+- Engagement costs nothing, while reach is always expensive
+- Engagement can be measured exactly in every kind of media
+> Với mọi medium, relevance của nội dung với audience thường quan trọng hơn số người thấy.
+
+#15D|3
+Q: "Share a Coke" printed people's names on bottles, and fans posted over 500,000 photos. Besides impressions, what did Coca-Cola want to create?
+= Consumer expressions such as likes, posts and shares
+- Consumer complaints about the taste of the product
+- Consumer contracts with local bottlers and stores
+- Consumer reports on the production cost of a bottle
+> Impressions = số người nhìn thấy. Expressions = số phản ứng (comment, like, share). Coke theo dõi cả hai để đo engagement.
+
+#15D|2
+Q: Which medium combines sight, sound and motion and gives good mass-marketing coverage at a low cost per exposure?
+= Television
+- Radio
+- Newspapers
+- Direct mail
+> Limitations của TV: high absolute costs, high clutter, fleeting exposure, less audience selectivity.
+
+#15D|2
+Q: What is a limitation of television as an advertising medium?
+= High absolute cost and high clutter
+- Poor use of sight, sound and motion
+- Very small coverage of the mass market
+- High cost per exposure for each viewer
+> Bẫy: cost per exposure của TV thấp, nhưng tổng chi phí (absolute cost) rất cao.
+
+#15D|2
+Q: High selectivity, low cost, immediacy and engagement are advantages of which media type?
+= Digital, mobile and social media
+- Newspapers
+- Outdoor media
+- Network television
+> Limitations: potentially low impact, và audience kiểm soát cao nội dung và việc tiếp xúc.
+
+#15D|2
+Q: "High audience control of content and exposure" is a limitation of which media type?
+= Digital, mobile and social media
+- Radio
+- Newspapers
+- Outdoor media
+> Người dùng có thể skip, block, lướt qua ngay. Vì vậy nội dung phải hấp dẫn.
+
+#15D|2
+Q: Flexibility, timeliness, good local market coverage and high believability describe which medium?
+= Newspapers
+- Magazines
+- Television
+- Direct mail
+> Limitations: short life, poor reproduction quality, small pass-along audience.
+
+#15D|2
+Q: Which medium offers long life, credibility and high-quality printing but needs a long ad purchase lead time?
+= Magazines
+- Newspapers
+- Radio
+- Outdoor media
+> Magazines: chọn lọc theo địa lý, demographic tốt, in đẹp, chuyền tay nhiều; nhược điểm là phải đặt trước lâu, chi phí cao.
+
+#15D|2
+Q: Which medium is called "the half-heard medium" because it is audio only and gets low attention?
+= Radio
+- Television
+- Direct mail
+- Outdoor media
+> Radio: rẻ, local acceptance tốt, selectivity tốt, nhưng audio only và fleeting exposure.
+
+#15D|2
+Q: Which medium allows personalization and has no ad competition inside it, but may have a "junk mail" image?
+= Direct mail
+- Newspapers
+- Magazines
+- Radio
+> Direct mail: high audience selectivity, flexible, nhưng cost per exposure tương đối cao.
+
+#15D|2
+Q: What are the main limitations of outdoor advertising?
+= Little audience selectivity and creative limits
+- High cost and a short period of exposure
+- No repeat exposure and poor local position
+- Long purchase lead time and low flexibility
+> Outdoor: flexible, high repeat exposure, low cost, good positional selectivity. Nhược điểm là ai đi qua cũng thấy, và nội dung phải rất ngắn.
+
+#15D|3
+Q: A company wants to show how a new robot vacuum cleans under a sofa. Which medium is the best choice?
+= Online video or television
+- Radio
+- Text-only newspaper ads
+- A small outdoor sign
+> Sản phẩm cần demonstration thì cần sight, motion, sound: TV hoặc online video có impact cao hơn.
+
+#15D|1
+Q: Vogue, VTV3's evening news and Instagram are examples of ____ within general media types.
+= media vehicles
+- media timing
+- execution styles
+- message appeals
+> Media type = magazine, television, social media. Media vehicle = tên cụ thể trong loại đó.
+
+#15D|3
+Q: A full-page ad costs 90 million VND, and the magazine has 600,000 readers. What is the cost per 1,000 readers?
+= 150,000 VND
+- 15,000 VND
+- 540,000 VND
+- 1,500,000 VND
+> 90,000,000 ÷ (600,000 / 1,000) = 90,000,000 ÷ 600 = 150,000 VND cho mỗi 1,000 người.
+
+#15D|3
+Q: Ad space in magazine A costs 40 million VND for 200,000 readers. Magazine B costs 54 million VND for 300,000 readers. Which has the lower cost per 1,000?
+= B, at 180,000 VND per 1,000 readers
+- A, at 200,000 VND per 1,000 readers
+- A, because its total price is lower
+- Both have the same cost per 1,000
+> A: 40 triệu ÷ 200 = 200,000. B: 54 triệu ÷ 300 = 180,000. Tổng giá cao hơn nhưng cost per 1,000 của B thấp hơn.
+
+#15D|2
+Q: Why might a diaper brand choose a parenting magazine even if its cost per 1,000 is higher?
+= Its audience quality is better for the product
+- Its readers are mostly young men without children
+- It always has the largest number of total readers
+- It never carries ads from other companies or brands
+> Media planner cân cost với audience quality, audience engagement và editorial quality.
+
+#15D|2
+Q: Besides cost, which three factors help planners choose media vehicles?
+= Audience quality, audience engagement, editorial quality
+- Product quality, service variability, brand equity
+- Sales quotas, inventory levels, customer delivery time
+- Economic criteria, control criteria, adaptability criteria
+> Ba yếu tố effectiveness trong sách. Phương án cuối là tiêu chí đánh giá channel ở Chương 12.
+
+#15D|2
+Q: When deciding on media timing, a firm can follow the seasonal pattern, oppose it or ____.
+= advertise evenly all year
+- stop measuring the results
+- change its target audience
+- remove its media vehicles
+> Ba lựa chọn: theo mùa, ngược mùa, hoặc đều quanh năm. Slide nhấn hai điểm: seasonality và real-time responses.
+
+#15D|3
+Q: Peeps, a candy bought mostly at Easter, started the "Every Day Is a Holiday" campaign for Halloween, Christmas and Valentine's Day. What was its goal?
+= To broaden demand beyond one season
+- To advertise only in the Easter season
+- To reduce the frequency of its messages
+- To move from candy to another category
+> Media timing: Peeps mở rộng ra các mùa lễ khác để không phụ thuộc vào Easter.
+
+#15D|3
+Q: During a power cut at the Super Bowl, Oreo quickly tweeted, "You can still dunk in the dark." This is a famous example of ____.
+= real-time marketing
+- investor relations
+- a push strategy
+- reverse logistics
+> Real-time marketing: phản ứng đúng lúc với sự kiện đang diễn ra để brand thành một phần của cuộc trò chuyện.
+
+#15D|2
+Q: Many people use a phone while they watch TV. Why should media planners care about these "media multitaskers"?
+= Their attention is shared among several media at once
+- They always remember each ad better than other people
+- They never look for product information on the internet
+- They can be reached only by printed outdoor posters
+> Phần lớn multitasking không liên quan tới ad đang chiếu, nên phải tính tới tương tác giữa các media khi lập kế hoạch.
+
+#15D|2
+Q: Cable channels about cooking, sports or travel let advertisers "rifle in" on special segments. This is called ____.
+= narrowcasting
+- mass broadcasting
+- multimodal transport
+- bait and switch
+> Narrowcasting nhắm đúng nhóm nhỏ, khác với cách "shotgun" của network broadcasting.
+
+#15E|1
+Q: Return on advertising investment is the net return on the advertising investment divided by ____.
+= the costs of the advertising investment
+- the number of people who watched the ads
+- the total assets that the company owns
+- the number of competitors in the market
+> Return on advertising investment = net return ÷ cost of advertising.
+
+#15E|3
+Q: A campaign costs 200 million VND and brings a net return of 300 million VND. What is the return on advertising investment?
+= 1.5, or 150%
+- 0.67, or 67%
+- 2.5, or 250%
+- 0.5, or 50%
+> 300 ÷ 200 = 1.5. Đề cho sẵn net return nên không trừ chi phí thêm lần nữa.
+
+#15E|1
+Q: Advertisers should regularly evaluate two types of results: the sales and profit effects and the ____ effects.
+= communication
+- competition
+- distribution
+- production
+> Communication effects: ads và media có truyền đạt tốt message không. Sales and profit effects: có tạo ra doanh số, lợi nhuận không.
+
+#15E|2
+Q: Before and after a campaign, a company measures how many people remember the ad and know the brand. What is it measuring?
+= Communication effects
+- Sales and profit effects
+- Channel service levels
+- Return on inventory
+> Recall, awareness, knowledge, preference là communication effects, có thể đo trước và sau khi chạy ad.
+
+#15E|2
+Q: Why are sales and profit effects harder to measure than communication effects?
+= Price, features and availability also affect sales
+- Companies never know how many products they sell
+- Consumers refuse to say if they remember the ads
+- Ads can influence profit but never influence sales
+> Sales tăng có thể do giá, tính năng, độ sẵn có chứ không chỉ do ad.
+
+#15E|3
+Q: Coca-Cola spends different amounts on ads in different cities and compares the sales in each city. Which evaluation method is this?
+= An experiment on advertising spending levels
+- A comparison of past sales with past spending
+- A recall test before the ad is shown on TV
+- A check of the editorial quality of magazines
+> Hai cách đo sales effect: so past sales với past expenditures, hoặc làm experiments thay đổi mức chi.
+
+#15E|1
+Q: A marketing services firm that helps companies plan, prepare, implement and evaluate their advertising is called a(n) ____.
+= advertising agency
+- franchise organization
+- logistics provider
+- media vehicle
+> Ví dụ các agency tạo campaign cho Snickers, GEICO.
+
+#15E|2
+Q: Why do many large companies use outside agencies even if they have their own advertising departments?
+= Agencies offer specialists and an outside point of view
+- Agencies always work for free in the first few years
+- Agencies own the brands that they advertise on TV
+- Agencies decide the product design and the unit price
+> Agencies có specialists, outside point of view và kinh nghiệm từ nhiều khách hàng, nhiều tình huống.
+
+#15E|2
+Q: What is the most basic question in international advertising?
+= How much to adapt ads to each country's market
+- How many warehouses to build in each country
+- How to change the company's name in each city
+- How to stop consumers from using social media
+> Standardization hay adaptation: mức độ điều chỉnh global advertising cho từng thị trường.
+
+#15E|2
+Q: Lower advertising costs, better global coordination and a more consistent worldwide image are benefits of ____.
+= standardization
+- adaptation
+- narrowcasting
+- decentralization
+> Mặt trái: bỏ qua khác biệt về culture, demographics, economic conditions giữa các nước.
+
+#15E|2
+Q: What does "think globally but act locally" mean in advertising?
+= Build a global strategy, then adapt programs to local needs
+- Use the same ad with the same words in all world markets
+- Let each country choose its own brand name and positioning
+- Advertise only in the home country and export the products
+> Chiến lược chung để hiệu quả và nhất quán, thực thi điều chỉnh theo từng thị trường.
+
+#15E|3
+Q: Snickers uses "You're not you when you're hungry" in about 80 countries but changes the language and the characters. This is an example of ____.
+= a global idea with local adjustments
+- full adaptation of the big idea
+- a channel conflict between countries
+- a national cooling-off rule
+> Big idea giữ nguyên vì hunger là cảm xúc universal, chỉ chỉnh ngôn ngữ, nhân vật cho hợp địa phương.
+
+#15E|2
+Q: Why has the internet made global brands want more standardized advertising?
+= Consumers can easily see a brand's content from other countries
+- Each government now asks for the same advertising message
+- People in all countries now have the same culture and income
+- Online ads cannot be translated into the local languages
+> Khách "lướt qua biên giới" dễ dàng nên campaign khác nhau quá nhiều sẽ gây rối brand image.
+
+#15F|1
+Q: Public relations builds good relations with a company's various publics by obtaining favorable publicity, building a good image and ____.
+= handling unfavorable rumors, stories and events
+- paying for space in newspapers and magazines
+- giving short-term discounts to final consumers
+- asking dealers to carry the full product line
+> Định nghĩa PR có 3 vế. Vế thứ ba là xử lý hoặc ngăn chặn tin xấu.
+
+#15F|1
+Q: Creating and placing newsworthy information in the news media to attract attention to a person, product or service is ____.
+= press relations
+- lobbying
+- development
+- investor relations
+> Press relations hay press agency: đưa tin đáng chú ý lên báo chí.
+
+#15F|1
+Q: Building relations with legislators and government officials to influence laws and regulation is called ____.
+= lobbying
+- public affairs
+- press relations
+- development
+> Lobbying = legislators, government officials. Public affairs = cộng đồng quốc gia hoặc địa phương.
+
+#15F|1
+Q: Maintaining relationships with shareholders and others in the financial community is called ____.
+= investor relations
+- development
+- public affairs
+- product publicity
+> Từ khóa: shareholders, financial community.
+
+#15F|1
+Q: In public relations, "development" means working with ____.
+= donors or members of nonprofit organizations
+- engineers who develop a company's new products
+- dealers who want to open stores in a new city
+- agencies that develop TV commercials for a brand
+> Bẫy: development ở đây không phải product development mà là tìm financial hoặc volunteer support cho nonprofit.
+
+#15F|3
+Q: A cement company builds a playground and holds monthly meetings with the people who live near its factory. Which PR function is this?
+= Public affairs
+- Lobbying
+- Investor relations
+- Product publicity
+> Xây và duy trì quan hệ với cộng đồng địa phương: public affairs.
+
+#15F|3
+Q: A phone company works to get articles and reviews about one new model before its launch. Which PR function is this?
+= Product publicity
+- Public affairs
+- Development
+- Lobbying
+> Publicizing specific products = product publicity.
+
+#15F|3
+Q: A children's hospital charity organizes a dinner to thank donors and find new volunteers. Which PR function is this?
+= Development
+- Investor relations
+- Press relations
+- Lobbying
+> Donors + nonprofit + volunteer support = development.
+
+#15F|2
+Q: What is a key advantage of public relations compared with advertising?
+= It can have a strong effect at a much lower cost
+- It gives the company full control over the media
+- It always produces sales within a day or a week
+- It needs no planning, no staff and no objectives
+> Slide: lower cost than advertising, stronger impact on public awareness, engages consumers in the brand story.
+
+#15F|2
+Q: Is public relations free promotion?
+= No, the company still pays staff to create stories and events
+- Yes, because newspapers and magazines write the stories alone
+- No, because the company must always pay for the media space
+- Yes, because PR people work only with nonprofit organizations
+> Không trả tiền cho space hay time trên media, nhưng vẫn trả cho nhân sự tạo và lan truyền thông tin, tổ chức sự kiện.
+
+#15F|2
+Q: Burger King publicly invited McDonald's to make a "McWhopper" together for Peace Day. McDonald's said no, but the media talked about it everywhere. What does this show?
+= A creative PR story can win huge attention at a modest cost
+- PR works only when the competitor agrees to join the event
+- PR must be paid for like a television commercial every time
+- PR is useful only for solving a crisis inside the company
+> PR biến một ý tưởng bất ngờ thành earned media: báo chí và mạng xã hội tự lan truyền.
+
+#15F|3
+Q: CVS explained its decision to stop selling tobacco through news releases, a microsite, a hashtag and a public event. What made this campaign strong PR?
+= It told one newsworthy story that matched the company's mission
+- It gave shoppers coupons to buy more products in a short time
+- It compared CVS directly with other drugstores and their prices
+- It pushed products to stores through discounts and trade deals
+> "Helping people on their path to better health": hành động thật, khớp mission, kể nhất quán qua nhiều kênh (IMC).
+
+#15F|1
+Q: Which list contains only major public relations tools?
+= News, speeches, special events and written materials
+- Coupons, premiums, contests and price discounts
+- Storage, inventory, transportation and information
+- Slice of life, lifestyle, fantasy and mood or image
+> Ngoài ra còn corporate identity materials, public service activities, buzz marketing, social networking, internet.
+
+#15F|3
+Q: A delivery company uses the same logo, brown uniforms and brown trucks everywhere, so people recognize it at once. Which PR tool is this?
+= Corporate identity materials
+- Public service activities
+- Written materials
+- Special events
+> Logos, stationery, signs, business cards, buildings, uniforms, trucks thành marketing tools khi attractive, distinctive, memorable.
+
+#15F|3
+Q: Annual reports, brochures, articles and company newsletters are examples of which PR tool?
+= Written materials
+- News
+- Special events
+- Public service activities
+> Written materials để tiếp cận và ảnh hưởng tới target publics.
+
+#15F|3
+Q: After a flood, a water company gives free drinking water and its staff help clean schools. Which PR tool is this?
+= Public service activities
+- Corporate identity materials
+- Product placement
+- Trade promotion
+> Đóng góp tiền và thời gian cho cộng đồng để tăng public goodwill.
+
+#15F|2
+Q: Why has public relations sometimes been called a "marketing stepchild"?
+= Its use in marketing has been limited and scattered
+- It is the most expensive tool in the promotion mix
+- It can be used only by very small, family companies
+- It has no power to build the image of a strong brand
+> PR thường nằm ở trụ sở, lo cho nhiều publics khác nhau nên bị tách khỏi mục tiêu marketing. Điều này đang thay đổi.
+
+#15F|2
+Q: How should advertising and public relations work together?
+= Hand in hand within an integrated communications program
+- In separate programs with different brand positionings
+- One after the other, and never in the same campaign
+- Only when the company has an unfavorable rumor to fix
+> PR phải phối hợp với advertising trong IMC để cùng xây engagement và quan hệ với khách.
+
+#15F|2
+Q: What should management do first when it plans to use public relations?
+= Set PR objectives
+- Evaluate PR results
+- Choose PR vehicles
+- Implement the PR plan
+> Thứ tự: set objectives → choose messages and vehicles → implement the plan → evaluate results.
+
+#15F|2
+Q: A simple statue with a big message got worldwide attention, probably at a lower cost than a Super Bowl ad. What does this slide example show?
+= The power of public relations
+- The need for persuasive selling
+- The cost of media clutter on TV
+- The danger of celebrity sources
+> Một ý tưởng đơn giản + câu chuyện đáng kể + PR campaign sáng tạo = tác động lớn và lâu dài.

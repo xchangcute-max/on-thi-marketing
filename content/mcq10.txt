@@ -1,0 +1,831 @@
+#10A|1
+Q: In the narrowest sense, price is ____.
+= the amount of money charged for a product or service
+- the total cost of making and delivering a product
+- the financial value of a brand on the market
+- the profit that a company earns from each unit
+> Nghĩa hẹp: số tiền phải trả. Nghĩa rộng: tổng các giá trị khách từ bỏ (the sum of all the values) để có lợi ích của sản phẩm.
+
+#10A|2
+Q: More broadly, price is the sum of all the values that customers ____.
+= give up to gain the benefits of a product
+- receive after they have used a product
+- add to a product when they recommend it
+- expect the company to return to society
+> Nghĩa rộng tính cả thời gian, công sức và những thứ khác khách đánh đổi, không chỉ tiền.
+
+#10A|1
+Q: Which element of the marketing mix produces revenue, while the other elements represent costs?
+= Price
+- Product
+- Place
+- Promotion
+> Câu gần như chắc chắn nên nhớ: price là P duy nhất tạo ra revenue, ba P còn lại là costs.
+
+#10A|2
+Q: Price is called one of the most flexible marketing mix elements because it ____.
+= can be changed quickly
+- never affects profit
+- does not influence buyers
+- is always set by the market
+> Đổi product features hay channel commitments mất nhiều thời gian; đổi giá thì nhanh.
+
+#10A|2
+Q: According to the text, smart managers treat pricing as ____.
+= a key strategic tool for creating and capturing customer value
+- a headache that should be left to the accounting department
+- a less important task than advertising and distribution
+- a simple step that comes after the marketing program is set
+> Nhiều manager né chuyện giá, nhưng textbook coi price là "important competitive asset".
+
+#10A|1
+Q: Customer perceptions of the product's value set the ____ for its price.
+= ceiling
+- floor
+- average
+- markup
+> Price ceiling: no demand above this price. Khách thấy giá cao hơn giá trị thì không mua.
+
+#10A|1
+Q: Product costs set the ____ for a product's price.
+= floor
+- ceiling
+- discount
+- elasticity
+> Price floor: no profits below this price. Nhớ: cost là sàn, value là trần.
+
+#10A|3
+Q: A product costs $12 to make. Buyers think it is worth about $30. Similar products sell for $20 to $26. Which statement fits Figure 10.1?
+= The price should lie between $12 and $30, guided by competitors
+- The price must be exactly $12 because cost decides the price
+- The price must be above $30 to signal a much higher quality
+- The price should be $20 because the cheapest rival always wins
+> Cost là floor ($12), perceived value là ceiling ($30). Ở giữa xét competitors, marketing strategy, market and demand.
+
+#10A|2
+Q: Which three major pricing strategies does the text describe?
+= Customer value-based, cost-based and competition-based pricing
+- Skimming, penetration and psychological pricing strategies
+- Good-value, high-low and everyday low pricing strategies
+- Fixed-cost, variable-cost and total-cost pricing strategies
+> Ba chiến lược lớn tương ứng ba yếu tố: value (trần), cost (sàn), competitors (ở giữa). Good-value, EDLP, high-low chỉ là nhánh của value-based.
+
+#10A|2
+Q: Between the price floor and the price ceiling, a company must consider all of the following EXCEPT ____.
+= the personal taste of its accountant
+- competitors' strategies and prices
+- its overall marketing strategy and mix
+- the nature of the market and demand
+> Figure 10.1: ở giữa là competition and other external factors, marketing strategy/objectives/mix, và nature of the market and demand.
+
+#10A|2
+Q: Why can cutting prices unnecessarily be a mistake?
+= It can lower profits, start price wars and cheapen the brand
+- It makes customers pay too much attention to product design
+- It raises the fixed costs of the company in the long run
+- It is against the law in most consumer goods markets
+> Textbook: "sell value, not price". Giảm giá dễ báo cho khách rằng giá quan trọng hơn giá trị brand mang lại.
+
+#10A|3
+Q: A small percentage improvement in price can ____.
+= produce a large percentage increase in profit
+- remove the need for any other marketing tools
+- turn a variable cost into a fixed cost
+- push the price ceiling below the price floor
+> Giá tác động trực tiếp tới bottom line, vì phần tăng thêm gần như đi thẳng vào lợi nhuận.
+
+#10A|3
+Q: Apple charges more than most rivals, and many fans still feel the phones are worth it. This case shows that customers judge a price by comparing it with ____.
+= the value they believe they receive
+- the cost of the parts inside the phone
+- the number of stores that sell the phone
+- the fixed costs of the company
+> Apple là opening case của slide chương 10: premium price đứng vững khi perceived value đủ cao, và gặp rủi ro khi đối thủ rẻ hơn mạnh lên.
+
+#10B|1
+Q: Customer value-based pricing uses ____ as the key to pricing.
+= buyers' perceptions of value
+- the seller's production costs
+- the prices of competitors
+- the government's price limits
+> Value-based pricing is customer driven; cost-based pricing is product driven.
+
+#10B|2
+Q: What is the first step in value-based pricing?
+= Assess customer needs and value perceptions
+- Design what the company thinks is a good product
+- Add up the costs of making the product
+- Convince buyers of the product's value
+> Value-based: assess needs and value → set target price → determine costs → design product. Cost-based thì bắt đầu từ design a good product.
+
+#10B|2
+Q: In cost-based pricing, what is the LAST step in Figure 10.2?
+= Convince buyers of the product's value
+- Set a target price that matches perceived value
+- Determine the costs that can be incurred
+- Design a product at the target price
+> Cost-based: design a good product → determine costs → set price based on cost → convince buyers of value.
+
+#10B|3
+Q: A company asks customers what a good school bag is worth to them, sets a target price of $25, works out what it can spend, and only then designs the bag. It is using ____.
+= value-based pricing
+- cost-plus pricing
+- competition-based pricing
+- break-even pricing
+> Trình tự khách hàng trước, thiết kế sau là dấu hiệu của value-based pricing.
+
+#10B|2
+Q: Why is cost-based pricing often described as "product driven"?
+= It starts with the product and its costs, not with customers
+- It lets customers design the product and choose the price
+- It changes the product every time a competitor changes price
+- It can be used only for physical products, not for services
+> Công ty làm sản phẩm trước, cộng cost và lợi nhuận, rồi marketing mới phải thuyết phục khách.
+
+#10B|2
+Q: Some buyers see a $20,000 Patek Philippe watch as a real bargain. Which idea does this example show?
+= "Good value" is not the same as "low price"
+- Luxury brands should use cost-plus pricing
+- High prices always reduce customer demand
+- Fixed costs decide how buyers judge a price
+> Với khách, chiếc đồng hồ là tài sản gia đình, kỷ niệm, giữ giá. Perceived value cao nên giá cao vẫn "đáng".
+
+#10B|2
+Q: What happens if a seller charges LESS than the buyers' perceived value?
+= Products sell well, but revenue is lower than it could be
+- Products will not sell, and the company loses its market
+- Products sell well, and revenue is at the highest level
+- Products will not sell, but the profit per unit is higher
+> "Two fools in every market": người đòi quá cao (mất doanh số) và người đòi quá thấp (mất doanh thu đáng lẽ có).
+
+#10B|3
+Q: Why is it hard to measure the value that customers attach to a product?
+= Perceived value is subjective and varies by person and situation
+- Companies are not allowed to ask customers about prices
+- Value depends only on ingredients that customers cannot see
+- All customers give the same answer when they are asked
+> Ví dụ bữa ăn nhà hàng: cost nguyên liệu dễ tính, nhưng không khí, sự thư giãn, status rất khó đo. Có thể hỏi khách hoặc làm experiment.
+
+#10B|1
+Q: Offering the right combination of quality and good service at a fair price is called ____.
+= good-value pricing
+- value-added pricing
+- markup pricing
+- target return pricing
+> Hai loại value-based pricing: good-value (fair price) và value-added (thêm giá trị để giữ giá cao).
+
+#10B|2
+Q: Mercedes-Benz launched the entry-level CLA Class so that more people could buy "at a price reduction." This example shows that ____.
+= even premium brands can launch good-value versions
+- premium brands should always use high-low pricing
+- entry-level products must be sold below their cost
+- good-value pricing works only for food and groceries
+> Good-value là tương đối: brand cao cấp cũng có thể ra bản "giá tốt" so với dòng chính.
+
+#10B|2
+Q: Spirit Airlines gives passengers "Bare Fare" pricing: they get less, but they do not pay for what they do not get. This is a form of ____.
+= good-value pricing
+- value-added pricing
+- cost-plus pricing
+- competition-based pricing
+> Good-value pricing có thể là "ít giá trị hơn nhưng giá rất thấp", miễn là khách thấy công bằng.
+
+#10B|1
+Q: Charging a constant, everyday low price with few or no temporary price discounts is called ____.
+= everyday low pricing
+- high-low pricing
+- value-added pricing
+- break-even pricing
+> EDLP: giá thấp đều mỗi ngày, hầu như không khuyến mãi. Walmart và ALDI là ví dụ.
+
+#10B|1
+Q: Charging higher prices on an everyday basis but running frequent promotions on selected items is called ____.
+= high-low pricing
+- everyday low pricing
+- target return pricing
+- experience-curve pricing
+> High-low: giá ngày thường cao hơn, rồi giảm mạnh theo đợt. Ví dụ textbook: Kohl's, JCPenney.
+
+#10B|3
+Q: Store A keeps prices low all year and rarely runs promotions. Store B has higher regular prices but big sales every weekend. Which pair is right?
+= A uses EDLP; B uses high-low pricing
+- A uses high-low pricing; B uses EDLP
+- A uses markup pricing; B uses EDLP
+- A uses value-added pricing; B uses target costing
+> Phân biệt bằng câu hỏi: giá thấp đều đặn (EDLP) hay giá cao rồi sale theo đợt (high-low)?
+
+#10B|2
+Q: EDLP and high-low pricing are both types of ____.
+= customer value-based pricing at the retail level
+- cost-based pricing used by manufacturers
+- competition-based pricing in pure competition
+- target costing for new consumer products
+> Slide xếp cả EDLP và high-low dưới Customer Value-Based Pricing. Đây là chỗ hay bị gài trong MCQ.
+
+#10B|1
+Q: Attaching value-added features and services to differentiate an offer and support higher prices is called ____.
+= value-added pricing
+- good-value pricing
+- everyday low pricing
+- cost-plus pricing
+> Value-added pricing: không giảm giá để đua với đối thủ mà thêm features, services để giá cao trở nên hợp lý.
+
+#10B|3
+Q: Rivals are cutting prices. A cinema keeps its prices but adds reclining seats, online seat booking and snack delivery to the seat. It is using ____.
+= value-added pricing
+- high-low pricing
+- cost-plus pricing
+- everyday low pricing
+> Giữ giá và thêm dịch vụ khác biệt là value-added pricing. Giảm giá theo đợt mới là high-low.
+
+#10B|3
+Q: Which sentence best describes the link between price and value in the text?
+= Companies should sell value, not price
+- Companies should always match the lowest price
+- Companies should hide the price from buyers
+- Companies should set the price before studying value
+> Đây là thông điệp xuyên suốt chương 10: thuyết phục khách rằng giá tương xứng với giá trị.
+
+#10B|2
+Q: A restaurant redesigns its lunch set to give larger portions at the same price. This is an example of ____.
+= good-value pricing
+- value-added pricing
+- break-even pricing
+- experience-curve pricing
+> Good-value: redesign để cho nhiều quality hơn với cùng giá, hoặc cùng quality với giá thấp hơn. Value-added thì đi kèm giá cao hơn.
+
+#10B|3
+Q: How could a company test the perceived value of several versions of a new product?
+= Run experiments with different offers and compare reactions
+- Add a standard markup to the cost of every new version
+- Copy the price of the best-selling rival for all versions
+- Ask its factory which version is the easiest to produce
+> Textbook nêu hai cách: hỏi khách sẽ trả bao nhiêu cho từng benefit, hoặc làm experiments.
+
+#10B|2
+Q: Under value-based pricing, when does price enter the marketing plan?
+= Together with the other marketing mix decisions, before the program is set
+- After the product and the marketing program have been designed
+- Only after competitors have announced their prices
+- At the end of the year, when total costs are known
+> "The marketer cannot design a product and marketing program and then set the price."
+
+#10C|1
+Q: Setting prices based on the costs of producing, distributing and selling a product plus a fair rate of return is ____ pricing.
+= cost-based
+- value-based
+- competition-based
+- value-added
+> Cost-based pricing = costs + fair rate of return for effort and risk.
+
+#10C|1
+Q: Costs that do not vary with production or sales level are called ____.
+= fixed costs
+- variable costs
+- total costs
+- unit costs
+> Fixed costs (overhead): rent, heat, interest, executive salaries. Không bán được sản phẩm nào vẫn phải trả.
+
+#10C|1
+Q: Which of these is a variable cost for a smartphone maker?
+= Computer chips
+- Factory rent
+- Interest on loans
+- Executive salaries
+> Variable costs thay đổi theo số lượng sản xuất: chips, wires, plastic, packaging, raw materials.
+
+#10C|2
+Q: The cost of packaging is about the same for each unit. Why is it still called a "variable" cost?
+= Its total changes with the number of units produced
+- Its price per unit changes every month
+- It is different for every customer order
+- It can be paid at any time of the year
+> Bẫy hay gặp: variable cost tính trên mỗi đơn vị gần như không đổi, nhưng tổng thì thay đổi theo sản lượng.
+
+#10C|1
+Q: The sum of the fixed and variable costs for any given level of production is the ____.
+= total cost
+- markup
+- overhead
+- break-even point
+> Total costs = fixed costs + variable costs. Overhead chỉ là tên khác của fixed costs.
+
+#10C|3
+Q: A coffee shop pays 30 million VND a month for rent and salaries. Beans, milk and cups cost 15,000 VND for each drink. What is the total cost of 2,000 drinks in a month?
+= 60 million VND
+- 30 million VND
+- 45 million VND
+- 90 million VND
+> Variable cost = 2.000 × 15.000 = 30 triệu. Total cost = 30 triệu fixed + 30 triệu variable = 60 triệu VND.
+
+#10C|2
+Q: In a plant of fixed size, why does the average cost per unit fall at first as production goes up?
+= Fixed costs are spread over more units
+- Variable costs per unit fall to zero
+- The company pays less rent each month
+- Customers accept a higher selling price
+> Đó là phần đi xuống của đường SRAC (short-run average cost). Mỗi đơn vị gánh một phần fixed cost nhỏ hơn.
+
+#10C|2
+Q: A plant was built for 1,000 units a day but now makes 1,400. Average cost per unit starts to rise. The most likely reason is that ____.
+= the plant has become inefficient
+- the fixed costs have disappeared
+- the price ceiling has been reached
+- the experience curve has turned upward
+> Vượt công suất: nhân viên chờ máy, máy hỏng nhiều hơn, làm vướng nhau. SRAC đi lên.
+
+#10C|2
+Q: The drop in average per-unit production cost that comes with accumulated production experience is called the ____.
+= experience curve
+- demand curve
+- break-even chart
+- price elasticity
+> Experience curve, còn gọi là learning curve: làm càng nhiều thì càng thạo, chi phí mỗi đơn vị giảm.
+
+#10C|3
+Q: A company follows the experience curve. What pricing approach does the text link to this strategy?
+= Price low early to win a large share, then cut costs further
+- Price high early and wait until competitors leave the market
+- Keep the same price until fixed costs have been paid back
+- Change the price every week to follow the demand curve
+> Giá thấp → bán nhiều → tích lũy kinh nghiệm → cost giảm → có thể hạ giá tiếp. Cần thị phần lớn sớm.
+
+#10C|3
+Q: Which of these is a risk of experience-curve pricing?
+= Aggressive low prices may give the product a cheap image
+- Costs always rise when accumulated production doubles
+- Customers will refuse to buy a large number of units
+- The company can no longer lower its variable costs
+> Ba rủi ro: cheap image, đối thủ đủ mạnh để giảm giá theo, và đối thủ tìm được công nghệ rẻ hơn.
+
+#10C|1
+Q: Adding a standard markup to the cost of the product is called ____.
+= cost-plus pricing
+- target costing
+- value-added pricing
+- high-low pricing
+> Cost-plus pricing (markup pricing) là cách định giá đơn giản nhất. Hay gặp ở xây dựng, luật sư, kế toán.
+
+#10C|2
+Q: Which is a main DISADVANTAGE of cost-plus pricing?
+= It ignores demand and competitor prices
+- It makes sellers uncertain about costs
+- It increases price competition in the industry
+- It feels unfair to both buyers and sellers
+> Slide: benefits là sellers are certain about costs, price competition is minimized, buyers feel it is fair. Disadvantage là ignores demand and competitor prices.
+
+#10C|2
+Q: Why is markup pricing still popular?
+= Sellers are more certain about costs than about demand
+- It always gives the price with the highest profit
+- It starts with what customers think a product is worth
+- It pushes competitors out of the market very quickly
+> Dựa giá vào cost giúp đơn giản hóa việc định giá, không phải chỉnh liên tục theo demand.
+
+#10C|3
+Q: Variable cost is $8 per unit, fixed costs are $120,000 and expected sales are 30,000 units. What is the unit cost?
+= $12
+- $8
+- $4
+- $16
+> Unit cost = variable cost + fixed costs / unit sales = 8 + 120.000/30.000 = 8 + 4 = $12.
+
+#10C|3
+Q: The unit cost of a lamp is $12. The maker wants a 25 percent markup on sales. What is the markup price?
+= $16
+- $15
+- $14
+- $48
+> Markup price = unit cost / (1 − desired return on sales) = 12 / (1 − 0,25) = $16. Chọn $15 là nhầm sang markup on cost (12 × 1,25).
+
+#10C|3
+Q: A dealer buys a toaster for $20 and sells it for $40. What are the markup on the selling price and the markup on cost?
+= 50 percent and 100 percent
+- 100 percent and 50 percent
+- 50 percent and 50 percent
+- 20 percent and 40 percent
+> Markup = $20. Trên giá bán: 20/40 = 50%. Trên cost: 20/20 = 100%.
+
+#10C|1
+Q: Setting price to break even on costs or to make a target return is called break-even pricing or ____ pricing.
+= target return
+- target costing
+- good-value
+- high-low
+> Đừng nhầm target return pricing (đặt giá để đạt mức lợi nhuận mục tiêu) với target costing (bắt đầu từ giá bán lý tưởng rồi ép cost).
+
+#10C|1
+Q: At the break-even point, ____.
+= total revenue equals total cost
+- fixed cost equals variable cost
+- price equals the variable cost
+- demand equals the price ceiling
+> Trên break-even chart, đường total revenue cắt đường total cost tại break-even volume: lãi bằng 0.
+
+#10C|3
+Q: Fixed costs are $120,000, variable cost is $8 per unit and the price is $16. What is the break-even volume?
+= 15,000 units
+- 7,500 units
+- 10,000 units
+- 30,000 units
+> Break-even volume = fixed cost / (price − variable cost) = 120.000 / (16 − 8) = 15.000 units.
+
+#10C|3
+Q: Fixed costs are $120,000, variable cost is $8 per unit and the price is $16. How many units must be sold to earn a profit of $40,000?
+= 20,000 units
+- 15,000 units
+- 5,000 units
+- 25,000 units
+> Cộng target profit vào fixed cost: (120.000 + 40.000) / (16 − 8) = 20.000 units.
+
+#10C|3
+Q: A bubble tea shop has fixed costs of 60 million VND a month. Each cup sells for 35,000 VND and has a variable cost of 20,000 VND. How many cups must it sell each month to break even?
+= 4,000 cups
+- 3,000 cups
+- 1,715 cups
+- 6,000 cups
+> 60.000.000 / (35.000 − 20.000) = 60.000.000 / 15.000 = 4.000 cups. Chia cho 20.000 (variable cost) sẽ ra 3.000, sai.
+
+#10C|2
+Q: If a company raises its price and costs stay the same, the break-even volume will ____.
+= decrease
+- increase
+- stay the same
+- become zero
+> Price tăng thì (price − variable cost) lớn hơn, nên cần bán ít hơn để hòa vốn. Nhưng demand cũng có thể giảm.
+
+#10C|3
+Q: Table 10.1 tests five prices for a toaster: $14, $16, $18, $20 and $22. The $18 price gives the highest profit, not $22. Why?
+= At $22, demand falls too much to cover total costs
+- At $22, the variable cost of each toaster is higher
+- At $18, the fixed costs of the company are lower
+- At $18, the break-even volume is the lowest of all
+> Giá cao làm break-even volume thấp hơn, nhưng expected demand giảm còn nhiều hơn. Phải so break-even với demand thực tế.
+
+#10C|2
+Q: What does break-even analysis alone fail to tell the company?
+= Whether customers will buy that many units at that price
+- How much money is needed to cover its fixed costs
+- How total cost changes when volume goes up
+- How many units are needed to cover total cost
+> Break-even chỉ nói cần bán bao nhiêu. Có bán được hay không phụ thuộc price elasticity và competitors' prices.
+
+#10C|2
+Q: Companies such as Steinway accept higher costs on purpose. Why?
+= Higher costs can create quality that supports higher prices
+- Higher costs lower the price ceiling in luxury markets
+- Higher costs are needed to reach the break-even point
+- Higher costs keep the fixed costs from changing
+> Mục tiêu không phải cost thấp nhất mà là quản lý khoảng cách giữa cost và price (spread between costs and prices).
+
+#10C|2
+Q: Companies such as Walmart work to become low-cost producers. What does a lower cost allow them to do?
+= Set lower prices, with smaller margins but greater sales
+- Set higher prices because buyers prefer low-cost firms
+- Ignore the prices that their competitors are charging
+- Avoid paying any fixed costs during slow periods
+> Lower cost → lower price → smaller margin nhưng sales và profits lớn hơn nhờ số lượng.
+
+#10D|1
+Q: Setting prices based on competitors' strategies, costs, prices and market offerings is called ____ pricing.
+= competition-based
+- cost-based
+- value-added
+- good-value
+> Consumers đánh giá giá trị sản phẩm dựa trên mức giá đối thủ đặt cho sản phẩm tương tự.
+
+#10D|2
+Q: What is the goal of competition-based pricing in the text?
+= Set prices by the value created relative to competitors
+- Match or beat the price of every competitor at all times
+- Keep prices secret from competitors as long as possible
+- Agree on one common price with the other large sellers
+> "The goal is not to match or beat competitors' prices", mà là đặt giá theo relative value.
+
+#10D|3
+Q: Caterpillar charges $500,000 for a bulldozer while a rival's similar machine costs $420,000. Caterpillar still leads the market because ____.
+= buyers see more value over the lifetime of its machines
+- its machines cost less to buy than the machines of rivals
+- it uses high-low pricing with frequent discounts
+- it sells in a pure monopoly with no other sellers
+> Khách trả thêm $80.000 nhưng nhận khoảng $150.000 added value: bền hơn, chi phí vận hành thấp hơn, service, warranty.
+
+#10D|3
+Q: Consumers feel that your product offers LESS value than a rival's product. According to the text, you must lower the price or ____.
+= change customer perceptions to justify a higher price
+- keep the price and stop advertising the product
+- raise the price so that the product looks better
+- add a larger standard markup to the product's cost
+> Hai lựa chọn: giảm giá, hoặc thay đổi perception (thêm giá trị, truyền thông tốt hơn) để biện minh cho giá cao hơn.
+
+#10D|3
+Q: A market is dominated by larger, lower-price competitors. What might a smaller company do?
+= Target an unserved niche with value-added products at higher prices
+- Cut prices below its own costs until the larger rivals leave
+- Copy the product and the price of the largest competitor
+- Stop setting prices and let retailers choose the price
+> Ngược lại, nếu đối thủ nhỏ và bán giá cao so với giá trị, công ty có thể đặt giá thấp để đẩy họ ra.
+
+#10D|2
+Q: Which question should a company ask FIRST when it compares itself with competitors on price?
+= How does our offering compare in customer value?
+- How many employees do our competitors have?
+- How old are the factories of our competitors?
+- How much do our competitors spend on rent?
+> Câu hỏi đầu tiên là so sánh customer value. Câu tiếp theo: đối thủ mạnh tới đâu và pricing strategy của họ là gì.
+
+#10D|2
+Q: No matter what price a company charges, the text says it must be certain to ____.
+= give customers superior value for that price
+- keep that price lower than its competitors
+- cover all its fixed costs within one month
+- change that price at least once a season
+> Nguyên tắc chốt của competition-based pricing: high, low hay in between đều phải có superior value.
+
+#10E|1
+Q: Starting with an ideal selling price based on customer value and then targeting costs that will ensure that the price is met is called ____.
+= target costing
+- target return pricing
+- cost-plus pricing
+- break-even pricing
+> Từ khóa: "starts with an ideal selling price". Giá trước, cost sau.
+
+#10E|3
+Q: Honda began designing the Honda Fit with a starting price of $13,950 in mind and then built a car whose costs fit that price. This is ____.
+= target costing
+- cost-plus pricing
+- high-low pricing
+- competition-based pricing
+> Target costing đảo ngược quy trình thường lệ (thiết kế → tính cost → hỏi "bán được giá đó không?").
+
+#10E|3
+Q: A company thinks customers will pay $50 for a desk lamp and wants to keep 20 percent of the price as profit. What is its target cost?
+= $40
+- $60
+- $30
+- $10
+> Target cost = 50 × (1 − 0,20) = $40. Từ đó mới thiết kế sản phẩm sao cho cost không vượt $40.
+
+#10E|2
+Q: Once a company has chosen its target market and positioning carefully, its pricing decision will be ____.
+= fairly straightforward
+- impossible to change
+- left to its resellers
+- the same as its rivals'
+> Price chỉ là một phần của marketing mix. Positioning rõ thì giá gần như đã được định hướng.
+
+#10E|2
+Q: Trader Joe's offers unusual, high-quality food at reasonable prices and calls its stores a fun place to shop. The text describes this price-value position as ____.
+= cheap gourmet
+- bare fare
+- fair markup
+- price ceiling
+> Trader Joe's: gourmet-caliber products at bargain prices. Ví dụ về chiến lược tổng thể xây quanh price-value story.
+
+#10E|2
+Q: A company sets a very low price on purpose so that new firms will not enter the market. This shows that price can ____.
+= help the company reach its objectives
+- replace the other marketing mix elements
+- be set without thinking about customers
+- work only in a pure monopoly market
+> Giá có thể phục vụ nhiều mục tiêu: thu hút khách mới, ngăn đối thủ, ổn định thị trường, giữ support của resellers, hỗ trợ sản phẩm khác.
+
+#10E|2
+Q: In small companies, prices are often set by ____.
+= top management
+- product managers
+- the sales force
+- outside agencies
+> Small companies: top management. Large companies: divisional hoặc product managers. Industrial markets: salespeople có thể thương lượng trong khoảng cho phép.
+
+#10E|2
+Q: In large companies, pricing is typically handled by ____.
+= divisional or product managers
+- the company's founder
+- the largest retailers
+- the public relations team
+> Dù vậy top management vẫn đặt pricing objectives and policies và thường duyệt giá.
+
+#10E|2
+Q: In which industries are companies most likely to have special pricing departments?
+= Airlines, steel, railroads and oil
+- Bakeries, hair salons and bookshops
+- Street food, flowers and gift shops
+- Museums, charities and public schools
+> Những ngành mà pricing là key factor. Pricing department báo cáo cho marketing department hoặc top management.
+
+#10E|3
+Q: Sleep Number mattresses cost much more than traditional ones, yet satisfied customers are willing to pay. This is an example of ____.
+= a nonprice position that makes the offer worth a higher price
+- a target return price that ignores the needs of customers
+- an everyday low price supported by very large volumes
+- a uniform commodity sold at the going market price
+> Thay vì đánh bằng giá, công ty differentiate offer để đáng giá cao hơn.
+
+#10F|1
+Q: Many buyers and sellers trade a uniform commodity such as wheat, and no single firm has much effect on the market price. This is ____.
+= pure competition
+- monopolistic competition
+- oligopolistic competition
+- pure monopoly
+> Từ khóa: uniform commodity, going market price. Marketing strategy gần như không có vai trò.
+
+#10F|1
+Q: Many buyers and sellers trade over a range of prices because sellers can differentiate their offers. This is ____.
+= monopolistic competition
+- pure competition
+- oligopolistic competition
+- pure monopoly
+> Từ khóa: range of prices + differentiated offers. Ví dụ Skittles dùng branding "Taste the Rainbow" thay vì giá.
+
+#10F|1
+Q: A market consists of only a few large sellers who watch each other's prices closely. This is ____.
+= oligopolistic competition
+- pure competition
+- monopolistic competition
+- pure monopoly
+> Few large sellers, rất nhạy với pricing và marketing moves của nhau. Ví dụ: cable/satellite TV, mạng di động, hàng không.
+
+#10F|2
+Q: One seller dominates the whole market, such as a national power company. This is a ____.
+= pure monopoly
+- pure competition
+- monopolistic competition
+- oligopolistic competition
+> Pure monopoly có thể là government monopoly, private regulated monopoly (công ty điện) hoặc private unregulated monopoly.
+
+#10F|3
+Q: Three mobile networks serve almost all customers in a country. When one cuts its data price, the other two react within days. Which market type is this?
+= Oligopolistic competition
+- Pure competition
+- Monopolistic competition
+- Pure monopoly
+> Ít người bán lớn và phản ứng nhanh với nhau là oligopolistic. Nhiều cửa hàng trà sữa khác biệt nhau thì là monopolistic competition.
+
+#10F|3
+Q: Hundreds of bubble tea shops compete in one city. Each has its own recipes, store design and brand, and prices range from 20,000 to 70,000 VND. This market is closest to ____.
+= monopolistic competition
+- pure competition
+- oligopolistic competition
+- pure monopoly
+> Nhiều sellers + differentiated offers + range of prices = monopolistic competition.
+
+#10F|1
+Q: The curve that shows the number of units the market will buy in a given period at different prices is the ____.
+= demand curve
+- experience curve
+- break-even chart
+- average cost curve
+> Demand curve nói về price và quantity demanded. Experience curve và average cost curve nói về cost.
+
+#10F|1
+Q: In the normal case, demand and price are ____.
+= inversely related
+- directly related
+- not related
+- always equal
+> Giá tăng thì lượng cầu giảm. Khách có ngân sách giới hạn sẽ mua ít hơn khi giá quá cao.
+
+#10F|1
+Q: A measure of the sensitivity of demand to changes in price is called price ____.
+= elasticity
+- ceiling
+- markup
+- competition
+> Price elasticity of demand: cầu nhạy tới mức nào khi giá thay đổi.
+
+#10F|2
+Q: If demand hardly changes with a small change in price, demand is ____.
+= inelastic
+- elastic
+- negative
+- monopolistic
+> Inelastic: cầu "lì", ít đổi (thuốc thiết yếu, muối). Elastic: cầu đổi mạnh khi giá đổi ít.
+
+#10F|2
+Q: If demand is elastic, sellers will consider ____.
+= lowering their prices to raise total revenue
+- raising their prices to raise total revenue
+- keeping prices secret from their customers
+- stopping production until demand is inelastic
+> Elastic: giảm giá ít mà lượng bán tăng nhiều, nên total revenue tăng. Chỉ hợp lý khi extra cost không vượt extra revenue.
+
+#10F|3
+Q: A company raises its price by 5 percent, and demand falls by 15 percent. What can we say about demand?
+= It is elastic, because demand changed more than price
+- It is inelastic, because demand changed more than price
+- It is elastic, because the price change was very small
+- It is inelastic, because demand fell instead of rising
+> Elasticity = −15% / 5% = −3. Trị tuyệt đối lớn hơn 1 là elastic.
+
+#10F|3
+Q: A company sells 10,000 units at $10. It raises the price to $11, and sales fall to 9,700 units. What happens?
+= Revenue rises because demand is inelastic
+- Revenue rises because demand is elastic
+- Revenue falls because demand is inelastic
+- Revenue falls because demand is elastic
+> Trước: $100.000. Sau: 9.700 × 11 = $106.700. Giá tăng 10% mà cầu chỉ giảm 3% nên demand inelastic và revenue tăng.
+
+#10F|2
+Q: How have online price comparison tools affected many product categories?
+= They have made consumers more price sensitive
+- They have turned most markets into monopolies
+- They have removed the demand curve from pricing
+- They have made buyers care less about price
+> So sánh giá tức thì làm price sensitivity tăng, khiến điện thoại, máy tính, ô tô mới dần bị xem như commodity.
+
+#10F|3
+Q: ConAgra raised the price of Banquet frozen dinners from $1 to $1.25, and sales dropped sharply. What should the company learn?
+= It must understand the price-demand relationship first
+- It should always use the lowest price in the market
+- It should sell frozen dinners only in a pure monopoly
+- It must stop managing its costs when prices change
+> Khách đã quen neo Banquet với mức $1. Hiểu demand curve của brand là điều cần thiết trước khi đổi giá.
+
+#10G|2
+Q: During a recession, which response can hurt a brand in the long run?
+= Deep price cuts that make the brand look cheap
+- Adding both affordable and premium price tiers
+- Explaining the value behind the current price
+- Redefining the value in the value proposition
+> Giảm giá giúp short-term sales nhưng margin thấp, brand bị "cheapen" và khó tăng giá lại khi kinh tế phục hồi.
+
+#10G|3
+Q: P&G sells Tide Simply Clean and Fresh at a lower price and also launches Cascade Platinum at a higher price. This approach is called using ____.
+= price tiers
+- price ceilings
+- price floors
+- price wars
+> Price tiers: có cả dòng rẻ hơn và dòng cao cấp để phủ nhiều nhóm khách theo khả năng chi trả.
+
+#10G|2
+Q: Which group of external factors does the chapter list beside the market and demand?
+= The economy, resellers, government and social concerns
+- Product design, packaging, labeling and product support
+- Top management, sales managers, accountants and finance
+- Fixed costs, variable costs, total costs and unit costs
+> Slide cuối chương 10: economic conditions, reseller's response to price, government, social concerns.
+
+#10G|2
+Q: When setting prices, a company should give resellers a fair profit mainly because this ____.
+= encourages them to support and sell the product well
+- lowers the fixed costs of the company's own factory
+- allows the company to ignore its final customers
+- makes the market a case of pure competition
+> Reseller reaction là một external factor: có lời thì họ mới hỗ trợ và bán sản phẩm hiệu quả.
+
+#10G|2
+Q: Interest rates, inflation and recession affect pricing because they change ____.
+= consumer spending, perceptions of value and company costs
+- the number of product lines that a company may carry
+- the order of steps in the value-based pricing process
+- the legal definition of fixed costs and variable costs
+> Economic conditions tác động cùng lúc tới sức mua, cách khách nhìn price-value và cost của công ty.
+
+#10G|3
+Q: Whole Foods kept its premium position after 2008 but cut prices on basic items and promoted its private label. What was it trying to do?
+= Find a better price-value balance without losing its position
+- Move from value-based pricing to pure cost-plus pricing
+- Turn its stores into a low-price chain like its discount rivals
+- Leave the grocery market and sell only through other stores
+> Real Marketing 10.2: giữ core upmarket positioning, chỉnh nhẹ value proposition cho khách tiết kiệm hơn.
+
+#10C|3
+Q: Fixed costs are $300,000, variable cost is $10 per unit and the price is $20. How many units must the company sell to break even?
+= 30,000 units
+- 15,000 units
+- 20,000 units
+- 60,000 units
+> Số liệu Table 10.1: 300.000 / (20 − 10) = 30.000 units. Ở giá này expected demand là 42.000 nên công ty có lời.
+
+#10C|3
+Q: At a price of $18, a toaster maker can sell 60,000 units. Fixed costs are $300,000 and variable cost is $10 per unit. What is the profit?
+= $180,000
+- $480,000
+- $780,000
+- $108,000
+> Revenue = 60.000 × 18 = 1.080.000. Total costs = 300.000 + 60.000 × 10 = 900.000. Profit = 180.000. Bẫy $480.000: quên trừ fixed costs.
+
+#10F|3
+Q: The price of cooking gas rises by 20 percent, but families buy only 2 percent less. What does this tell us?
+= Demand is inelastic in this case
+- Demand is elastic in this case
+- The demand curve slopes upward
+- The market is a pure monopoly
+> Elasticity = −2% / 20% = −0,1. Trị tuyệt đối nhỏ hơn 1: inelastic, vì gas là nhu cầu thiết yếu, ít thứ thay thế.
+
+#10G|2
+Q: A drug company sells an important medicine at a lower price in poor areas so that sick people can buy it. Which external factor shapes this price?
+= Social concerns
+- Reseller margins
+- Pure competition
+- Experience curve
+> Short-term sales, market share và profit đôi khi phải nhường cho social concerns.
+
+#10E|2
+Q: A brand plans a premium product with luxury design, selected stores and elegant ads, but sets a bargain price. What rule does it break?
+= Price must fit with the other marketing mix decisions
+- Price must always be higher than the perceived value
+- Price must be decided before the target market is set
+- Price must be the same as the price of each competitor
+> Price chỉ là một công cụ của marketing mix, phải phối hợp với product design, distribution, promotion để tạo thành một chương trình nhất quán.
