@@ -92,7 +92,7 @@ function viewMcq() {
   const one = ui.ch.length === 1 ? ui.ch[0] : 0, z = S.s.quiz;
   if (!one) ui.t = '';
   return `<div class="wrap duo"><section><h1 tabindex="-1">Luyện MCQ</h1><p>${COUNT.all} câu tiếng Anh, giải thích bằng tiếng Việt. Chọn xong là biết đúng sai ngay.</p>
-${z?.ids && z.at < z.ids.length ? `<p class="note2">Bạn đang làm dở ${z.at}/${z.ids.length} câu (${esc(z.label)}). <a href="#quiz">Làm tiếp</a></p>` : ''}
+${z?.ids && z.at < z.ids.length ? `<p class="note2">Bạn đang làm dở ${z.at}/${z.ids.length} câu (${esc(z.label)}). </p><div class="row" style="margin-top:10px"><a class="btn sm" id="quiz-go" href="#quiz">Làm tiếp</a><button class="btn alt sm" id="quiz-drop" data-a="quizdrop">Bỏ bộ câu này</button></div>` : ''}
 <span class="fl" id="l-ch">Chương</span><div class="chips" role="group" aria-labelledby="l-ch"><button class="chip" id="ch-all" data-a="ch" data-v="0" aria-pressed="${ui.ch.length === 5}">Cả 5 chương</button>${CHS.map(c => `<button class="chip" id="ch-${c}" data-a="ch" data-v="${c}" aria-pressed="${ui.ch.length < 5 && ui.ch.includes(c)}">Ch ${c}</button>`).join('')}</div>
 ${one ? `<label class="fl" for="f-topic">Phần trong Ch ${one}</label><select id="f-topic" data-c="topic" style="margin-top:8px">${option('', 'Cả chương', !ui.t)}${Object.keys(TOPIC).filter(t => chOf(t) === one).map(t => option(t, `${TOPIC[t][0]} (${COUNT[t]})`, ui.t === t)).join('')}</select>` : ''}
 <div class="row" style="align-items:flex-end;gap:14px 18px"><span><label class="fl" for="f-mode">Lấy câu</label><select id="f-mode" data-c="mode">${Object.entries(MODES).map(([k, v]) => option(k, v, ui.mode === k)).join('')}</select></span>
@@ -120,7 +120,7 @@ function viewQuiz() {
   if (!BANK) return waiting();
   if (z.at >= z.ids.length) return quizEnd(z);
   const q = getQ(z.ids[z.at], z.seed), a = z.a[q.id], done = a !== undefined;
-  return `<div class="wrap narrow"><div class="qbar"><span>Câu ${z.at + 1}/${z.ids.length}</span>${bar(z.at + (done ? 1 : 0), z.ids.length)}<button class="btn alt sm" id="quit" data-a="quit">Dừng</button></div>
+  return `<div class="wrap narrow"><div class="qbar"><span>Câu ${z.at + 1}/${z.ids.length}</span>${bar(z.at + (done ? 1 : 0), z.ids.length)}<button class="btn alt sm" id="quit" data-a="quit">Thoát</button></div>
 <p class="small mut">Ch ${q.ch}, ${TOPIC[q.t][0]}</p>${stem(q)}${optButtons(q, z.seed, a, done)}
 <div aria-live="polite">${done ? `<div class="why" id="why"><b class="${a === 0 ? 'r' : 'w'}">${a === 0 ? 'Đúng rồi' : 'Chưa đúng'}</b>${q.e ? `<p>${esc(q.e)}</p>` : ''}<p>${learn(q.t)}</p></div>` : ''}</div>
 <div class="key row"><button class="btn" id="next" data-a="next"${done ? '' : ' disabled'}>${z.at + 1 < z.ids.length ? 'Câu tiếp' : 'Xem kết quả'}</button>${q.clue ? '' : `<button class="btn alt" id="mark" data-a="mark" data-v="${q.id}" aria-pressed="${marked(q.id)}">${marked(q.id) ? 'Bỏ đánh dấu' : 'Đánh dấu'}</button>`}</div></div>`;

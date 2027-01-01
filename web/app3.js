@@ -140,33 +140,35 @@ function makeExam(kind, mins) {
 const examQs = e => e.cs.flatMap(([id, l]) => { const c = CASES.find(x => x.id === id); return l.map(i => c.qs[i]) });
 const clock = e => {
   if (!e.mins) { const s = Math.floor((now() - e.start) / 1000); return 'Đã làm ' + Math.floor(s / 60) + ' phút' }
-  const s = Math.max(0, Math.round((e.start + e.mins * 6e4 - now()) / 1000));
+  const s = Math.max(0, Math.round((e.start + e.mins * 6e4 - (e.pause || now())) / 1000));
   return s ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}` : 'Hết giờ';
 };
 function viewExam() {
   if (!BANK) return waiting();
   const e = S.s.exam;
-  return e?.ids ? examRun(e) : examSetup();
+  return e?.ids && !e.pause ? examRun(e) : examSetup();
 }
 function examSetup() {
-  const k = S.s.pref || { kind: 'full', mins: 90 }, last = S.s.last;
+  const k = S.s.pref || { kind: 'full', mins: 90 }, last = S.s.last, e = S.s.exam;
   return `<div class="wrap duo"><section><h1 tabindex="-1">Thi thử</h1><p>Mỗi lần là một đề mới, đúng cấu trúc đề thi: 50 MCQ (mỗi chương 10 câu) và 2 case với 5 câu hỏi. Đáp án chỉ hiện sau khi nộp bài.</p>
+${e?.ids ? `<div class="note2"><b>Bạn có một bài đang dở.</b><br>${e.ids.length ? `Đã làm ${Object.keys(e.a).length}/${e.ids.length} câu MCQ. ` : ''}${e.mins ? `Thời gian còn lại: ${clock(e)}.` : ''}<div class="row" style="margin-top:10px"><button class="btn sm" id="ex-resume" data-a="exresume">Làm tiếp</button><button class="btn alt sm" id="ex-drop" data-a="exdrop">Bỏ bài này</button></div></div>` : ''}
 <label class="fl" for="ex-kind">Phần thi</label><select id="ex-kind" style="margin-top:8px">${Object.entries(KIND).map(([v, t]) => option(v, t, v === k.kind)).join('')}</select>
 <label class="fl" for="ex-mins">Thời gian (phút)</label><input type="number" id="ex-mins" min="0" max="300" step="5" inputmode="numeric" value="${k.mins}" style="margin-top:8px;width:120px"><p class="small mut">Sửa theo thời gian của đề thật. Nhập 0 nếu không muốn tính giờ.</p>
-<div class="row"><button class="btn" id="ex-start" data-a="exstart">Bắt đầu thi</button></div></section>
+<div class="row"><button class="btn" id="ex-start" data-a="exstart">${e?.ids ? 'Bỏ bài dở và thi đề mới' : 'Bắt đầu thi'}</button></div></section>
 <section><h2>Các lần đã thi</h2>${S.x.length ? `<ul class="st">${[...S.x].reverse().map(x => `<li><span><b>${dayText(x.ts)}</b> ${KIND[x.kind]}</span><span>${x.n ? `${x.ok}/${x.n} câu` : ''}</span><span class="small mut">${x.used} phút${x.rn ? `, case đạt ${x.ro}/${x.rn} ý` : ''}</span></li>`).join('')}</ul>${last?.ids ? '<div class="row"><a class="btn alt" href="#exam-result">Xem lại bài gần nhất</a></div>' : ''}` : '<p>Chưa có lần nào. Điểm từng chương của mỗi đề sẽ nằm ở đây.</p>'}</section></div>`;
 }
 function examRun(e) {
   const nA = Object.keys(e.a).length, qs = examQs(e), nW = qs.filter(q => e.w[q.id]?.trim()).length, both = e.kind === 'full';
   const top = `<div class="exbar"><div><span class="tm" id="clock" role="timer">${clock(e)}</span>${both ? `<button class="btn alt sm" id="part-1" data-a="part" data-v="1" aria-pressed="${e.part === 1}">MCQ ${nA}/50</button><button class="btn alt sm" id="part-2" data-a="part" data-v="2" aria-pressed="${e.part === 2}">Case ${nW}/5</button>` : ''}<button class="btn sm" id="submit" data-a="submit">Nộp bài</button></div></div>`;
   const left = e.ids.length - nA + qs.length - nW;
-  const sure = ui.confirm === 'submit' ? `<div class="note2" role="alertdialog" aria-label="Nộp bài">${left ? `Còn ${left} câu chưa làm. Nộp luôn?` : 'Nộp bài và xem kết quả?'}<div class="row" style="margin-top:10px"><button class="btn sm" id="submit-yes" data-a="submityes">Nộp bài</button><button class="btn alt sm" id="submit-no" data-a="submitno">Làm tiếp</button></div></div>` : '';
-  if (e.part === 2) return `${top}<div class="wrap">${sure}<h1 tabindex="-1">Part 2: case study</h1>${e.cs.map(([id, l]) => {
+  const exit = '<button class="btn alt sm" id="exit" data-a="exit">Thoát</button>';
+  const sure = ui.confirm === 'exit' ? `<div class="note2" role="alertdialog" aria-label="Thoát bài thi">Thoát bài thi? Bài làm được giữ lại và đồng hồ sẽ dừng cho tới khi bạn quay lại.<div class="row" style="margin-top:10px"><button class="btn sm" id="exit-yes" data-a="exityes">Lưu và thoát</button><button class="btn alt sm" id="exit-drop" data-a="exdrop">Bỏ bài này</button><button class="btn alt sm" id="exit-no" data-a="submitno">Ở lại</button></div></div>` : ui.confirm === 'submit' ? `<div class="note2" role="alertdialog" aria-label="Nộp bài">${left ? `Còn ${left} câu chưa làm. Nộp luôn?` : 'Nộp bài và xem kết quả?'}<div class="row" style="margin-top:10px"><button class="btn sm" id="submit-yes" data-a="submityes">Nộp bài</button><button class="btn alt sm" id="submit-no" data-a="submitno">Làm tiếp</button></div></div>` : '';
+  if (e.part === 2) return `${top}<div class="wrap">${sure}<div class="qbar" style="justify-content:space-between"><h1 tabindex="-1">Part 2: case study</h1>${exit}</div>${e.cs.map(([id, l]) => {
     const c = CASES.find(x => x.id === id);
     return `<div class="cs" style="margin-top:30px"><div class="tx"><h2 lang="en">${esc(c.title)}</h2><div style="margin-top:14px">${caseText(c)}</div></div><div>${l.map(i => c.qs[i]).map(q => `<div style="margin-bottom:30px"><label class="stem" style="display:block;margin-top:0" lang="en" for="w-${q.id}">${qs.indexOf(q) + 1}. ${esc(q.q)}</label><textarea id="w-${q.id}" data-i="exw" data-q="${q.id}" lang="en" style="margin-top:12px">${esc(e.w[q.id] || '')}</textarea><p class="small mut" id="wc-${q.id}">${words(e.w[q.id] || '')} từ</p></div>`).join('')}</div></div>`;
   }).join('')}</div>`;
   const q = getQ(e.ids[e.at], e.seed);
-  return `${top}<div class="wrap duo"><section>${sure}<p>Câu ${e.at + 1}/50</p>${stem(q)}${optButtons(q, e.seed, e.a[q.id])}
+  return `${top}<div class="wrap duo"><section>${sure}<div class="qbar" style="margin-top:12px"><span>Câu ${e.at + 1}/50</span>${bar(nA, 50)}${exit}</div>${stem(q)}${optButtons(q, e.seed, e.a[q.id])}
 <div class="key row"><button class="btn alt sm" id="ex-prev" data-a="exgo" data-v="${e.at - 1}"${e.at ? '' : ' disabled'}>Câu trước</button>${e.at < 49 ? `<button class="btn sm" id="ex-next" data-a="exgo" data-v="${e.at + 1}">Câu tiếp</button>` : both ? '<button class="btn sm" id="to-part-2" data-a="part" data-v="2">Sang Part 2</button>' : ''}<button class="btn alt sm" id="flag" data-a="flag" aria-pressed="${!!e.f[q.id]}">${e.f[q.id] ? 'Bỏ ghi nhớ' : 'Xem lại sau'}</button></div></section>
 <section><h2>Bảng câu hỏi</h2><p class="small mut">Ô hồng là câu đã làm, vạch vàng là câu cần xem lại.</p><div class="pal">${e.ids.map((id, i) => `<button id="p-${i + 1}" data-a="exgo" data-v="${i}" class="${e.a[id] !== undefined ? 'd' : ''}${e.f[id] ? ' k' : ''}"${i === e.at ? ' aria-current="true"' : ''} aria-label="Câu ${i + 1}${e.a[id] !== undefined ? ', đã làm' : ''}${e.f[id] ? ', cần xem lại' : ''}">${i + 1}</button>`).join('')}</div></section></div>`;
 }

@@ -42,7 +42,7 @@ const draw = focus => { const y = scrollY; app.innerHTML = VIEW[ui.view](); scro
 let timer = 0;
 function tick() {
   clearInterval(timer);
-  if (ui.view !== 'exam' || !S.s.exam?.ids) return;
+  if (ui.view !== 'exam' || !S.s.exam?.ids || S.s.exam.pause) return;
   timer = setInterval(() => { const el = $('#clock'); if (el && S.s.exam?.ids) el.textContent = clock(S.s.exam) }, 1000);
 }
 
@@ -93,7 +93,12 @@ const DO = {
   exgo: v => { exam(e => e.at = Math.max(0, Math.min(49, +v))); draw(); scrollTo(0, 0); $('.stem', app)?.focus?.({ preventScroll: true }) },
   flag: () => { exam(e => { const id = e.ids[e.at]; e.f[id] ? delete e.f[id] : e.f[id] = 1 }); draw('#flag') },
   submit: () => { ui.confirm = 'submit'; draw('#submit-yes'); scrollTo(0, 0) },
-  submitno: () => { ui.confirm = ''; draw('#submit') },
+  exit: () => { ui.confirm = 'exit'; draw('#exit-yes'); scrollTo(0, 0) },
+  exityes: () => { exam(e => e.pause = now()); ui.confirm = ''; go('home') },
+  exresume: () => { exam(e => { e.start += now() - e.pause; delete e.pause }); route() },
+  exdrop: () => { S.s.exam = { ts: now() }; touch('p'); route() },
+  quizdrop: () => { S.s.quiz = { ts: now() }; touch('p'); draw('#start') },
+  submitno: () => { ui.confirm = ''; draw('#submit,#exit') },
   submityes: submitExam,
   exagain: () => { const e = S.s.last; redo(e.ids.filter(id => e.a[id] !== 0), 'Câu sai trong bài thi thử') },
   reset: () => { const b = $('#reset-box'); b.hidden = !b.hidden; if (!b.hidden) $('#reset-yes').focus() },
@@ -125,7 +130,7 @@ document.addEventListener('change', e => PICK[e.target.dataset?.c]?.(e.target));
 document.addEventListener('input', e => TYPE[e.target.dataset?.i]?.(e.target));
 document.addEventListener('keydown', e => {
   if (e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
-  if (ui.view !== 'quiz' && !(ui.view === 'exam' && S.s.exam?.ids && S.s.exam.part === 1)) return;
+  if (ui.view !== 'quiz' && !(ui.view === 'exam' && S.s.exam?.ids && !S.s.exam.pause && S.s.exam.part === 1)) return;
   const k = e.key.toUpperCase(), i = 'ABCD'.indexOf(k) >= 0 ? 'ABCD'.indexOf(k) : '1234'.indexOf(k);
   if (k.length === 1 && i >= 0) { const b = $('#opt-' + LET[i]); if (b && !b.disabled) { e.preventDefault(); b.click() } }
   else if (k === 'ENTER' && !e.target.closest('button,a,summary')) { e.preventDefault(); ($('#next') || $('#ex-next'))?.click() }
