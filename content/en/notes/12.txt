@@ -1,0 +1,112 @@
+0 The flow of this chapter: why distribution channels are needed, how channel members cooperate or fight, how a company designs and manages a channel, and finally logistics.
+1 Supply chain and value delivery network
+2 Before the company: suppliers of materials, parts, information, money and skills.
+3 On the customer side: wholesalers and retailers, that is, marketing channels.
+4 The <b>make and sell</b> view: start from materials and factory capacity.
+5 The <b>sense and respond</b> view: start from target customers' needs, then arrange resources.
+6 The company, suppliers, distributors and even customers work together so that the whole system performs better. Example: Toyota with thousands of suppliers and dealers.
+7 Why intermediaries are needed
+8 A <b>marketing channel</b> is a group of interdependent organizations that help bring a product to its users. Intermediaries reach the market better than producers thanks to their contacts, experience and scale.
+9 Without a distributor 9 contacts are needed, with a distributor only 6
+10 3 × 3 = 9 contacts
+11 3 + 3 = 6 contacts
+12 M is manufacturer, C is customer, D is distributor. One more intermediary, but fewer transactions.
+13 Intermediaries buy large quantities of a few items from producers and break them into the small quantities and wide choice that customers want. They fill gaps of <b>time, place and possession</b>.
+14 Eight channel functions
+15 Help to complete transactions
+16 Help to fulfil completed transactions
+17 Information, promotion, contact, matching (fitting the offer to needs), negotiation
+18 Removing intermediaries does not remove this work. Someone still has to do it, so the right question is <b>who can do it</b> cheaper and better.
+19 Channel levels and five flows
+20 A <b>channel level</b> is each layer of intermediaries that brings the product and its ownership closer to the buyer. A <b>direct channel</b> has none. An <b>indirect channel</b> has one or more.
+21 Direct, no intermediaries
+22 Indirect, one level
+23 The more levels, the <b>less control</b> the producer has and the more complex the channel. Members are connected by five flows: <b>physical flow, flow of ownership, payment flow, information flow, promotion flow</b>.
+24 Channel behavior and conflict
+25 Each member has its own role and they depend on each other, but they often think only about their own short-term interest. <b>Channel conflict</b> is disagreement over goals, roles and rewards.
+26 Type
+27 Between whom
+28 Example
+29 Companies at the <b>same level</b>
+30 Two dealers of the same car brand cut prices to take each other's customers
+31 Companies at <b>different levels</b> of the same channel
+32 A company opens a website to sell directly and its dealers object
+33 A little competition can be good for the channel. Serious, long conflict damages relationships.
+34 Ways to organise a channel
+35 <b>Conventional channel</b>: producer, wholesaler and retailer are independent companies, each wants the most profit for itself and nobody has enough power to control the others. <b>Vertical marketing system (VMS)</b>: members act as one united system with a leader.
+36 Type of VMS
+37 Held together by
+38 Example
+39 <b>Ownership</b>: all stages have one owner
+40 Zara handles its own design, production and stores
+41 <b>Contracts</b> between independent companies; franchising is the most common
+42 <b>Size and power</b> of one member
+43 Walmart and P&amp;G get suppliers and retailers to cooperate
+44 Three types of franchise
+45 Car makers and their independent dealers.
+46 Coca-Cola licenses bottlers.
+47 McDonald's, Burger King, franchised hotels.
+48 Other systems
+49 Two or more companies at the <b>same level</b> join together to follow a new opportunity. Example: CVS runs pharmacies inside Target stores.
+50 One company uses <b>two or more channels</b> to reach one or more segments. It gains sales and coverage, but it is harder to control and can create conflict.
+51 Producers skip intermediaries, or a new type of intermediary replaces the old one. Example: Netflix streaming replaced video rental stores.
+52 do customers want near, fast, wide choice or extra service?
+53 target service level, balanced with cost
+54 types, number and responsibilities of intermediaries
+55 How many intermediaries?
+56 Strategy
+57 Number of outlets
+58 Good for
+59 Example
+60 As many as possible
+61 Soft drinks, toothpaste
+62 More than one, but not everyone who wants to sell it
+63 TVs, home appliances, furniture
+64 Very few, with sole rights in their area
+65 Specialty and luxury goods
+66 Luxury cars, luxury watches
+67 Both sides must agree on <b>price policies, conditions of sale, territory rights, specific services</b>.
+68 Three criteria for choosing a channel
+69 Compare the sales, costs and profit of each option.
+70 Using intermediaries means giving up some control over sales.
+71 Does a long-term commitment make it hard to change when the market changes?
+72 Channel management and the law
+73 Treat intermediaries as <b>customers and partners</b>: select them carefully, support them, set standards (sales, stock, delivery), then reward or replace them.
+74 The producer allows <b>only a few dealers</b> to sell in an area.
+75 The producer requires those dealers <b>not to sell competitors' products</b>.
+76 Limits on territory: no more dealers in the area, or the dealer sells only in its own area.
+77 To get the star product, the dealer must also take most or all of the line (full-line forcing).
+78 Marketing logistics and supply chain management
+79 <b>Marketing logistics</b> (physical distribution) means planning, carrying out and controlling the flow of goods, services and information from where they are made to where they are used, so that customers are satisfied at a profit.
+80 From suppliers to the company.
+81 From the company to resellers and customers.
+82 Broken, unwanted, returned or recycled goods move back.
+83 The goal is not "the best service" and not "the lowest cost". The goal is a <b>targeted level of customer service at the least cost</b>.
+84 Function
+85 What to remember
+86 Storage warehouses keep goods for a long time; distribution centers take orders, collect goods and deliver fast
+87 Balance too much and too little. Just-in-time: keep very little stock, new goods arrive exactly when needed
+88 Trucks are flexible; rail is cheap for heavy goods over long distances; water is cheapest but slow; pipelines carry oil and gas; air is fast but expensive; the Internet carries digital products. Multimodal means combining several types
+89 Share data on orders and stock. Vendor-managed inventory: the supplier watches the stock and refills it
+90 <b>Integrated logistics management</b>: to give good service and cut costs, the departments in the company and the channel partners must work as one team. <b>Third-party logistics (3PL)</b> means outsourcing part or all of logistics.
+91 Easy to confuse
+92 Pair
+93 Ask this question to tell them apart
+94 Starts from the factory, or starts from customers?
+95 Same level, or different levels?
+96 Stages that follow each other, or companies at the same level working together?
+97 Held together by ownership, contracts, or power?
+98 The producer limits the number of dealers, or stops dealers from selling competitors' products?
+99 Removing intermediaries, or adding channels?
+100 Into the company, out to customers, or coming back?
+101 See this in the case, think of this theory
+102 Fact in the case
+103 Theory to use
+104 Sold everywhere, from supermarkets to corner shops
+105 Only a few selected stores, a luxury image
+106 Exclusive or selective distribution
+107 Sold through an app, a website and stores
+108 Dealers complain about the company
+109 Franchising
+110 A startup sells directly to customers, without stores
+111 Slow delivery, out of stock, high warehouse costs

@@ -1,0 +1,178 @@
+0 The flow of this chapter: what a product is, how products are classified, what a company decides for each product, lines and mix, how services differ from goods, and finally how to build a brand. This is the key chapter for Product cases.
+1 Product, service and experience
+2 Anything offered to a market to satisfy a need or want: goods, services, events, people, places, organizations, ideas.
+3 A form of product made of activities or benefits. Two key words: <b>intangible</b> (you cannot touch it) and <b>no ownership</b> (you pay but you do not own an object). Examples: a haircut, an air ticket, banking.
+4 When products and services become more and more alike (commoditized), companies create a <b>customer experience</b> to be different. Starbucks sells the "Starbucks Experience", not only coffee.
+5 Product planners work from the inside out: first find the core value, then turn it into an actual product, then add services around it.
+6 The inner box is the reason to buy. The middle box is what customers can hold. The outer box is the extra part.
+7 When you write a case: give at least one fact for each level, and use the last sentence to say why the three levels must fit together. The most common mistake is writing the name of the item ("coffee", "camera") as the core customer value.
+8 Product classification
+9 <b>Consumer products</b> are bought for personal use. The four types differ in <b>how customers buy</b>, and this decides price, distribution and promotion.
+10 Type
+11 How customers buy
+12 Price and distribution
+13 Examples
+14 Often, right away, little comparison, little effort
+15 Low price, sold everywhere
+16 Mass promotion by the producer
+17 Toothpaste, newspapers, laundry detergent, fast food
+18 Less often, careful comparison of quality, price and style
+19 Higher price, fewer outlets (selective)
+20 Advertising and personal selling, by both producer and resellers
+21 Furniture, cars, home appliances, clothing
+22 Loyal to the brand, willing to travel, little comparison, low price sensitivity
+23 Highest price, one or a few outlets (exclusive)
+24 Aimed carefully at the right customers
+25 Rolex, designer goods, specialist medical services
+26 Do not know it, or know it but do not think of buying it
+27 It depends
+28 Very strong advertising and personal selling
+29 Life insurance, funeral services, blood donation
+30 The same item can be a different type for different customers. Name the type by the buying behaviour in the case, not by the price.
+31 Bought for further processing or for running a business. The difference from a consumer product is the <b>purpose of buying</b>: a lawn mower bought for home is a consumer product; bought for a gardening business, it is industrial.
+32 Raw materials (wheat, wood, fish) and manufactured materials and parts (yarn, cement, tyres, small motors).
+33 They help production or operations: factories, large machines, elevators, office equipment.
+34 Paper, lubricants, paint, nails; repair, cleaning, consulting and advertising services.
+35 Changes attitudes toward an organization, for example a corporate image campaign.
+36 For a person: singers, politicians, athletes.
+37 For a place: promoting tourism in a city.
+38 Uses marketing tools to change behaviour for the good of people and society: wearing helmets, quitting smoking.
+39 The ability to satisfy customer needs. It includes <b>performance quality</b> (how well it works) and <b>conformance quality</b> (consistent, few defects, meets the promised standard). <b>TQM</b>: the whole company keeps improving quality. <b>Return on quality</b>: spending on quality is an investment and must bring profit.
+40 Features make a product different from competitors. Choose them by comparing <b>value to the customer</b> with <b>cost to the company</b>.
+41 Style and design
+42 <b>Style</b> is the look. <b>Design</b> goes deeper: it looks good and also makes the product work better.
+43 A name, term, sign, symbol or design (or a mix of these) that identifies the seller. A brand helps customers see benefits, helps sellers tell a story, and gives legal protection.
+44 Designing and producing the box or wrapper. In the past it only contained and protected; now it must also attract, describe, communicate positioning and close the sale.
+45 A label does three jobs: <b>identify</b>, <b>describe</b>, <b>promote</b>. Wrong information can mislead customers and break the law.
+46 Services that make the augmented product stronger. First step: ask customers which services they value.
+47 Product line and product mix
+48 A <b>product line</b> is a group of products that are closely related because they work in a similar way, go to the same customers, are sold in the same type of outlet or fall in the same price range. <b>Line length</b> is the number of items in the line: too short if adding items raises profit, too long if dropping items raises profit.
+49 Ways to lengthen a line
+50 Meaning
+51 Why do it
+52 Risk
+53 Add items <b>inside</b> the present range
+54 Extra profit, fills holes to keep competitors out
+55 Cannibalization: new items eat the sales of old ones; customers get confused
+56 Go <b>outside</b> the present range: downward, upward, or both
+57 Down to block low-price competitors or reach a fast-growing segment; up to gain prestige and margin
+58 Going down can weaken a premium image; going up is hard for customers to believe
+59 The product mix (product portfolio) is all the lines and items that a company sells. Four dimensions:
+60 Diagram of width, length and depth of a product mix
+61 Width: number of lines (here 3)
+62 sugar
+63 less sugar
+64 no sugar
+65 ← Depth: number of versions
+66 of one item (here 3)
+67 Length: total items in all lines (5)
+68 Consistency is not counted: it asks how close the lines are in use, production and distribution channels.
+69 Four ways to grow the business: add new lines (wider), lengthen each line, add versions (deeper), or raise/lower consistency depending on whether you want to be strong in one field or many.
+70 Four characteristics of services
+71 Characteristic
+72 Meaning
+73 What the company does about it
+74 Cannot be seen, tasted, felt, heard or smelled before buying
+75 Give evidence of quality: the store, staff, pictures, reviews, price
+76 Cannot be separated from the provider; the customer is there and takes part too
+77 Train employees, manage the meeting between employees and customers
+78 Quality changes with who, when, where and how
+79 Hire and train carefully, standardise the process, follow reviews
+80 Cannot be stored for later sale: an empty seat today is lost
+81 Balance supply and demand: prices by time, bookings, part-time staff
+82 Service profit chain and three types of marketing
+83 The <b>service profit chain</b> links a service company's profit with employee and customer satisfaction.
+84 good hiring, training and rewards
+85 employees are happy, skilled and stay
+86 customers are served better
+87 customers return and tell others
+88 profit and growth
+89 Triangle of three types of service marketing
+90 Internal marketing must come before external marketing: do not advertise a good service when employees are not ready.
+91 Guide and motivate customer-contact employees and support staff to work together to satisfy customers.
+92 Quality depends on the meeting between employee and customer. Three things to manage: differentiation, quality, productivity.
+93 Be different in the <b>offer</b> (what customers get), <b>delivery</b> (who serves, process, place) and <b>image</b> (symbol, branding). Then you do not have to compete on price.
+94 Keep quality higher and steadier than competitors. Mistakes still happen, so good <b>service recovery</b> can turn angry customers into loyal ones.
+95 The cost side: training, hiring better people, using technology. Pushing productivity too hard lowers quality.
+96 Brand equity, positioning and brand name
+97 The difference in <b>customer response</b> when people know the brand name, compared with the same product without a name. Customers like it more, choose it more and pay more.
+98 The total <b>financial value</b> of a brand.
+99 Four measures of brand strength in the textbook: <b>differentiation</b> (stands out), <b>relevance</b> (fits needs), <b>knowledge</b> (how much customers know), <b>esteem</b> (how much they respect it).
+100 Brand positioning: three levels
+101 product features, easy to copy
+102 what customers gain
+103 shared beliefs, emotional bond, the strongest
+104 Example with Cocoon: Đắk Lắk coffee (attribute), soft clean skin (benefit), beauty without harming animals (belief).
+105 A good brand name: six criteria
+106 Suggests benefits or quality
+107 Easy to say, recognise and remember
+108 Distinctive
+109 Extendable to other categories
+110 Translates well into other languages
+111 Can be registered and protected
+112 A very famous name can become the general word for the whole category and lose protection, so companies such as Kleenex remind people to write "Brand Tissue" after the name.
+113 Option
+114 Meaning
+115 Strength
+116 Weakness
+117 The producer sells under its own name: Vinamilk, Samsung
+118 Customers trust it, full control of the image
+119 Expensive to build, under pressure from private brands
+120 A retailer uses its own name: Co.op and WinMart store brands
+121 High margin, low price, sold only in that chain
+122 Hard to build, must hold stock and promote it alone
+123 Pay a fee to use a famous name or character: Marvel, Disney
+124 Famous at once
+125 Costs a fee, depends on the image of the brand owner
+126 Brands of two companies appear on one product
+127 Reaches more customers, adds the equity of both sides
+128 Complex contracts; trouble on one side hurts the other
+129 Four brand development strategies
+130 Existing category
+131 New category
+132 Existing brand name
+133 new flavours, sizes, forms. Vinamilk no sugar
+134 old name in a new category. Starbucks VIA
+135 New brand name
+136 several names, same category. Ông Thọ and Southern Star
+137 new name, new category. Vfresh for juice
+138 Ask in this order: does the category change, then does the name change.
+139 Strategy
+140 What you gain
+141 Watch out for
+142 Low cost, low risk, more choice, more shelf space
+143 Too many versions confuse customers, cannibalization
+144 Recognised at once, saves the cost of building a new name
+145 If the new product fails, it can hurt the main brand; the name may not fit
+146 Each brand fits one customer group, takes more shelf space
+147 Each brand gets only a small share, the budget is split
+148 Good when the old name does not fit or is getting weak
+149 Expensive, spreads resources thin
+150 The slides ask about Toyota. A reasonable answer: Camry Hybrid is a line extension (the Camry name, one more version); Prius can be argued as a brand extension (still under Toyota, in the new hybrid group); Lexus is a new brand if you see luxury cars as a new category, or multibrands if the category is still cars. Your argument is only solid if you say what you mean by "category".
+151 Easy to confuse
+152 Pair
+153 Ask this question to tell them apart
+154 Core, actual, augmented are about the product. Attributes, benefits, beliefs and values are about the brand's position.
+155 Customer response, or an amount of money?
+156 Counting all the company's items, or the versions of one item?
+157 Adding inside the present price and quality range, or going outside it?
+158 Does the category change? No change is line, change is brand.
+159 Cannot be seen first, or tied to the person who serves?
+160 Uneven quality, or cannot be stored?
+161 Company with employees, or employees with customers?
+162 Only the look, or also how it works?
+163 Renting another owner's name, or two brands selling together?
+164 See this in the case, think of this theory
+165 Fact in the case
+166 Theory to use
+167 "More than just a…", customers buy a feeling or an experience
+168 Customers compare many places, or buy at once without thinking
+169 A change of logo, box, label or features
+170 The company has many lines, sizes and flavours
+171 Adding a cheaper or a more premium version
+172 Hotels, restaurants, airlines, service apps
+173 Employees are treated well, then customers are happy and profit grows
+174 The brand talks about beliefs, the environment, people
+175 Using the old name for a new product, or choosing another name
+176 Brand development (2x2 table)
+177 Working with another brand or a cartoon character

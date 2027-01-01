@@ -1,0 +1,548 @@
+## starbucks | Opening brand in the Chapter 8 slides | Starbucks: history of its store design ; Starbucks: mission and employee benefits ; Textbook Chapters 8 and 9 (logo, VIA instant coffee, Seattle's Best)
+@ starbucks-1
+h The words "really buys" are almost the same as the question for core customer value: "What is the buyer really buying?" When a question asks what customers buy beyond the item, think of the three levels of product and work from the inside out.
+m This is what customers really want: comfort and connection, not a cup of coffee.
+m The part customers taste and hold: quality and features.
+m Brand name, packaging and design all belong to the actual product.
+m An extra service around the main product.
+v The safe order is core, then actual, then augmented, with at least one case fact for each level. The marks for logical thinking are in the "Explain why" part: say why the three levels must work together before customers accept a high price.
+w Writing "coffee" as the core customer value. Coffee is the actual product. The core must say what customers want when they walk into the store.
+r Names all 3 levels and explains each one briefly
+r Each level has at least 1 fact from the case
+r Says clearly that the core is an experience, not coffee
+r Has a because/so sentence that links the 3 levels
+r The conclusion answers the words "really buys"
+@ starbucks-2
+h The question links "employees" with "profit". Those are the two ends of the service profit chain. When a service company takes care of employees and profit grows, remember this chain of 5 links.
+m The company treats its employees well first.
+m The result of the first link.
+m Customers get better service because employees are happy.
+m Satisfied customers become loyal customers.
+m The last link: profit and growth.
+v This is the clearest linear thinking question in Chapter 8. Write all 5 links in the right order, one sentence each, and connect them with so / because / as a result. Add internal marketing at the end for extra depth.
+w Jumping from "employees get good benefits" straight to "profit grows" and missing the two links in the middle (service value, customer loyalty).
+r Lists the 5 links in the right order
+r Links partner benefits to internal service quality
+r Explains why happy employees give better service
+r Connects loyal customers with sales and profit
+r Conclusion: spending on employees is an investment
+@ starbucks-3
+h The question is about using the old name or keeping another name. Draw the 2x2 table at once: brand name (existing/new) and product category (existing/new).
+m Existing name, new category.
+m Different name, same category.
+m A strong name helps people notice and accept a new product quickly.
+m The reason to keep the cheaper brand separate.
+v Always decide the two axes first, then name the strategy. After that, give the benefit and the risk of each choice, because the question says "explain these choices", not only "name them".
+w Calling VIA a line extension only because "it is also coffee". If you choose this view, you must say that your category is "coffee"; without that, the argument has a hole.
+r States the 2 axes: brand name and product category
+r VIA = brand extension, with a reason
+r Seattle's Best = multibrands, with a reason
+r Gives a risk for the main brand
+r The conclusion links to segments and brand equity
+a Variability is the main point: training and the same process in every store. Perishability: the app lets people order ahead, which eases busy hours.
+a Brand knowledge and brand equity are already very high, so the green mermaid alone is enough for people to recognise it.
+## airbnb | Company Case in the textbook, Chapter 8 | Textbook Chapter 8, Company Case "Airbnb" (2016 figures)
+@ airbnb-1
+h The question says "four characteristics of services" directly. The hard part is not remembering the names but matching the right facts and giving the company's answer to each one.
+m A service cannot be seen or tried first, so it needs evidence of quality.
+m The provider and the customer create the service together and cannot be separated.
+m Quality changes with the person, the place and the time.
+m A service cannot be stored, so supply and demand must be balanced.
+v The safe way is one pattern for all 4 characteristics: name, case fact, what Airbnb does about it. The high-mark idea is that Airbnb turns variability into a strength, the opposite of a hotel.
+w Mixing up inseparability and intangibility. Intangibility means customers cannot see or try it first; inseparability means the service is tied to its provider and the customer is there too.
+r All 4 characteristics with the right names
+r Each one has 1 correct fact
+r Each one has Airbnb's answer to it
+r Explains why that answer works
+r Has one overall conclusion
+@ airbnb-2
+h Offer, delivery and image are three ways to make a service different, so that it does not have to compete on price.
+m What customers receive is very different from a standard hotel room.
+m The difference is in how they are served and who serves them.
+m The difference is in the symbol and the brand.
+m The point of comparison that proves the difference.
+v It is easy to lose marks by mixing offer and delivery. Offer is what customers get; delivery is who serves them and how; image is the symbol they remember.
+w Describing only Airbnb without comparing it with hotel chains. "Differentiate" always needs a competitor to compare with.
+r Says why a service must be different (to avoid price competition)
+r Offer with the right facts
+r Delivery with the right facts (people, process)
+r Image with the right facts (symbol, slogan)
+r Joins the three parts into one message
+@ airbnb-3
+h The triangle of company, employees and customers. The detail "hosts are not employees" is a trap: it checks whether you can argue, not only repeat definitions.
+m The company talks to customers.
+m The company motivates and guides the people who serve.
+m The server and the customer meet; quality is created here.
+m The reason the model still works although hosts are not employees.
+v Answer Yes or No first, then explain. Questions with "can we still…" test your argument: say why the model still works when one condition changes.
+w Writing only the definitions of the three types of marketing and ignoring the detail "hosts are not employees".
+r Names the 3 types and who talks to whom
+r Answers Yes or No clearly
+r Explains that hosts play the role of service employees
+r Each type has a case fact
+r Says what happens if internal marketing is weak
+a Internal service quality is for the hosts; then come satisfied hosts, service value, loyal guests and profit.
+a Hotels can copy the location and the price, but it is hard to copy the relationship between host and guest. Rental laws in some cities are another risk.
+## gopro | Opening brand of Chapter 8 in the textbook | Textbook Chapter 8, opening story about GoPro (2015 figures)
+@ gopro-1
+h "Not just hardware" means that the value is outside the object. This points to core customer value and the augmented product.
+m Customers buy the ability to tell their own story, not a lens.
+m Features, design, quality and brand name.
+m Services that help customers use the camera better.
+m An extra that gives customers recognition.
+v Use the 4 steps capture, creation, broadcast, recognition as a bridge: the first step belongs to the actual product, and the other three need the augmented product. This is the mapping the question wants to see.
+w Putting the app and software in the actual product with no explanation. They are extra support around the camera, so they belong to the augmented product.
+r Defines the 3 levels briefly
+r Core = recording and sharing moments
+r Actual and augmented have the right facts
+r Uses the 4 steps to explain why hardware is not enough
+r The conclusion comes back to "not just hardware"
+@ gopro-2
+h There are 5 individual product decisions. You do not need all 5: choose the ones with strong facts in the case and say why you chose them.
+m Performance quality is good enough even for professionals.
+m Features make it different from competitors.
+m Design solves how it is used, not only how it looks.
+m The name suggests the benefit customers want.
+m Support after the purchase.
+v The question says "which", so choose and explain your choice. Separate style (the look) from design (also how it works and how easy it is to use).
+w Listing all 5 decisions with no facts for packaging or labeling. If the case does not say it, do not add it.
+r Uses the right set: individual product decisions
+r Chooses at least 3 decisions with facts
+r Compares with the big camera companies
+r Explains that the decisions serve one need
+r The conclusion uses a figure from the case
+@ gopro-3
+h The question is about content made by customers and many different channels. Think of POES in content marketing.
+m The company pays for the space.
+m Channels the company owns and controls.
+m Users share with each other on social media.
+m Attention won by good content, not bought.
+v Earned and shared are the easiest to mix up. Shared is what users post and pass on in social media; earned is when the press or the public talk about the brand without being paid. You can say that one great video creates both.
+w Writing "GoPro needs no advertising because customers do everything". The case says clearly that it still has TV ads and its own channels.
+r Explains POES
+r Each type of media has its own fact
+r Gives a reason: believable / demonstration
+r Shows a chain: customers film, share, others want to buy
+r Concludes on the company's role (select content, keep one message)
+a For most customers it is a shopping product, because they compare price and features. For loyal extreme-sports fans it can be a specialty product.
+## vinamilk | Vietnamese brand, written from public reports and news | Vinamilk Annual Report 2024 ; Vinamilk Annual Report 2023 ; Vinamilk yogurt page ; News about the new identity in 2023
+@ vinamilk-1
+h The question says "product mix". It has four dimensions: width is the number of lines, length is the total number of items, depth is the number of versions of one product, and consistency is how closely the lines are related.
+m The number of different product lines.
+m The total number of items.
+m The number of versions of each product in a line.
+m The lines are close in use and in sales channels.
+v Remember the confusing pair: length is the total number of items in the whole company, and depth is the number of versions (size, flavour, formula) of each product. After the mapping, you must answer the second half: advantages.
+w Writing "more than 200 products" as depth. The total number is length.
+r Defines the 4 dimensions correctly
+r Each dimension has a Vinamilk fact
+r Does not mix length and depth
+r Gives at least 2 advantages with explanation
+r Has a short conclusion
+@ vinamilk-2
+h Many brand names in one company point to the 2x2 brand development table.
+m Existing name, same fresh milk category, more versions.
+m Existing name, different category.
+m Several names in the same category.
+m New name, and a new category compared with milk.
+v When a category can be wide or narrow, write down which one you use (for example, "fresh milk" is the starting category). The marker grades your argument, so you only need to be consistent.
+w Mixing up line extension and brand extension. Ask: does the category change? No change means line; change means brand.
+r States the 2 axes of the 2x2 table
+r Names the 4 strategies correctly
+r Each strategy has a Vinamilk example
+r Explains why it uses the old name sometimes and a new name at other times
+r Gives at least 1 risk
+@ vinamilk-3
+h The question asks about the logo and the pack, so the main theory is packaging, labeling and logos. The word "risks" points to brand equity: what can a famous brand lose when it changes?
+m A logo helps people recognise the brand and shows its personality.
+m The pack is a touchpoint that every buyer sees.
+m The spirit of the brand, deeper than attributes.
+m Users take part and spread it.
+m It may lose the familiar look built over many years.
+v For "benefits and risks", make two clear blocks and give your opinion at the end. Each benefit needs a fact and a reason, not a general line like "it attracts customers".
+w Only saying that the logo is beautiful. The question wants theory about the role of the logo and the pack, and the value of a familiar look.
+r States the role of the logo and packaging
+r At least 2 benefits with facts and reasons
+r At least 1 risk linked to brand equity
+r Has a clear final opinion
+r Uses the case details correctly
+a Convenience product: bought often, little comparison, low price, and it needs wide distribution (nearly 200,000 points of sale).
+## cocoon | Vietnamese brand, written from RMIT's public case study | RMIT Vietnam: case study about Cocoon
+@ cocoon-1
+h The question is about the "three levels" of positioning, not the three levels of product. The levels are attributes, benefits, and beliefs and values.
+m Product features that competitors can copy easily.
+m What customers get when they use it.
+m The strongest level, which creates an emotional bond.
+m Actions and certificates make the words believable.
+v Choose one level at once and prove it, but still mention all three to show that you know the model. "Easy to copy / hard to copy" is the standard argument in the textbook.
+w Answering with core, actual and augmented product. That is a different model.
+r Names the 3 levels of positioning correctly
+r Chooses 1 strongest level clearly
+r Each level has a Cocoon fact
+r Explains why attributes are easy to copy
+r Uses the certificates or campaigns as evidence
+@ cocoon-2
+h The question names packaging and labels. Remember their roles: packaging contains, protects, attracts and communicates positioning; a label identifies, describes and promotes.
+m The pack does what the brand says.
+m The label describes the origin and the ingredients.
+m The label proves the vegan promise.
+m An extra service that brings customers back.
+v A good structure: the role of labels, the role of packaging, then how both fit the positioning. You can add one line about risk: a label that says more than the truth destroys trust.
+w Calling the Leaping Bunny and PETA marks "co-branding". They are certificates on the label, not two brands making one product.
+r States the role of packaging
+r States the role of labels (identify, describe, promote)
+r Uses at least 3 correct facts
+r Explains why outside certificates are believable
+r Links to the brand's positioning
+@ cocoon-3
+h Non-profit groups, news stories and a good image: this is PR. "Could advertising do the same job?" asks you to compare PR with advertising.
+m Building relationships with the community.
+m News coverage without buying ad space.
+m It speaks about what is right and what people should do.
+m A trusted speaker makes a trusted message.
+v "Evaluate" needs strengths, weaknesses and a judgement. Mention integrated marketing communications at the end to connect PR with advertising.
+w Only retelling the animal activities. "Evaluate" must say where they work well, where they are weak, and why.
+r Defines PR and names the right function
+r Mentions moral appeal or credible source
+r Compares PR with advertising (believable, cost, control)
+r Gives at least 1 limit of PR
+r Has a judgement and suggests combining the two
+a Strong differentiation (vegan, local plants), growing relevance, good esteem, and lower knowledge than the big international brands.
+## snickers | Opening brand in the Chapter 15 slides | Chapter 15 slides and textbook Chapter 14, opening story about Snickers
+@ snickers-1
+h Strategy, concept and execution form a process with a fixed order. This is typical linear thinking in Chapter 15.
+m Which benefit to tell customers (customer benefit).
+m The idea that makes this benefit lively and different.
+m How it is told: situation, humour, a famous person.
+m It touches something customers care about.
+v Write in the order strategy, concept, execution, and show that each step comes from the one before. The key sentence is "the position did not change, the creative concept changed".
+w Calling "Snickers satisfies" the big idea. That is the benefit and the positioning; the big idea is "You're not you when you're hungry".
+r Defines the 3 steps in order
+r Strategy = the benefit "satisfies"
+r Concept = "You're not you…"
+r Execution has details of the ad and its tone
+r Explains why the big idea made an old benefit interesting again
+@ snickers-2
+h "80 countries" together with "local languages and local famous people" points to standardization vs adaptation.
+m It keeps one shared brand image.
+m It changes details to fit each culture.
+m Lower cost and easier global coordination.
+m People must know the famous person for the joke to work.
+v For "Should… or…", do not choose an extreme if the case shows both. Say which part stays the same and which part changes.
+w Writing a general "think global, act local" without saying what is global and what is local in the case.
+r Defines standardization and adaptation
+r Gives the benefit of each one
+r Shows what is the same and what differs for Snickers
+r Explains why (hunger is universal, humour is not)
+r Has a clear conclusion
+@ snickers-3
+h This question has two halves: "integrated" (IMC) and "know if it worked" (evaluating advertising). Missing one half loses half the marks.
+m Many channels, one consistent message.
+m Users take part, they do not only watch.
+m Measures memory, liking and attitude.
+m Measures sales and profit.
+v Use two separate paragraphs for the two halves. A strong idea: sales effects are harder to measure, because sales also depend on price, distribution and competition.
+w Listing channels and then saying it is IMC. Many channels are not enough; prove that they carry one message.
+r Defines IMC
+r At least 3 channels share one message
+r Says that each channel has its own role
+r Separates communication effects from sales effects
+r Uses the right facts and a limit of measuring sales
+a Fantasy mixed with humour (one person turns into another). It is not a testimonial, because Betty White does not praise the product.
+## burgerking | Opening brand in the Chapter 14 slides | Chapter 14 slides and textbook Chapter 15 (public relations) ; Whopper Detour (Marketing Dive) ; Viewer survey on Moldy Whopper (Marketing Dive) ; Moldy Whopper (Marketing Dive)
+@ burgerking-1
+h A question about the "connection" between many campaigns is a question about consistency, so it is IMC. Close with the position "Home of the Whopper".
+m The shared point that every campaign returns to.
+m Many different channels.
+m The Whopper is always the main character.
+m The same tone of voice.
+v For "Do you agree?", the first sentence of the mapping part must say agree or disagree. The best line: IMC means the same message, not the same form.
+w Retelling each campaign without showing what they share. The question is about the connection.
+r Defines IMC
+r Says clearly: agree or not
+r At least 2 campaigns as evidence
+r Shows the shared point: the Whopper, the tone
+r Gives a risk or a condition
+@ burgerking-2
+h The question names AIDA. Do not forget the second half: name the tools. The strongest here are sales promotion and digital marketing.
+m It makes people stop.
+m It keeps them curious.
+m The reason to want it now.
+m A specific action that can be measured.
+m A short-term reason to buy now.
+v Write one fact and one reason for each AIDA step. At the end, compare the result with the first goal (app order-ahead). That is logical thinking.
+w Calling the one-cent offer advertising. A short-term offer that pushes people to buy is sales promotion; advertising only tells people about the offer.
+r Gives all 4 AIDA steps in order
+r Each step has a campaign fact
+r Names sales promotion and digital/direct correctly
+r Compares the result with the goal of promoting the app
+r Gives a limit or a next step
+@ burgerking-3
+h The Chapter 15 slides give three characteristics of advertising appeals: meaningful, believable, distinctive. Use them as three marking criteria.
+m It speaks about a benefit customers care about.
+m It shows proof, it does not only talk.
+m Very different from normal food ads.
+m The bad feeling may stick to the brand.
+v Use the three criteria as three small headings, then add a "but" paragraph. The conclusion should say which goal this ad fits.
+w Writing only a personal feeling such as "it looks disgusting". Evaluate must use criteria from theory.
+r Gives the 3 criteria and their meaning
+r Each criterion has a fact
+r Explains the logic "the ugly part proves the good part"
+r Gives the risk of negative emotion, with the 26% figure
+r The conclusion has a condition or a suggestion
+a Interesting news, low cost, and the press and social media spread it. Burger King looked friendly and funny, and the refusal created even more news.
+## volvo | Company Case in the textbook, Chapter 14 | Textbook Chapter 14, Company Case "Volvo Trucks"
+@ volvo-1
+h "Steps in developing effective marketing communication" means 6 steps in a fixed order. Following that order already shows linear thinking.
+m The agency found that many people influence the purchase.
+m It starts with awareness, then liking and preference.
+m Rational content, told in an emotional way.
+m It combines mass channels with trade channels.
+m The speaker is trusted or gets attention.
+m It measures what viewers think and do.
+v The key linking sentence: "The first step decided the others." The marker wants to see that the steps depend on each other, not six separate bullet points.
+w Writing "people who buy trucks" as the target audience and losing the insight about influencers.
+r All 6 steps in the right order
+r Each step has a fact
+r Mentions the insight about many influencers
+r Explains why later steps depend on earlier ones
+r Uses the feedback figures to conclude
+@ volvo-2
+h "No money for TV" together with YouTube, the press and sharing points to POES.
+m Paying for ad space.
+m The company's own channels.
+m The press reports it by itself.
+m Viewers pass it to each other.
+v Explain why earned and shared media happened: the content was good enough. A line about limits (viral success cannot be controlled) makes the answer deeper.
+w Putting the YouTube videos in paid media. Volvo posted them on its own channel, so they are owned; they become paid only if it pays to run them as ads.
+r Explains POES
+r Each type of media has the right fact
+r Says why people shared the content
+r Links the stunts to product features
+r Gives a limit or the reason to keep the trade press
+@ volvo-3
+h "A good investment?" asks how to evaluate advertising and its return.
+m It shows that many people know the brand, not that they will buy.
+m The right target group, worth more than views.
+m A step close to buying.
+m A business result, but it can have many causes.
+v A big plus is knowing that "correlation is not proof": sales may not grow because of the ads. Saying this shows logical thinking.
+w Using 100 million views as the only proof of success.
+r Separates the 2 types of effects
+r Uses figures about the right target group
+r Explains the value of people who do not buy
+r Is careful when concluding about sales
+r Has a clear judgement
+a Rational content (steering, ground clearance) told in an emotional way (tension, admiration).
+## geico | Opening brand of Chapter 15 in the textbook | Textbook Chapter 15, opening story about GEICO
+@ geico-1
+h "Over time" together with "objectives" means: put inform, persuade and remind in time order and give reasons.
+m It introduces the company and explains how to buy and the price.
+m It builds preference and encourages people to switch to GEICO.
+m It keeps the brand in customers' minds.
+m The stage of the product decides the objective.
+v The order inform, persuade, remind follows how much customers already know. Adding "one ad can do more than one job" shows that you did not just memorise.
+w Saying GEICO only uses reminder ads because it is already famous. The line "save you 15 percent" is still persuasive.
+r Names the 3 types of objective
+r Links each type to the right stage and fact
+r Explains why the order is like that
+r Mentions the industry (rare purchase, strong competition)
+r Short conclusion
+@ geico-2
+h Two opposite sides: many characters (execution) and one single line (message strategy). Keep these two levels apart.
+m One clear benefit: fast and money-saving.
+m Many ways to tell the same promise.
+m It stands out among many similar ads.
+m A character that represents the product.
+m It solves the problem of a name that is hard to read.
+v This closing line is worth remembering: "consistent in what it says, flexible in how it says it". You can use it for many other brands.
+w Praising it as "funny, so it is good". Say which problem humour solves (clutter, a boring product).
+r Separates strategy and execution
+r Uses at least 2 characters as examples
+r Explains the role of humour in clutter
+r Explains why the ads must keep changing
+r States the role of the line that never changes
+@ geico-3
+h The question asks for the "factors" of the advertising budget, which are different from the "methods". Factors: PLC stage, market share, competition/clutter, differentiation.
+m Winning share costs more than keeping it.
+m The company must spend more to be heard.
+m Advertising is needed to create a difference.
+m Advertising does the work that agents would do.
+v Keep factors (what makes the budget high or low) apart from methods (how the budget is calculated). The last sentence points neatly to the objective-and-task method.
+w Answering with the 4 budget methods (affordable, percentage-of-sales…) when the question asks for factors.
+r Names at least 3 factors
+r Links each factor to a GEICO fact
+r Explains the direction (why it raises the budget)
+r Uses results to evaluate
+r Gives a risk and a suggestion
+a TV, radio, print, online video; personality symbol (gecko), fantasy, humour.
+## cvs | Public relations example in the textbook, Chapter 15 | Textbook Chapter 15, section on public relations tools
+@ cvs-1
+h The question asks for "PR tools", not "PR functions". Tools are the concrete means: news, events, written materials, audiovisual, public service, website.
+m They give the press stories and pictures to use.
+m They create images for TV and social media.
+m The place to explain fully and let people share.
+m Real work for the community.
+v A good structure: name the tool, then say its own job in the campaign. The word "together" makes you talk about how they support each other.
+w Answering with PR functions (press relations, lobbying…). Functions are the tasks of the PR department; tools are the means they use.
+r Names at least 4 PR tools correctly
+r Each tool has a fact
+r Says the own job of each tool
+r Explains why they work well together
+r States the shared message
+@ cvs-2
+h Compare two tools. Use these criteria: believable, cost, control, reach.
+m News told by others is more believable than an ad.
+m The company does not pay for the news time.
+m It is worth reporting, so the press wants it.
+m The reason advertising is still needed.
+v Mention the weak side of PR too (no control) for balance, then conclude that the two tools complete each other.
+w Saying PR is "completely free". The company still pays for staff, events and materials; it only does not pay for the news space.
+r States the difference between advertising and PR
+r The "believable" reason has a fact
+r The cost/impact reason has a fact
+r Gives a limit of PR
+r Concludes by combining the two tools
+@ cvs-3
+h The question connects a product decision (stopping tobacco sales) with the brand. Use positioning: attributes, benefits, beliefs and values.
+m The strongest level of positioning.
+m The product goes against the promise.
+m The action proves the value.
+m A long-term benefit that makes up for the loss.
+v This question makes you link Product with Promotion: what you sell must match your message. The line "a survey answer is not the same as a real purchase" shows logical thinking.
+w Only writing "CVS did a good thing, so people love it". Link the action to positioning and to new customers.
+r States the 3 levels of positioning and chooses beliefs and values
+r Shows the conflict before CVS stopped selling tobacco
+r Explains why the sacrifice makes the promise believable
+r Uses at least 2 results from the case
+r Compares short term with long term
+a Press relations (news releases), public affairs (the quit-smoking programme), investor relations (the event at the stock exchange).
+## coke | Examples in the textbook (Chapter 7 and the section on consumer-generated content) | Textbook Chapter 7 and the consumer engagement section, "Share a Coke" example
+@ coke-1
+h "Did not change the drink" means that quality and features stayed the same. The change is in packaging and labeling.
+m The main attribute did not change.
+m The label moved from identifying the brand to being a personal message.
+m The pack gives one more reason to buy.
+m The value moves from refreshment to connection.
+v The deep point: only a brand with very high equity can dare to remove its logo. Linking packaging to core customer value shows good mapping.
+w Calling this a line extension. There is no new flavour, size or formula, only a new label during the campaign.
+r Identifies the decision that changed: labeling/packaging
+r Says clearly what did not change
+r Explains the new value: connection
+r Mentions brand equity when the logo was removed
+r The conclusion answers "why new"
+@ coke-2
+h "Integrate" points to IMC, and the list of media points to POES. Start with the bottle because it is the centre of the campaign.
+m The bottle is a channel that the company controls.
+m The company pays for the ad space.
+m Users post and share.
+m Attention that is not bought.
+m One message, every channel.
+v The "circle" picture makes the answer connected. Show how one channel sends people to the next.
+w Listing the four types of media as four separate items without saying where they lead customers.
+r Defines IMC
+r All 4 types of media with the right facts
+r Shows how the channels connect
+r States the role of consumer-generated content
+r Concludes on the shared message
+@ coke-3
+h Impressions are close to reach and frequency; expressions are close to media engagement. "Evaluate" points to communication effects, sales effects and limits.
+m Only contact with the message.
+m Customers act and speak for the brand.
+m They show attention and liking.
+m A business result in the right target group.
+m A risk for image and ethics.
+v A good answer has three layers: meaning, results, and the negative side with a suggestion. The suggestion should be specific and come from the problem you just named.
+w Saying impressions are useless. Without reach, nobody knows about the campaign and can join it.
+r Separates impressions from expressions
+r Links them to reach/frequency and engagement
+r Has communication effects and sales effects
+r Names the social responsibility issue
+r The conclusion has a suggestion
+a Teens; emotional appeal (friendship, something personal).
+## bitis | Vietnamese brand, written from public campaign analyses | Vietcetera: the low-budget Biti's Hunter campaign ; Brands Vietnam: "Đi để trở về" campaign ; Nhà Đầu Tư: sales after the MV "Lạc trôi"
+@ bitis-1
+h The question is about the brand name, a new category and a new customer group. Before you name the strategy, say what the category is: sandals or sneakers.
+m The old name carries trust in quality.
+m The reason to call it a brand extension.
+m It keeps the old trust and creates a new personality.
+m A place in the gap in the middle of the market.
+v This type of question marks your argument. Write "category = sneakers" first, then conclude brand extension. The last sentence shows that you understand the line between line extension and brand extension.
+w Only writing "new brand" because you see the new word Hunter. The name Biti's is still on the shoe, so it is not a completely new brand.
+r Defines the category before naming the strategy
+r States the role of "Biti's"
+r States the role of "Hunter"
+r Has positioning against competitors on both sides
+r Compares with the option of using only one name
+@ bitis-2
+h Like the Volvo case: follow the order audience, objective, message, channels, source, feedback.
+m A clear customer group that shares one feeling.
+m The biggest problem at that time.
+m It touches family and the dream of travelling far.
+m Exactly where young people are.
+m A famous person whom young people trust and like.
+m Numbers that measure the response.
+v "The idea fits the product" (shoes for going places) is the link many students forget: an emotional appeal must connect with the product.
+w Praising "Sơn Tùng is famous, so it worked". Say that he is the message source and why he fits this audience.
+r All steps in order
+r The objective is awareness, with a reason
+r Names the emotional appeal correctly
+r Links the message to the shoes
+r Explains the order of channels or gives a limit
+@ bitis-3
+h "Was it effective?" means: compare results with goals and cost. "What next?" needs a suggestion that comes from the limit you just named.
+m Many people knew about it and joined in.
+m The business result compared with the goal.
+m The right moment, when young people think about leaving and coming home.
+m The money goes where the effect is strong.
+m It keeps the brand fresh after the campaign.
+v A pattern for "Was it effective?": goal, result, cost, a point to be careful about, judgement. Then the suggestion must match the weak point.
+w A general suggestion like "run more ads". Say the goal, the customer group and how to measure it.
+r Has communication effects and sales effects
+r Compares results with goals and cost
+r Explains choosing impact/engagement over frequency
+r Names a point to be careful about
+r Suggests a next step with a reason
+a Using Marvel's name and characters on shoes is licensing; when two brands appear together to sell one product, you can argue for co-branding. State clearly how you understand it.
+## suong | Invented brand, written to practise planning | The brand and figures in this case are invented, not real
+@ suong-1
+h "What type of consumer product" means the 4 types of consumer products. Remember the 4 criteria: buying behavior, price, distribution, promotion.
+m Buying behaviour decides the product type.
+m Convenience products must be everywhere.
+m Customers need a clear reason to pay more.
+m People buy fast, so they choose a familiar name.
+v The product type depends on buying behaviour, not on price. After naming it, work out each marketing decision from that behaviour.
+w Calling it a specialty product because "Đà Lạt tea is special". Customers do not make a big effort to find it; they do not even know the name yet.
+r Names convenience product with a reason about behaviour
+r Gives the result for distribution
+r Gives the result for promotion
+r Deals with the higher price
+r Uses figures from the case
+@ suong-2
+h Use the figures as a funnel: know, try, buy again. Find the narrowest point first, then choose the tools.
+m The narrowest point of the funnel.
+m The product does not need fixing first.
+m Talk to final consumers so they ask for it.
+m Persuade the channel to take the product.
+m It pushes customers to try and to buy again.
+v Quick funnel maths: 12% × 50% = 6%, 6% × 60% = 3.6%. Numbers help you prove that the problem is awareness, instead of only saying what you feel.
+w Suggesting every tool at once. Choose a few, but each tool must fix one problem in the case.
+r Finds the awareness problem with figures
+r Says clearly that the product is not the main problem
+r Chooses tools with a reason for each goal
+r Explains push and pull correctly
+r Concludes to use both, and why
+@ suong-3
+h "300 million left after all other costs" is the affordable method. "Objectives and a list of tasks" is the objective-and-task method. Remember to add up the costs.
+m Spend whatever there is.
+m From goals to tasks to cost.
+m The full cost of the plan.
+m The point where a decision is needed.
+v Calculate each group of tasks clearly. A high-mark answer does not stop at "objective-and-task is the best"; it deals with the missing 400 million.
+w Adding up wrongly: 10 schools × 18 million = 180 million, and 200 shops × 0.5 million = 100 million.
+r Names both methods correctly
+r Gets the right total of 700 million
+r Gives strengths and weaknesses of each method
+r Chooses a method and explains
+r Has a realistic suggestion for a 300 million budget
+a 700,000,000 ÷ 5,000 = 140,000 bottles.

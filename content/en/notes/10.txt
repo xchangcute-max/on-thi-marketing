@@ -1,0 +1,103 @@
+0 The flow of this chapter: what price is, three pricing strategies (by value, by cost, by competitors), then the internal and external factors. This chapter has calculations, so practise until they feel easy.
+1 What price is, floor and ceiling
+2 <b>Price</b> is the amount of money charged or, more broadly, all the value customers give up to get the benefits of a product. In the marketing mix only price brings in revenue; the other Ps are costs. Price is also the quickest thing to change.
+3 Price sits between the floor, which is cost, and the ceiling, which is perceived value
+4 Below this:
+5 no profit
+6 Above this:
+7 no buyers
+8 Possible price range
+9 Every pricing strategy looks for a point between the floor and the ceiling.
+10 Based on <b>customers' perceived value</b>, not on the seller's cost. The two processes run in opposite directions:
+11 Make a good product
+12 Work out the cost
+13 Set a price from the cost
+14 Persuade customers it is worth it
+15 Learn needs and perceived value
+16 Set a price that matches that value
+17 Decide the cost you can afford
+18 Design the product for that price
+19 The right mix of quality, service and a fair price.
+20 A low, stable price every day, with few or no temporary discounts.
+21 A higher everyday price, with frequent temporary promotions on some items.
+22 Add features and services to be different and keep a higher price, instead of cutting the price.
+23 Good value does not mean a low price. People who pay a lot for Apple can still feel it is worth it, because perceived value is higher than the price.
+24 Set the price from the costs of producing, distributing and selling, plus a fair return for effort and risk.
+25 Do not change with output: rent, interest, managers' salaries. Also called overhead.
+26 Change with the number of units made: materials, packaging. Per unit they stay almost the same.
+27 Fixed plus variable at a given level of output.
+28 Average cost falls as total output so far grows, because the company gets better with practice. Risk: the company keeps cutting prices while a competitor changes technology, or the brand looks cheap.
+29 Four formulas to remember
+30 Shared example: fixed cost $300,000, variable cost $10 per unit, expected sales 50,000 units.
+31 To find
+32 Formula
+33 Example
+34 Variable cost + fixed cost ÷ quantity
+35 Unit cost ÷ (1 − desired return on the selling price)
+36 For 20%: 16 ÷ 0.8 = <b>$20</b>
+37 300,000 ÷ (20 − 10) = <b>30,000</b> units
+38 For a $200,000 profit: 500,000 ÷ 10 = <b>50,000</b> units
+39 Break-even chart: price 20 dollars, break-even at 30 thousand units, 200 thousand dollars profit at 50 thousand units
+40 Units sold (thousands)
+41 Money ($)
+42 Left of the break-even point is a loss, right of it is a profit. The pink vertical line is the $200,000 profit at 50 thousand units. A higher price makes the revenue line steeper and break-even comes sooner, but you may not sell that many units.
+43 <b>Cost-plus</b> is popular because sellers are sure about costs, there is less price competition when the whole industry uses it, and customers feel it is fair. The big weakness: it <b>ignores demand and competitors' prices</b>.
+44 With a table of several prices such as Table 10.1, do not pick the highest price or the lowest break-even. Compare the units needed to break even with the units customers will really buy at that price, then choose the row with the highest profit (in the slides: $18, profit $180,000).
+45 Set the price from competitors' strategies, costs, prices and products. Two questions to ask: does our product give <b>more value than theirs</b>, and <b>how strong</b> are the competitors and which pricing strategy do they use?
+46 A higher price than competitors is fine if customers see higher value. Caterpillar sells more expensive machines and still leads, because customers gain more over the life of the machine.
+47 Internal factors
+48 Price must fit the positioning and the other Ps. Once the target market and positioning are chosen, the price is almost clear.
+49 Work backwards: start from the <b>ideal selling price</b> based on customer value, subtract the desired profit, and get the <b>target cost</b> to reach.
+50 Who sets the price?
+51 Small companies: top management. Large companies: division or product managers. Business markets: salespeople can negotiate within a range. Industries where price is key (airlines, oil) have a pricing department.
+52 The market and demand
+53 Type of market
+54 Sellers
+55 Effect on price
+56 Very many, with identical goods (wheat, copper)
+57 Nobody can set their own price, all follow the market price; marketing has little effect
+58 Many, with different goods
+59 There is a range of prices; brand and advertising create differences
+60 A few large companies
+61 When one changes its price, the others react at once
+62 Only one seller
+63 The government controls the price, or the company sets it but must still be careful
+64 Demand curve and price elasticity
+65 The <b>demand curve</b> shows how much the market buys at each price. Usually when price goes up, demand goes down.
+66 Price elasticity = % change in quantity ÷ % change in price
+67 Inelastic demand and elastic demand
+68 The same price increase: on the left quantity falls very little, on the right it falls a lot.
+69 Price rises 2% and quantity
+70 What to do
+71 falls 10%
+72 Think about cutting the price: total revenue may grow
+73 falls 2%
+74 Revenue stays almost the same
+75 falls 1%
+76 The price can go up: revenue grows
+77 Customers are less price sensitive when the product is unique, has high quality or prestige, is hard to replace, or costs little compared with their income.
+78 The economy and other external factors
+79 Inflation, interest rates, recession. When customers save more, cutting the price at once can hurt the brand in the long run; the company can add a cheaper line or stress its value.
+80 The price must leave a profit for resellers so that they want to sell the product.
+81 Laws and rules about pricing.
+82 Sometimes a company must set a price for society and not only for profit, for example medicine for poor people.
+83 Easy to confuse
+84 Pair
+85 Ask this question to tell them apart
+86 Cost is the lower limit, customers' perceived value is the upper limit.
+87 A low price every day, or a high price with sales from time to time?
+88 Keep a fair price, or add features to keep a high price?
+89 The formula in this chapter takes the return on the <b>selling price</b>, so divide by (1 − %), do not multiply by (1 + %).
+90 From price to cost, or from cost and desired profit to price?
+91 Absolute value above 1, or below 1?
+92 Many sellers with different goods, or only one seller?
+93 See this in the case, think of this theory
+94 Fact in the case
+95 Theory to use
+96 Customers pay more because they feel it is worth it
+97 "Low prices every day", with no sales
+98 Adding services or features instead of cutting the price
+99 The question gives fixed cost and variable cost
+100 A competitor cuts its price and the company must react
+101 The price goes up but customers still buy
+102 The selling price is fixed first, then the product is designed

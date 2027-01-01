@@ -1,0 +1,120 @@
+1 Upstream = before the producer (suppliers of inputs). Downstream = after the producer, toward customers (wholesalers, retailers).
+2 Downstream partners are the marketing channels (distribution channels) that look toward customers: wholesalers and retailers.
+3 Slides: supply chain = "make and sell", starting from raw materials, productive inputs and factory capacity. Demand chain = "sense and respond".
+4 The demand chain is the "sense-and-respond" view: target customers' needs come first, the chain of resources follows.
+5 The definition in the slides: company, suppliers, distributors and, ultimately, customers. Note that customers are also in the network.
+6 An example from the slides. Toyota does not own all those companies, so it is not a corporate VMS. They are partners that create value together: a value delivery network.
+7 Textbook: the demand chain is still a step-by-step, linear view. In reality it is a complex value delivery network that keeps changing.
+8 "Individual companies and brands don't compete; their entire value delivery networks do." The stronger network wins.
+9 Starting from customer needs and then organising resources is sense-and-respond. Starting from factory capacity is make-and-sell.
+10 Farms supply inputs: upstream. Supermarkets bring goods to consumers: downstream.
+11 A marketing channel is also called a distribution channel. Key words: "interdependent organizations" and "available for use or consumption".
+12 Ads, prices and promotions can change quickly. Contracts with franchisees, dealers and retailers are long-term commitments, so you must also plan for tomorrow's selling environment.
+13 Producers use intermediaries because they create greater efficiency: contacts, experience, specialization, scale of operation.
+14 Figure 12.1: 3 × 3 = 9 contacts. With a distributor: 3 + 3 = 6 contacts. Intermediaries reduce work for both producers and customers.
+15 Direct: 4 × 5 = 20. Through one distributor: 4 + 5 = 9. Saved: 20 − 9 = 11. Trap: 9 is the number of contacts left, not the number saved.
+16 Channel members buy large quantities from many producers and break them into small quantities with a wide choice. This is to "transform the assortment".
+17 Time, place and possession gaps. "Goals, roles, rewards" are the three causes of channel conflict, easy to confuse.
+18 The goods are made far away and earlier, but you can buy them right when you need them, near home: the shop fills the time gap and the place gap (and the possession gap when you pay and take the goods).
+19 Contact = finding and reaching possible buyers. Matching = making the offer fit their needs. Negotiation = agreeing on price and terms.
+20 Matching: adjusting the offer to fit needs (sorting, assembling, packaging).
+21 Negotiation: agreeing on price and terms so that ownership can be transferred.
+22 Financing = finding the money for the channel's work. Risk taking = accepting the risks of doing that work.
+23 The wholesaler takes the risk of unsold goods instead of the producer: risk taking.
+24 Five functions help complete transactions: information, promotion, contact, matching, negotiation. Three help fulfill them: physical distribution, financing, risk taking.
+25 The question is not whether the functions are needed but who does them. Without the wholesaler, the producer, the retailer or the customer must do them, and the costs move too.
+26 Channel level = one layer of intermediaries. The number of layers shows the length of the channel.
+27 Direct = the producer sells straight to consumers with no intermediary level. One level or more is indirect.
+28 The website and app belong to the brand, so there is no intermediary: a direct marketing channel. Selling through an independent retailer would be indirect.
+29 Count only the intermediaries: wholesaler (1), grocery store (2). The producer and the consumer are not intermediary levels.
+30 The longer the channel, the harder it is for the producer to control and the more complex it gets.
+31 Five flows in the slides: physical flow, flow of ownership, payment flow, information flow, promotion flow.
+32 Sales data going back from the retailer to the producer is an information flow.
+33 The definition in the slides. Remember the three words: goals, roles, rewards (who does what and gets what).
+34 Same level = horizontal. Different levels = vertical.
+35 Examples: producer and retailer, franchisor and franchisee. They are at different levels, so it is vertical conflict.
+36 Dealer against dealer: the same level of the channel, so it is horizontal conflict.
+37 The franchisor and the franchisees are at two different levels: vertical conflict.
+38 Franchisee against franchisee of the same brand, at the same level: horizontal conflict. Trap: the word "franchise" does not always mean vertical.
+39 Producer against retailers: different levels, so it is vertical conflict. This is also a risk of multichannel distribution.
+40 A little conflict is healthy competition and keeps the channel active. Serious or long conflict hurts relationships and performance.
+41 Each member has a specialized role. The problem is that many members think only of their own short-term interest.
+42 Each firm is a separate business, so they disagree on who does what and who gets which reward.
+43 Conventional channel: independent producers, wholesalers and retailers, each maximising its own profit even when this harms the whole system.
+44 Nobody has enough control, and there is no formal way to assign roles or solve conflict. The VMS was created to fix this.
+45 VMS = a unified system. One member owns the others, has contracts with them, or has enough power to make them cooperate.
+46 Corporate (ownership), contractual (contracts), administered (size and power). "Intensive, selective, exclusive" is about the number of intermediaries.
+47 Each type of VMS has its own "glue": corporate = ownership, contractual = contracts, administered = size and power.
+48 Key words: independent firms + contracts. The franchise organization is the most common form.
+49 An administered VMS does not rest on ownership or contracts but on size and power, like Walmart or P&G.
+50 One owner controls several stages in a row: a corporate VMS. This lets Zara bring new designs to stores very quickly.
+51 The retailer also owns production: single ownership, so it is a corporate VMS.
+52 No ownership, no franchise contract, only size and power: an administered VMS.
+53 Franchisor = the party that gives the franchise (owns the brand and system). Franchisee = the party that receives it and runs the outlet.
+54 An example from the slides. A franchise is held together by a contract between the franchisor and independent franchisees, so it is a contractual VMS.
+55 A manufacturer (Ford) sponsors retailers (dealers). Coca-Cola with its bottlers is a manufacturer-sponsored wholesaler. Burger King is a service-firm-sponsored retailer.
+56 The bottlers act as wholesalers and resell to retailers. So it is a manufacturer-sponsored wholesaler franchise system.
+57 Burger King is a service firm that licenses restaurants that retail food service: a service-firm-sponsored retailer franchise.
+58 Key words: "at one level". The firms can combine capital, production capacity or marketing resources.
+59 An example from the slides: two retailers at the same level cooperate (store-within-a-store). Same level means horizontal.
+60 Firms at the same level, even competitors, join together for a shared opportunity: a horizontal marketing system, like Star Alliance in the textbook.
+61 Multichannel = one firm, many channels. Intensive = one product in as many outlets as possible. These are two different ideas.
+62 One firm uses several channels at the same time for several segments: a multichannel distribution system.
+63 Benefits: larger sales, wider market coverage, and offers adjusted to each segment.
+64 When many channels fight for the same customer, control is hard and conflict is likely.
+65 Disintermediation has 2 forms: producers skip intermediaries and sell directly, or new types of intermediaries replace traditional resellers.
+66 An example from the slides: traditional resellers are replaced by new kinds of resellers (Walmart, Amazon).
+67 The producer cuts out the intermediary and sells straight to customers: the first form of disintermediation.
+68 Netflix beat Blockbuster, then had to "abandon the past" itself so that streaming would not replace it. To avoid being disintermediated, a firm must keep renewing itself.
+69 This is what John Deere and Volvo do: online orders still go through dealers, and dealers still get a share. The new channel becomes a shared benefit instead of a fight.
+70 Analyzing consumer needs, setting channel objectives, identifying major alternatives, evaluating alternatives. Always start with customers.
+71 Fast delivery, a wide assortment and many add-on services mean a high service level. In return, the channel costs more and customers pay more.
+72 "Balance consumer needs against costs and customer price preferences": many customers accept less service for a low price, as at Walmart.
+73 Setting channel objectives = deciding targeted levels of customer service for each segment, then keeping channel costs as low as possible at that level.
+74 Perishable products need shorter, more direct channels to avoid delays and too much handling.
+75 Economic conditions affect channel objectives: in a bad economy, the cheapest way to distribute keeps the final price low.
+76 Three sides of channel alternatives: types, number, responsibilities.
+77 Intensive = as many outlets as possible, good for convenience products.
+78 Exclusive distribution: very few dealers, each with its own rights in a territory. Common for luxury brands.
+79 Selective is between intensive and exclusive. It suits shopping products such as TVs, furniture and home appliances.
+80 Convenience products must be available where and when customers want them. If customers cannot find them, they buy another brand at once.
+81 Very few authorized dealers in each area: exclusive. This strengthens distinctive positioning and wins stronger dealer support.
+82 More than one dealer but not everyone who wants to sell: selective. Benefits: good relationships, better selling effort, better image.
+83 40 out of 200: "more than one but fewer than all" = selective.
+84 Exclusive distribution improves the image, allows higher markups and makes dealers support sales more strongly.
+85 These are the four points under "Responsibilities of Channel Members" in the slides.
+86 Economic = money (sales, costs, profit). Control = how much control the firm keeps. Adaptability = flexibility when the environment changes.
+87 Worrying about long-term commitments and the ability to change with the environment is adaptability criteria.
+88 Using intermediaries means giving them some control. If other things are equal, a company wants to keep as much control as possible.
+89 International channel design: each country has its own distribution system, so global marketers must adapt their channel strategy.
+90 Design = building the channel (4 steps). Management = running the chosen channel: select, manage, motivate, evaluate.
+91 Other points include location, growth and profit record, and cooperativeness.
+92 This is partner relationship management: seeing channel members as first-line customers and long-term partners.
+93 PRM is for channel partners, just as CRM is for customers.
+94 The dealers are independent (not owned) but treated like inside partners: strong partner relationship management.
+95 Evaluating channel members: reward those who do well, help those who do badly, and replace them only as the last choice.
+96 Other points: treatment of damaged and lost goods, cooperation in promotion and training, services to customers.
+97 Exclusive distribution = only some outlets may sell your products. Exclusive dealing = those outlets may not sell competitors' products. Very easy to confuse.
+98 Tying agreement, also called full-line forcing: to sell the strong item, the dealer must take the whole line.
+99 Key words: area, territory. This type often goes together with exclusive dealing.
+100 Forcing the dealer to take the whole line to get the strong brand: a tying agreement (full-line forcing).
+101 Not allowed to sell competitors = exclusive dealing. Being forced to take more of the company's own products is a tying agreement.
+102 Clayton Act: legal if it does not substantially lessen competition, does not create a monopoly, and both sides agree freely.
+103 Even long-established brands can find it hard to keep their distribution, especially when working with powerful resellers.
+104 Marketing logistics is also called physical distribution: right product, right customer, right place, right time, at a profit.
+105 A classic trap: "maximum service at least cost" sounds good but is impossible. The right goal is a TARGETED level of service at the least cost.
+106 Maximum service = fast delivery, large stocks, flexible assortment, easy returns. All of these raise costs: a trade-off.
+107 Warehousing, inventory management, transportation, logistics information management. Do not confuse them with channel functions or channel management.
+108 Supply chain management covers inbound, outbound and reverse logistics.
+109 Inbound = supplier to factory. Outbound = factory to resellers and customers. Reverse = broken, unwanted or returned goods moving back.
+110 Inbound = into the factory. Outbound = out to resellers and customers.
+111 A storage warehouse keeps goods for the medium and long term. A distribution center is large and highly automated, takes orders and delivers fast, like Amazon's fulfillment centers.
+112 Just-in-time greatly reduces inventory-carrying costs, but it needs accurate forecasts and fast, frequent, flexible delivery.
+113 RFID = a "smart tag". GRPs are gross rating points in media, PRM is partner relationship management, VMS is vertical marketing system.
+114 Air is expensive but fast, good for perishables and high-value, low-bulk goods. Water is cheap but the slowest.
+115 Water carriers: cheap for coal, sand, grain and oil, but the slowest and dependent on weather. Trucks are flexible in routes and schedules.
+116 Multimodal transportation. Examples: piggyback = rail + truck, fishyback = water + truck. Do not confuse it with multichannel distribution.
+117 VMI: the customer shares real-time data, and the supplier takes responsibility for managing inventory and deliveries.
+118 Slides: providing customer service and trimming distribution costs requires teamwork internally and externally.
+119 A 3PL does part or all of the logistics for a client. Reasons: it does the work better and cheaper, the company can focus on its core business, and the 3PL understands the complex logistics environment.
+120 Logistics is a very large part of costs, so a small improvement saves a lot of money and creates a competitive advantage.

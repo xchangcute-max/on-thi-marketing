@@ -23,7 +23,7 @@ function route(soft) {
   if (view === 'notes') {
     for (const a of $$('article', notes)) a.hidden = a.id !== 'notes-' + ui.arg;
     app.textContent = '';
-  } else app.innerHTML = VIEW[view]();
+  } else app.innerHTML = T(VIEW[view]());
   const tab = view === 'terms' ? '#terms' : '#notes-' + ui.arg;
   for (const a of $$('a', tabs)) { const on = a.hash === tab; on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); if (on && !tabs.hidden) tabs.firstElementChild.scrollLeft = a.offsetLeft - 40 }
   for (const a of $$('[data-n]')) {
@@ -36,7 +36,7 @@ function route(soft) {
   else scrollTo(0, 0);
   if (ui.booted) (anchor ? document.getElementById(anchor) : $('h1', view === 'notes' ? $('#notes-' + ui.arg) : app))?.focus?.({ preventScroll: true });
 }
-const draw = focus => { const y = scrollY; app.innerHTML = VIEW[ui.view](); scrollTo(0, y); if (focus) $(focus)?.focus({ preventScroll: true }) };
+const draw = focus => { const y = scrollY; app.innerHTML = T(VIEW[ui.view]()); scrollTo(0, y); if (focus) $(focus)?.focus({ preventScroll: true }) };
 
 /* Đồng hồ thi thử: chỉ đổi chữ, không vẽ lại trang */
 let timer = 0;
@@ -44,6 +44,19 @@ function tick() {
   clearInterval(timer);
   if (ui.view !== 'exam' || !S.s.exam?.ids || S.s.exam.pause) return;
   timer = setInterval(() => { const el = $('#clock'); if (el && S.s.exam?.ids) el.textContent = clock(S.s.exam) }, 1000);
+}
+
+/* Đổi ngôn ngữ cho phần chữ có sẵn trong trang và năm bài lý thuyết */
+const VI = {};
+function applyLang() {
+  EN = S.s.lang?.v === 'en';
+  const d = document.documentElement;
+  if ((d.lang === 'en') === EN) return;
+  d.lang = EN ? 'en' : 'vi';
+  document.title = EN ? 'Marketing Exam Review' : 'Ôn thi Marketing';
+  for (const el of $$('[data-en]')) { el.dataset.vi ??= el.textContent; el.textContent = EN ? el.dataset.en : el.dataset.vi }
+  for (const el of $$('[data-en-label]')) { el.dataset.viLabel ??= el.ariaLabel || el.getAttribute('aria-label'); el.setAttribute('aria-label', EN ? el.dataset.enLabel : el.dataset.viLabel) }
+  for (const c of CHS) { const a = $('#notes-' + c); VI[c] ??= a.innerHTML; a.innerHTML = EN ? $('#en-' + c).innerHTML : VI[c] }
 }
 
 /* ---------- Nút bấm ---------- */
@@ -61,15 +74,20 @@ function nextQ() {
 function redo(ids, label) { if (ids.length) startQuiz(shuffle(ids).slice(0, 20), label) }
 const exam = fn => { const e = S.s.exam; if (!e?.ids) return; fn(e); e.ts = now(); touch('p') };
 const DO = {
-  retry: () => { loadData(); app.innerHTML = '<div class="wrap"><p role="status">Đang tải câu hỏi…</p></div>' },
+  retry: () => { loadData(); app.innerHTML = T(waiting()) },
   ch: v => { v = +v; ui.ch = !v ? [...CHS] : ui.ch.length === 5 ? [v] : ui.ch.includes(v) ? ui.ch.filter(c => c !== v) : [...ui.ch, v]; if (!ui.ch.length) ui.ch = [...CHS]; ui.t = ''; draw('#ch-' + (v || 'all')) },
-  start: () => { const l = choose(pool(), ui.n); if (l.length) startQuiz(l, (ui.t ? TOPIC[ui.t][0] : ui.ch.length === 5 ? 'Cả 5 chương' : 'Ch ' + [...ui.ch].sort((a, b) => a - b).join(', ')) + (ui.mode === 'wrong' ? ', câu từng sai' : ui.mode === 'mark' ? ', câu đã đánh dấu' : '')) },
+  start: () => { const l = choose(pool(), ui.n); if (l.length) startQuiz(l, (ui.t ? TOPIC[ui.t][0] : ui.ch.length === 5 ? '⟦Cả 5 chương|All 5 chapters⟧' : 'Ch ' + [...ui.ch].sort((a, b) => a - b).join(', ')) + (ui.mode === 'wrong' ? '⟦, câu từng sai|, wrong answers⟧' : ui.mode === 'mark' ? '⟦, câu đã đánh dấu|, marked questions⟧' : '')) },
   quick: v => { if (!BANK) return go('mcq-' + v); Object.assign(ui, { ch: [+v], t: '', mode: 'auto', d: 0 }); startQuiz(choose(pool(), 10), 'Ch ' + v) },
-  redo: v => redo(wrongIds(v ? +v : 0), 'Câu từng sai' + (v ? ', Ch ' + v : '')),
-  again: () => { const z = S.s.quiz; startQuiz(shuffle(z.ids.filter(id => z.a[id])), 'Làm lại câu sai') },
+  redo: v => redo(wrongIds(v ? +v : 0), '⟦Câu từng sai|Wrong answers⟧' + (v ? ', Ch ' + v : '')),
+  again: () => { const z = S.s.quiz; startQuiz(shuffle(z.ids.filter(id => z.a[id])), '⟦Làm lại câu sai|Redo wrong answers⟧') },
   map: v => startMap(v ? +v : 0),
   opt: v => ui.view === 'exam' ? (exam(e => { const id = e.ids[e.at]; if (e.a[id] === +v) delete e.a[id]; else e.a[id] = +v }), draw(document.activeElement?.id ? '#' + document.activeElement.id : '')) : answer(+v),
   next: nextQ,
+  lang: () => {
+    if (ui.ask) ui.ask.abort();
+    S.s.lang = { v: EN ? 'vi' : 'en', ts: now() }; touch('p');
+    const y = scrollY; applyLang(); route(true); showStatus(); scrollTo(0, y);
+  },
   quit: () => go('mcq'),
   mark: v => { S.k[v] = [marked(v) ? 0 : 1, now()]; touch('p'); draw('#mark') },
   tm: v => { ui.tm = v; ui.card = 0; ui.back = false; draw('#tm-' + v) },
@@ -100,9 +118,9 @@ const DO = {
   quizdrop: () => { S.s.quiz = { ts: now() }; touch('p'); draw('#start') },
   submitno: () => { ui.confirm = ''; draw('#submit,#exit') },
   submityes: submitExam,
-  exagain: () => { const e = S.s.last; redo(e.ids.filter(id => e.a[id] !== 0), 'Câu sai trong bài thi thử') },
+  exagain: () => { const e = S.s.last; redo(e.ids.filter(id => e.a[id] !== 0), '⟦Câu sai trong bài thi thử|Wrong answers in the mock exam⟧') },
   reset: () => { const b = $('#reset-box'); b.hidden = !b.hidden; if (!b.hidden) $('#reset-yes').focus() },
-  resetyes: () => { S = { ...blank(), z: now() }; ui.cq = {}; touch('p', 'c'); $('#reset-box').hidden = true; go('home') }
+  resetyes: () => { S = { ...blank(), z: now() }; if (EN) S.s.lang = { v: 'en', ts: now() + 1 }; ui.cq = {}; touch('p', 'c'); $('#reset-box').hidden = true; go('home') }
 };
 const PICK = {
   date: el => { S.d = [el.value, now()]; touch('p'); $('#plan').textContent = planText() },
@@ -122,8 +140,8 @@ const PICK = {
 };
 const TYPE = {
   tq: el => { ui.tq = el.value; $('#terms').innerHTML = termRows() },
-  answer: el => { const q = curQ(); draft(q.id).a = el.value; keep(q.id); $('#wc').textContent = words(el.value) + ' từ' },
-  exw: el => { exam(e => e.w[el.dataset.q] = el.value); $('#wc-' + el.dataset.q).textContent = words(el.value) + ' từ'; const b = $('#part-2'); if (b) { const e = S.s.exam; b.textContent = `Case ${examQs(e).filter(q => e.w[q.id]?.trim()).length}/5` } }
+  answer: el => { const q = curQ(); draft(q.id).a = el.value; keep(q.id); $('#wc').textContent = words(el.value) + T('⟦ từ| words⟧') },
+  exw: el => { exam(e => e.w[el.dataset.q] = el.value); $('#wc-' + el.dataset.q).textContent = words(el.value) + T('⟦ từ| words⟧'); const b = $('#part-2'); if (b) { const e = S.s.exam; b.textContent = `Case ${examQs(e).filter(q => e.w[q.id]?.trim()).length}/5` } }
 };
 document.addEventListener('click', e => { const b = e.target.closest('[data-a]'); if (b && !b.disabled) DO[b.dataset.a]?.(b.dataset.v, b) });
 document.addEventListener('change', e => PICK[e.target.dataset?.c]?.(e.target));
@@ -143,7 +161,7 @@ function start(kept) {
   let mine = null;
   try { mine = JSON.parse(localStorage.getItem(KEY)) } catch { storeOk = false }
   S = merge(merge(blank(), mine || {}), kept?.v ? kept : {});
-  route(); ui.booted = true;
+  applyLang(); route(); ui.booted = true;
   showStatus(); loadData(); connect();
 }
 window.claude?.hot?.snapshot?.(() => S);

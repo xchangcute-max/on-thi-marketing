@@ -1,0 +1,104 @@
+1 Narrow meaning: the money you pay. Wide meaning: the sum of all the values customers give up to gain the benefits of a product.
+2 The wide meaning includes time, effort and other things customers give up, not only money.
+3 Worth remembering for sure: price is the only P that brings in revenue; the other three Ps are costs.
+4 Changing product features or channel commitments takes a long time; changing the price is quick.
+5 Many managers avoid pricing, but the textbook sees price as an "important competitive asset".
+6 Price ceiling: no demand above this price. If the price looks higher than the value, customers do not buy.
+7 Price floor: no profits below this price. Remember: cost is the floor, value is the ceiling.
+8 Cost is the floor ($12), perceived value is the ceiling ($30). In between, look at competitors, marketing strategy, the market and demand.
+9 The three main strategies match three factors: value (ceiling), cost (floor), competitors (in between). Good-value, EDLP and high-low are only branches of value-based pricing.
+10 Figure 10.1: in between are competition and other external factors, marketing strategy/objectives/mix, and the nature of the market and demand.
+11 Textbook: "sell value, not price". Cutting prices can tell customers that price matters more than the value of the brand.
+12 Price directly affects the bottom line, because almost all of the increase goes straight to profit.
+13 Apple opens the Chapter 10 slides: a premium price holds when perceived value is high enough, and is at risk when cheaper competitors get stronger.
+14 Value-based pricing is customer driven; cost-based pricing is product driven.
+15 Value-based: assess needs and value, set the target price, determine costs, then design the product. Cost-based starts with designing a good product.
+16 Cost-based: design a good product, determine costs, set the price based on cost, then convince buyers of the value.
+17 Customers first, design later is the sign of value-based pricing.
+18 The company makes the product first, adds cost and profit, and then marketing has to convince customers.
+19 For customers, the watch is a family treasure, a memory, and it keeps its value. Perceived value is high, so a high price is still "worth it".
+20 "Two fools in every market": one asks too much (loses sales) and one asks too little (loses revenue it could have had).
+21 Restaurant example: the cost of ingredients is easy to calculate, but atmosphere, relaxation and status are very hard to measure. You can ask customers or run experiments.
+22 Two types of value-based pricing: good-value (a fair price) and value-added (adding value to keep a high price).
+23 Good value is relative: a premium brand can also launch a "good price" version compared with its main line.
+24 Good-value pricing can mean "less value at a very low price", as long as customers feel it is fair.
+25 EDLP: a steady low price every day with almost no promotions. Walmart and ALDI are examples.
+26 High-low: a higher everyday price, then big discounts from time to time. Textbook examples: Kohl's, JCPenney.
+27 Ask this question: a steady low price (EDLP), or a high price with sales from time to time (high-low)?
+28 The slides put both EDLP and high-low under Customer Value-Based Pricing. This is a common MCQ trap.
+29 Value-added pricing: do not cut prices to match competitors; add features and services so that a higher price makes sense.
+30 Keeping the price and adding special services is value-added pricing. Discounts from time to time are high-low.
+31 This is the main message of Chapter 10: convince customers that the price matches the value.
+32 Good-value: redesign to give more quality for the same price, or the same quality for less. Value-added comes with a higher price.
+33 The textbook gives two ways: ask customers how much they would pay for each benefit, or run experiments.
+34 "The marketer cannot design a product and marketing program and then set the price."
+35 Cost-based pricing = costs + a fair rate of return for effort and risk.
+36 Fixed costs (overhead): rent, heat, interest, executive salaries. You still pay them when nothing is sold.
+37 Variable costs change with the quantity produced: chips, wires, plastic, packaging, raw materials.
+38 A common trap: variable cost per unit stays almost the same, but the total changes with output.
+39 Total costs = fixed costs + variable costs. Overhead is only another name for fixed costs.
+40 Variable cost = 2,000 × 15,000 = 30 million. Total cost = 30 million fixed + 30 million variable = 60 million VND.
+41 This is the falling part of the SRAC curve (short-run average cost). Each unit carries a smaller part of the fixed cost.
+42 Over capacity: workers wait for machines, machines break down more, people get in each other's way. SRAC goes up.
+43 The experience curve, also called the learning curve: the more you make, the better you get, and cost per unit falls.
+44 Low price, more sales, more experience, lower cost, then the price can go down again. It needs a large market share early.
+45 Three risks: a cheap image, competitors strong enough to cut prices too, and competitors finding a cheaper technology.
+46 Cost-plus pricing (markup pricing) is the simplest pricing method. Common in construction, law and accounting.
+47 Slides: the benefits are that sellers are certain about costs, price competition is minimized and buyers feel it is fair. The disadvantage is that it ignores demand and competitor prices.
+48 Tying the price to cost makes pricing simple, with no need to adjust it all the time as demand changes.
+49 Unit cost = variable cost + fixed costs / unit sales = 8 + 120,000/30,000 = 8 + 4 = $12.
+50 Markup price = unit cost / (1 − desired return on sales) = 12 / (1 − 0.25) = $16. Choosing $15 means you used markup on cost (12 × 1.25).
+51 Markup = $20. On the selling price: 20/40 = 50%. On cost: 20/20 = 100%.
+52 Do not confuse target return pricing (setting a price to reach a target profit) with target costing (starting from the ideal selling price, then pushing cost down).
+53 On a break-even chart, the total revenue line crosses the total cost line at the break-even volume: profit is 0.
+54 Break-even volume = fixed cost / (price − variable cost) = 120,000 / (16 − 8) = 15,000 units.
+55 Add the target profit to the fixed cost: (120,000 + 40,000) / (16 − 8) = 20,000 units.
+56 60,000,000 / (35,000 − 20,000) = 60,000,000 / 15,000 = 4,000 cups. Dividing by 20,000 (the variable cost) gives 3,000, which is wrong.
+57 When the price goes up, (price − variable cost) is larger, so fewer units are needed to break even. But demand may also fall.
+58 A higher price lowers the break-even volume, but expected demand falls even more. Always compare break-even with real demand.
+59 Break-even only says how many you need to sell. Whether you can sell them depends on price elasticity and competitors' prices.
+60 The goal is not the lowest cost but managing the spread between costs and prices.
+61 Lower cost, lower price, smaller margin, but larger sales and profits thanks to volume.
+62 Consumers judge a product's value by the prices competitors charge for similar products.
+63 "The goal is not to match or beat competitors' prices"; it is to set the price by relative value.
+64 Customers pay $80,000 more but get about $150,000 of added value: longer life, lower running costs, service and warranty.
+65 Two options: cut the price, or change perceptions (add value, communicate better) to justify the higher price.
+66 On the other hand, if competitors are small and charge a lot for their value, the company can set low prices to push them out.
+67 The first question is to compare customer value. The next one: how strong are the competitors and what is their pricing strategy?
+68 The main rule of competition-based pricing: high, low or in between, the price must come with superior value.
+69 Key words: "starts with an ideal selling price". Price first, cost later.
+70 Target costing turns the usual process around (design, work out the cost, then ask "can we sell it for that?").
+71 Target cost = 50 × (1 − 0.20) = $40. Then design the product so that the cost stays within $40.
+72 Price is only one part of the marketing mix. When positioning is clear, the price is almost decided.
+73 Trader Joe's: gourmet-caliber products at bargain prices. An example of a whole strategy built around the price-value story.
+74 Price can serve many goals: attract new customers, keep competitors out, stabilise the market, keep resellers' support, help other products.
+75 Small companies: top management. Large companies: divisional or product managers. Industrial markets: salespeople may negotiate within a set range.
+76 Even so, top management still sets the pricing objectives and policies and often approves the prices.
+77 These are industries where pricing is a key factor. The pricing department reports to the marketing department or top management.
+78 Instead of fighting on price, the company differentiates its offer so that it is worth a higher price.
+79 Key words: uniform commodity, going market price. Marketing strategy plays almost no role.
+80 Key words: range of prices + differentiated offers. Example: Skittles uses its "Taste the Rainbow" branding instead of price.
+81 A few large sellers that are very sensitive to each other's pricing and marketing moves. Examples: cable/satellite TV, mobile networks, airlines.
+82 A pure monopoly can be a government monopoly, a private regulated monopoly (a power company) or a private unregulated monopoly.
+83 A few large sellers that react quickly to each other is oligopolistic. Many different bubble tea shops would be monopolistic competition.
+84 Many sellers + differentiated offers + a range of prices = monopolistic competition.
+85 The demand curve is about price and quantity demanded. The experience curve and average cost curve are about cost.
+86 When price goes up, quantity demanded goes down. Customers with a limited budget buy less when the price is too high.
+87 Price elasticity of demand: how sensitive demand is when the price changes.
+88 Inelastic: demand hardly changes (essential medicine, salt). Elastic: demand changes a lot when the price changes a little.
+89 Elastic: a small price cut brings a lot more sales, so total revenue grows. It only makes sense if the extra cost is not higher than the extra revenue.
+90 Elasticity = −15% / 5% = −3. An absolute value above 1 is elastic.
+91 Before: $100,000. After: 9,700 × 11 = $106,700. The price rises 10% but demand falls only 3%, so demand is inelastic and revenue grows.
+92 Instant price comparison raises price sensitivity, so phones, computers and new cars are slowly seen as commodities.
+93 Customers already connect Banquet with $1. Understanding the brand's demand curve is necessary before changing the price.
+94 Price cuts help short-term sales, but margins are low, the brand is "cheapened", and it is hard to raise prices again when the economy recovers.
+95 Price tiers: having both cheaper and premium lines to reach customers with different spending power.
+96 The last Chapter 10 slides: economic conditions, resellers' response to price, government, social concerns.
+97 Reseller reaction is an external factor: only when there is profit will they support and sell the product well.
+98 Economic conditions affect buying power, how customers see price and value, and the company's costs, all at the same time.
+99 Real Marketing 10.2: keep the core upmarket positioning and slightly adjust the value proposition for customers who spend less.
+100 Table 10.1 figures: 300,000 / (20 − 10) = 30,000 units. At this price expected demand is 42,000, so the company makes a profit.
+101 Revenue = 60,000 × 18 = 1,080,000. Total costs = 300,000 + 60,000 × 10 = 900,000. Profit = 180,000. The $480,000 trap: forgetting to subtract fixed costs.
+102 Elasticity = −2% / 20% = −0.1. An absolute value below 1 is inelastic, because petrol is essential and has few substitutes.
+103 Short-term sales, market share and profit sometimes have to come after social concerns.
+104 Price is only one tool of the marketing mix; it must work with product design, distribution and promotion to form one consistent program.
